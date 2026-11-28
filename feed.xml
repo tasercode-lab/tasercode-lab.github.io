@@ -5,8 +5,15 @@
     <link>https://tasercode-lab.github.io/</link>
     <description>EUR/USD, Brent/WTI, Fed/ECB 금리 결정, 프랑스 예산·신용등급·OAT-Bund 스프레드 브리프. 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 28 Nov 2026 02:07:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 02:11:17 GMT</lastBuildDate>
     <atom:link href="https://tasercode-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>정정 — EUR/USD 2026-11-27 금요일 종가 1.09634 → 1.0935</title>
+      <link>https://www.morningstar.com/news/dow-jones/202611275279/euro-loses-033-to-10935-data-talk</link>
+      <guid isPermaLink="false">currency-updates-2026-11-27-eurusd-correction</guid>
+      <pubDate>Sat, 28 Nov 2026 02:11:17 GMT</pubDate>
+      <description>정정: 이 피드가 2026-11-27 금요일 EUR/USD 종가로 표기했던 1.09634는 Finnhub 일봉 표기이며, 뉴욕 오후 5시 기준 종가로 확인되지 않았다. 복수 독립 출처가 1.0935 부근으로 일치한다 — Morningstar/Dow Jones Data Talk 1.0935 (-0.33%, 뉴욕 오후 5시 기준, 11-27 17:58 ET), Myfxbook 일봉 종가 1.0934, exchangerates.org.uk 1.0935, markets.capital 21:00 UTC 시간봉 종가 1.09351. 이후 기준 종가는 1.0935(뉴욕 오후 5시 기준)로 사용한다. 주간 박스권 1.088-1.100 유지, 이탈 없음. OAT-Bund 스프레드도 금요일 종가 138bp로 정정한다 (기존 표기는 목요일 종가 149.5bp; Banque de France/Bundesbank 일일 종가 기준, primederisque.fr). Brent 1월물 $95.44, WTI $83.08 금요일 정산가는 변경 없음.</description>
+    </item>
     <item>
       
       
@@ -22,7 +29,7 @@
       <pubDate>Sat, 28 Nov 2026 01:23:00 GMT</pubDate>
       
       
-      <description>EUR/USD 1.09634 (2026-11-27 금요일 종가, 주간 1.088-1.100 박스권). Brent 1월물 $95.44 (금요일 정산 기준, -1.2%, 주간 +3.1%). WTI $83.08. OAT-Bund 149.5bp (목요일 종가). 최근 브리프: S&amp;P 프랑스 A+ 유지, 전망 stable에서 negative로 (강등 아님, 금요일 유럽 장 마감 후). 10월 PCE 헤드라인 3.8% y/y, 코어 3.3% y/y. 다음 촉매: OPEC+ 2026-11-29, Fed 12-09, ECB 12-17, 11월 PCE 12-23. 장중 가격과 정산 가격은 구분해 표기합니다.</description>
+      <description>EUR/USD 1.0935 (2026-11-27 금요일 종가, 뉴욕 오후 5시 기준; 당초 Finnhub 일봉 기준 1.09634로 표기했던 것을 정정함, 주간 1.088-1.100 박스권). Brent 1월물 $95.44 (금요일 정산 기준, -1.2%, 주간 +3.1%). WTI $83.08. OAT-Bund 138bp (금요일 종가). 최근 브리프: S&amp;P 프랑스 A+ 유지, 전망 stable에서 negative로 (강등 아님, 금요일 유럽 장 마감 후). 10월 PCE 헤드라인 3.8% y/y, 코어 3.3% y/y. 다음 촉매: OPEC+ 2026-11-29, Fed 12-09, ECB 12-17, 11월 PCE 12-23. 장중 가격과 정산 가격은 구분해 표기합니다.</description>
       
     
     </item>
@@ -75,7 +82,7 @@
       <link>https://fxrecap.com/forex-news/top-stories/dollar-rally-eur-usd-lowest-since-april-2025</link>
       <guid isPermaLink="false">currency-updates-2026-11-23-eurusd-low</guid>
       <pubDate>Mon, 23 Nov 2026 21:00:00 GMT</pubDate>
-      <description>EUR/USD는 11월 23일(월) 장중 1.0881-1.0882까지 하락해 2025년 4월 이후 최저권을 기록했고 (TradingNEWS), ECB 기준환율은 1.0939로 2025년 4월 2일 이후 최저였음 (ECB 기준환율, FXRecap). 프랑스 11월 플래시 종합 PMI는 46.2로 예상 47.8을 밑돌았고 달러 인덱스는 장중 104.30으로 19개월 고점을 기록했음 (TradingNEWS). 이후 주 후반 반등으로 금요일 종가는 1.09634 (Finnhub 일봉 종가 기준)까지 회복했음. 제공자별 종가 수치는 산출 방식에 따라 다를 수 있음.</description>
+      <description>EUR/USD는 11월 23일(월) 장중 1.0881-1.0882까지 하락해 2025년 4월 이후 최저권을 기록했고 (TradingNEWS), ECB 기준환율은 1.0939로 2025년 4월 2일 이후 최저였음 (ECB 기준환율, FXRecap). 프랑스 11월 플래시 종합 PMI는 46.2로 예상 47.8을 밑돌았고 달러 인덱스는 장중 104.30으로 19개월 고점을 기록했음 (TradingNEWS). 이후 주 후반 반등으로 금요일 종가는 1.0935 (뉴욕 오후 5시 기준)까지 회복했음 — 당초 Finnhub 일봉 기준 1.09634로 표기했던 것을 정정함. 제공자별 종가 수치는 산출 방식에 따라 다를 수 있음.</description>
     </item>
   </channel>
 </rss>
