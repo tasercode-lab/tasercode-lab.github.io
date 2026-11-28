@@ -5,7 +5,7 @@
     <link>https://tasercode-lab.github.io/</link>
     <description>EUR/USD, Brent/WTI, Fed/ECB 금리 결정, 프랑스 예산·신용등급·OAT-Bund 스프레드 브리프. 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 28 Nov 2026 02:11:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 02:51:47 GMT</lastBuildDate>
     <atom:link href="https://tasercode-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>정정 — EUR/USD 2026-11-27 금요일 종가 1.09634 → 1.0935</title>
@@ -26,7 +26,7 @@
       <guid isPermaLink="false">currency-updates-2026-11-27-close</guid>
       
       
-      <pubDate>Sat, 28 Nov 2026 01:23:00 GMT</pubDate>
+      <pubDate>Sat, 28 Nov 2026 02:51:47 GMT</pubDate>
       
       
       <description>EUR/USD 1.0935 (2026-11-27 금요일 종가, 뉴욕 오후 5시 기준; 당초 Finnhub 일봉 기준 1.09634로 표기했던 것을 정정함, 주간 1.088-1.100 박스권). Brent 1월물 $95.44 (금요일 정산 기준, -1.2%, 주간 +3.1%). WTI $83.08. OAT-Bund 138bp (금요일 종가). 최근 브리프: S&amp;P 프랑스 A+ 유지, 전망 stable에서 negative로 (강등 아님, 금요일 유럽 장 마감 후). 10월 PCE 헤드라인 3.8% y/y, 코어 3.3% y/y. 다음 촉매: OPEC+ 2026-11-29, Fed 12-09, ECB 12-17, 11월 PCE 12-23. 장중 가격과 정산 가격은 구분해 표기합니다.</description>
