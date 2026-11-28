@@ -1,17 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss xmlns:ns0="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>Currency Updates Feed</title>
     <link>https://tasercode-lab.github.io/</link>
     <description>EUR/USD, Brent/WTI, Fed/ECB 금리 결정, 프랑스 예산·신용등급·OAT-Bund 스프레드 브리프. 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 28 Nov 2026 01:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 01:56:00 GMT</lastBuildDate>
+    <ns0:link href="https://tasercode-lab.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      
+      
       <title>기준 스냅샷 — 2026-11-27 종가</title>
+      
+      
       <link>https://tasercode-lab.github.io/</link>
+      
+      
       <guid isPermaLink="false">currency-updates-2026-11-27-close</guid>
+      
+      
       <pubDate>Sat, 28 Nov 2026 01:23:00 GMT</pubDate>
+      
+      
       <description>EUR/USD 1.09634 (2026-11-27 금요일 종가, 주간 1.088-1.100 박스권). Brent 1월물 $95.44 (금요일 정산 기준, -1.2%, 주간 +3.1%). WTI $83.08. OAT-Bund 149.5bp (목요일 종가). 최근 브리프: S&amp;P 프랑스 A+ 유지, 전망 stable에서 negative로 (강등 아님, 금요일 유럽 장 마감 후). 10월 PCE 헤드라인 3.8% y/y, 코어 3.3% y/y. 다음 촉매: OPEC+ 2026-11-29, Fed 12-09, ECB 12-17, 11월 PCE 12-23. 장중 가격과 정산 가격은 구분해 표기합니다.</description>
+      
+    
+    </item>
+    
+  
+    <item>
+      <title>주간 마감 — Brent 금요일 정산 $95.44, OPEC+ 일요일 회의 대기</title>
+      <link>http://financefeeds.com/brent-crude-oil-price-96-30-friday-opec-plus-set-to-hold-q1-output-sunday-bull-100-bear-92-57/</link>
+      <guid isPermaLink="false">currency-updates-2026-11-27-week-wrap</guid>
+      <pubDate>Fri, 27 Nov 2026 22:00:00 GMT</pubDate>
+      <description>Brent 1월물 금요일 정산 $95.44 (이 피드 기준 스냅샷, -1.2%, 주간 +3.1%, 11월 첫 주간 상승). 금요일 장중에는 13:00 GMT $96.30, 고가 $98.06을 기록했음 (ICE 선물, CNBC via FinanceFeeds). Reuters 소식통에 따르면 OPEC+는 2027년 1분기 생산 목표를 동결하는 데 원칙적으로 합의했으며, 공식 결정은 11월 29일(일) 장관 회의에서 나옴 (Reuters via FinanceFeeds). 주의: Brent 1월물은 11월 30일(월) 만기이며 2월물은 금요일 장중 약 $91.90으로 낮게 거래됐음 — 만기 롤에 따른 가격 점프를 하락으로 오해하지 말 것. WTI 금요일 $83.08 (이 피드 기준 스냅샷).</description>
+    </item>
+    <item>
+      <title>S&amp;P, 프랑스 A+ 유지·전망 negative로 하향 (강등 아님)</title>
+      <link>https://www.reuters.com/markets/currencies/sp-revises-france-outlook-negative-mounting-budget-pressures-weak-growth-2026-11-27/</link>
+      <guid isPermaLink="false">currency-updates-2026-11-27-sp-france</guid>
+      <pubDate>Fri, 27 Nov 2026 18:00:00 GMT</pubDate>
+      <description>S&amp;P Global이 11월 27일(금) 유럽 장 마감 후 프랑스의 신용등급을 A+/A-1로 유지하고 전망을 stable에서 negative로 하향했음 (Reuters, WSJ). 사유는 약한 성장과 이자 비용 상승 속 커지는 예산 압박과 재정 적자 감축의 어려움. 강등이 아니라 전망 변경임. 같은 날 INSEE는 3분기 GDP를 -0.2% q/q로 하향 수정 (기존 -0.1%)하고, 11월 CPI는 +2.9% y/y (10월 3.4%), HICP는 +3.2% y/y (10월 3.7%), 전월比 -0.7%로 발표했음 (INSEE). 프랑스 10년물 금리는 목요일 약 4.75%, OAT-Bund 스프레드는 약 150bp 수준이었음 (WSJ; 이 피드 목요일 종가 기록 149.5bp). 정부는 2027년 적자 5% 목표이나 유럽위원회 전망은 5.4% (WSJ).</description>
+    </item>
+    <item>
+      <title>ECB 10월 회의 의사록 — 12월 인상 쪽으로 기운 위원들</title>
+      <link>https://www.globalbankingandfinance.com/ecb-already-large-support-rate-hike-oct-accounts-show/</link>
+      <guid isPermaLink="false">currency-updates-2026-11-26-ecb-account</guid>
+      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
+      <description>11월 26일 공개된 ECB 10월 28-29일 회의 의사록에서 다수 위원이 9월 이후 데이터가 추가 긴축의 근거를 확인해줬으며 10월에도 인상을 지지할 수 있었다고 밝혔음 (Reuters). 당시 금리는 동결됐고 12월 재평가가 예고됐음. 예금금리는 현재 2.50%이며, 스왑시장은 12월 17일 25bp 인상 확률을 약 94.4%로 반영 (Bloomberg WIRP 11월 27일 스냅샷, MarketPulse). 같은 날 유가: Brent 목요일 정산 $96.57 (+$1.96, Reuters). WTI는 추수감사절 휴장으로 목요일 정산가 없음 — 장중가를 정산가로 표기하지 않음.</description>
+    </item>
+    <item>
+      <title>유가 급등 — 후티 Ras Tanura 공격 '미확인 주장'</title>
+      <link>http://logistics.maritimeprofessional.com/transportation/2026/11/27/oil-prices-rise-after-houthis-claim-attack-on-saudi-refinery</link>
+      <guid isPermaLink="false">currency-updates-2026-11-25-houthi-ras-tanura-claim</guid>
+      <pubDate>Wed, 25 Nov 2026 22:00:00 GMT</pubDate>
+      <description>미확인 주장: 예멘 후티가 11월 25일 사우디 최대 정유시설 Ras Tanura와 리야드 금융지구를 공격했다고 주장했음 (Reuters). 사우디 주도 연합군은 Ras Tanura 인근에서 드론 4기를 요격·파괴했다고 밝혔고, 정유시설 피해는 확인되지 않았음 — 공격 피해 자체는 독립적으로 확인되지 않은 미확인 주장으로 표기함. IRGC의 호르무즈 해협 기뢰 타격 주장도 같은 기준의 미확인 주장임. 시장 반응(정산 기준, Reuters): Brent $94.61 (+$3.21, +3.5%), WTI $83.68 (+$1.63, +2.0%). 확인된 공급 차질이 아니라 위험 프리미엄 반응으로 보는 해석이 우세했음 (PVM, Reuters 인용).</description>
+    </item>
+    <item>
+      <title>10월 PCE — 헤드라인 3.8%, 코어 3.3%, 12월 Fed 인상 거의 확실시</title>
+      <link>https://www.fxstreet.com/analysis/what-a-33-core-pce-reading-means-for-a-january-fed-hike-202611251701</link>
+      <guid isPermaLink="false">currency-updates-2026-11-25-pce</guid>
+      <pubDate>Wed, 25 Nov 2026 14:00:00 GMT</pubDate>
+      <description>미 BEA가 11월 25일 발표한 10월 PCE: 헤드라인 +3.8% y/y (9월 3.6%), 코어 +3.3% y/y (9월 3.1%, 예상 3.2%), 전월比는 둘 다 +0.3% (BEA, Barron's/FXStreet). 같은 발표 창에서 3분기 GDP는 연율 4.3%로 상향 수정됐음 (기존 3.4%, BEA). 발표 후 CME FedWatch 기준 12월 9일 25bp 인상 확률은 스냅샷에 따라 약 94-98%로 보도됐음 (FXStreet, Investor's Business Daily) — 인상 시 연방기금금리 목표 범위는 3.75-4.00%에서 4.00-4.25%가 됨. 이 PCE는 12월 FOMC 전 마지막 물가 지표였음.</description>
+    </item>
+    <item>
+      <title>Brent 월요일 $89.37 정산 — 주 초반 급락</title>
+      <link>http://financefeeds.com/brent-crude-oil-price-89-08-tuesday-24-percent-monthly-slide-opec-plus-29-november-bull-92-bear-86/</link>
+      <guid isPermaLink="false">currency-updates-2026-11-23-brent-slide</guid>
+      <pubDate>Mon, 23 Nov 2026 22:30:00 GMT</pubDate>
+      <description>Brent 1월물은 11월 23일(월) $89.37에 정산, 금요일 $92.57에서 -3.46% 하락했고 WTI는 약 -4%로 $80.17에 정산됐음 (FinanceFeeds, Yahoo Finance/Kotak Neo). 직전 주(11월 20일 금요일 정산 $92.57, 주간 -3.41%)까지 3주 연속 하락한 뒤의 추가 하락이었음 (EnergyNow). Brent는 10월 30일 종가 $117.64 대비 약 24% 낮은 수준이었고, 시장의 초점은 11월 29일 OPEC+ 회의의 2027년 생산 프레임워크로 이동했음.</description>
+    </item>
+    <item>
+      <title>EUR/USD 월요일 1.088대 장중 저점 — 2025년 4월 이후 최저권</title>
+      <link>https://fxrecap.com/forex-news/top-stories/dollar-rally-eur-usd-lowest-since-april-2025</link>
+      <guid isPermaLink="false">currency-updates-2026-11-23-eurusd-low</guid>
+      <pubDate>Mon, 23 Nov 2026 21:00:00 GMT</pubDate>
+      <description>EUR/USD는 11월 23일(월) 장중 1.0881-1.0882까지 하락해 2025년 4월 이후 최저권을 기록했고 (TradingNEWS), ECB 기준환율은 1.0939로 2025년 4월 2일 이후 최저였음 (ECB 기준환율, FXRecap). 프랑스 11월 플래시 종합 PMI는 46.2로 예상 47.8을 밑돌았고 달러 인덱스는 장중 104.30으로 19개월 고점을 기록했음 (TradingNEWS). 이후 주 후반 반등으로 금요일 종가는 1.09634 (Finnhub 일봉 종가 기준)까지 회복했음. 제공자별 종가 수치는 산출 방식에 따라 다를 수 있음.</description>
     </item>
   </channel>
 </rss>
