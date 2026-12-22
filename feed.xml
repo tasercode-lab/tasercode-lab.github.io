@@ -5,7 +5,7 @@
     <link>https://tasercode-lab.github.io/</link>
     <description>EUR/USD, Brent/WTI, Fed/ECB 금리 결정, 프랑스 예산·신용등급·OAT-Bund 스프레드 브리프. 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:49:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:49:00 GMT</lastBuildDate>
     <atom:link href="https://tasercode-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
     
     <item>
@@ -17,13 +17,21 @@
       <link>https://finnhub.io/?q=%22EUR%2FUSD%22</link>
       
       
-      <guid isPermaLink="false">currency-updates-2026-11-27-close</guid><pubDate>Tue, 22 Dec 2026 12:49:00 GMT</pubDate>
+      <guid isPermaLink="false">currency-updates-2026-11-27-close</guid><pubDate>Tue, 22 Dec 2026 13:49:00 GMT</pubDate>
       
       
-      <description>04:49 PST 확인 — 신규 트리거 없음: EUR/USD 화요일 장중 약 1.0695–1.0704(Reuters 1.0704, Markets Capital 12:00 UTC 시간봉 종가 1.06949; 월요일 뉴욕 종가 출처별 약 1.0697–1.0708). Brent 화요일 09:46 GMT 장중 $91.63(+1.13%)·WTI 장중 $82.44(+0.94%, Reuters; 월요일 정산 Brent $90.61·WTI 2월물 $81.64–$81.67과 구분). OAT-Bund 새 틱 미확인(약 135bp, Fitch 2026-12-21). IRGC 유조선 기뢰 주장은 미확인 주장. 24시간 심리 평균 2.1/10 (기사 42개, 중앙값 2.0; 신규 2·만료 5). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
+      <description>05:49 PST 확인 — 트리거 발생(유가 급등): EUR/USD 화요일 장중 약 1.0695–1.0704(Reuters 1.0704; 월요일 뉴욕 종가 출처별 약 1.0697–1.0708). Brent 화요일 장중 출처별 약 $92.04(13:08 UTC)–$94 상회(13:18 UTC, +3%대 헤드라인)·WTI 장중 약 $82.90–+3%대(월요일 정산 Brent $90.61·WTI 2월물 $81.64–$81.67과 구분). OAT-Bund 화요일 개장 140bp 표기(시각 미확인)·월요일 약 135bp(Fitch). IRGC 유조선 4척·후티 아람코 주장은 미확인 주장. 24시간 심리 평균 2.1/10 (기사 40개, 중앙값 2; 신규 4·만료 6). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
       
     
     </item>
+    <item>
+      <title>트리거 브리프 — 유가 화요일 장중 +3%대, Brent $94 상회 보도 (2026-12-22 05:49 PST)</title>
+      <link>https://globaleye24.com/news/oil-jumps-as-four-tankers-burn-near-hormuz-and-houthis-hit-saudi-targets-6566</link>
+      <guid isPermaLink="false">currency-updates-2026-12-22-0549-oil-surge</guid>
+      <pubDate>Tue, 22 Dec 2026 13:49:00 GMT</pubDate>
+      <description>05:49 PST 확인 — 트리거 발생(유가 급등): EUR/USD 화요일 장중 약 1.0695–1.0704(Reuters 1.0704; 월요일 뉴욕 종가 출처별 약 1.0697–1.0708). Brent 화요일 장중 출처별 약 $92.04(13:08 UTC)–$94 상회(13:18 UTC, +3%대 헤드라인)·WTI 장중 약 $82.90–+3%대(월요일 정산 Brent $90.61·WTI 2월물 $81.64–$81.67과 구분). OAT-Bund 화요일 개장 140bp 표기(시각 미확인)·월요일 약 135bp(Fitch). IRGC 유조선 4척·후티 아람코 주장은 미확인 주장. 24시간 심리 평균 2.1/10 (기사 40개, 중앙값 2; 신규 4·만료 6). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
+    </item>
+
         <item>
       <title>트리거 브리프 — 프랑스 2027 예산 최종 채택, EUR/USD 장중 1.0687 (2026-12-18 08:49 PST)</title>
       <link>https://news.kilambi.com/stories/2026-12-16-lecornu-survives-two-more-no-confidence-votes/</link>
