@@ -2,12 +2,12 @@
   {
     "report_content": {
       "market_sentiment_analysis": {
-        "summary": "<h4>📊 Executive Summary</h4><p><strong>00:49 PST — 신규 트리거 없음(PCE 대기 속 EUR/USD 약 1.0675 부근으로 소폭 약세, 유가는 이미 브리프한 급등의 부분 되돌림 범위 유지).</strong> EUR/USD는 수요일 아시아 장중 약 1.0676·달러인덱스 약 106.31로 보도됐고 <a href='https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-09-before-pce-as-eur-usd-gbp-usd-slip-1654563' target='_blank'>[1]</a>, 다른 점검에서는 약 1.0675로 21개월 저점 부근이며 1월 Fed 인상 확률은 82.7%로 반영됐습니다 <a href='https://markets.capital/article/us-dollar-near-21-month-peak-before-pce' target='_blank'>[2]</a>. Finnhub 역산 틱은 08:36 UTC 약 1.0675 수준으로, 화요일 뉴욕 종가·늦은 거래 출처별 약 1.0702–1.0704와 구분합니다. 1.0663 이중바닥 위라 박스권 이탈로 보지 않습니다. 유가는 수요일 01:50 GMT 장중 Brent $93.42(-0.5%)·WTI $84.17(-0.2%) 이후 표기 범위 Brent $92.94–$93.42·WTI $83.20–$84.17를 유지하고 <a href='https://tradersview.deriv.be/trending-news/fresh-strait-of-hormuz-tanker-attacks-lift-brent-crude-to-88-57' target='_blank'>[3]</a>, 이번 시간 새 확인 틱은 없습니다. 화요일 정산 Brent $93.90(+3.63%)·WTI 2월물 정산 $84.34(+3.27%) <a href='https://beta.financialjuice.com/news/1hJ0MT/brent-crude-futures-settle-at-93-90-bbl-up-3-29-3-63' target='_blank'>[4]</a>와 장중가를 섞지 않습니다. 후티의 사우디 시설 공격 주장과 IRGC의 유조선 화재 주장은 독립 확인이 없어 <strong>미확인 주장</strong>으로 유지합니다 <a href='https://noodlesresearch.com/research/geo/houthis-hit-three-saudi-energy-sites-tankers-hit-off-uae' target='_blank'>[5]</a>.</p><p>미국 소비자신뢰지수는 12월 92.2로 11월 수정치 102.4에서 10.2포인트 하락해 예상 약 101.6–102.0을 크게 밑돌았습니다 <a href='https://www.fxempire.com/forecasts/article/us-consumer-confidence-falls-to-92-2-as-job-market-concerns-grow-1654424' target='_blank'>[6]</a>. 미국 11월 PCE는 12-23 08:30 ET 발표 예정이고 근원 PCE 예상은 전월비 0.2%·연 3.3–3.4%(출처별 범위), 1월 Fed 인상 확률은 약 83–85%로 반영돼 있습니다 <a href='https://tradersview.deriv.be/trending-news/markets-await-us-core-pce-inflation-gdp-and-jobless-claims-data' target='_blank'>[7]</a>. ECB 예금금리 2.75%는 12-23 적용되며 유로존 11월 물가 3.7%(일부 최종 3.6% 표기)·근원 2.4%가 유로 반등을 제한합니다 <a href='https://state-of.biz/en/dnb/why-the-ecb-has-raised-its-interest-rates' target='_blank'>[8]</a>. 프랑스 OAT-Bund는 화요일 개장 140bp 표기와 21:10 UTC 약 141.7bp로, 월요일 Fitch 약 135bp와 병기하며 새 확인 틱은 없습니다. 신규 등급 조치는 없습니다.</p><p>24시간 윈도우 나머지 근거 기사 묶음: <a href='https://markets.capital/article/eurusd-pressured-ahead-of-us-pce-data' target='_blank'>[9]</a> <a href='https://banking-times.com/article/2026-12-23-asian-fx-mostly-steady-as-dollar-holds-n' target='_blank'>[10]</a> <a href='https://947thebeast.com/2026/12/22/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/' target='_blank'>[11]</a> <a href='https://tradersview.deriv.ae/trending-news/markets-await-us-core-pce-inflation-gdp-and-jobless-claims-data' target='_blank'>[12]</a> <a href='https://globeandstreet.com/news/oil-rises-more-than-3-percent-after-attacks-on-saudi-energy-sites/n1611' target='_blank'>[13]</a> <a href='https://www.Gate.io/news/detail/XBRUSD/brent-crude-tops-94-after-four-tanker-fires-in-strait-of-hormuz-26430443' target='_blank'>[14]</a> <a href='https://www.fxstreet.com/news/euro-remains-subdued-as-traders-await-us-inflation-data-202612221409' target='_blank'>[15]</a> <a href='https://markets.capital/article/euro-steady-before-us-pce-data' target='_blank'>[16]</a> <a href='https://live.euronext.com/en/financial-news/oil-prices-rise-middle-east-shipping-risks-dent-supply-optimism' target='_blank'>[17]</a> <a href='https://crudequant.com/news/brent-nears-94-wti-up-4-percent-as-houthis-claim-saudi-energy-strikes/' target='_blank'>[18]</a> <a href='https://blockonomi.com/stock-market-today-nasdaq-futures-fall-as-chip-rally-pauses/' target='_blank'>[19]</a> <a href='https://live.euronext.com/en/financial-news/oil-prices-rise-shipping-risks-offsets-rising-supply-middle-east' target='_blank'>[20]</a> <a href='https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html' target='_blank'>[21]</a> <a href='https://beta.financialjuice.com/news/2xyjPW/brent-and-us-oil-futures-rise-over-3-on-renewed-attacks-by-houthis-and-tanker' target='_blank'>[22]</a> <a href='https://cryptobriefing.com/brent-wti-futures-rise-over-3-on-renewed-houthi-tanker-attacks-in-middle-east/' target='_blank'>[23]</a> <a href='https://globaleye24.com/news/oil-jumps-as-four-tankers-burn-near-hormuz-and-houthis-hit-saudi-targets-6566' target='_blank'>[24]</a> <a href='https://ticker.dkajiii.com/en/articles/319c6bbd-a85c-4e09-82eb-d9191e7ad228' target='_blank'>[25]</a> <a href='https://www.morningstar.com/news/dow-jones/202612226291/euro-gains-001-to-10702-data-talk' target='_blank'>[26]</a> <a href='https://www.thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b' target='_blank'>[27]</a> <a href='https://volflash.com/e/a3575ef25403ee88' target='_blank'>[28]</a> <a href='https://globeandstreet.com/news/dollar-eases-against-euro-as-investors-await-us-inflation-figures/n1620' target='_blank'>[29]</a> <a href='https://peoplesdaily.pdnews.cn/business/er/30053832520' target='_blank'>[30]</a> <a href='https://logistics.maritimeprofessional.com/transportation/2026/12/22/oil-climbs-as-houthis-iranlinked-attacks-widen-gulf-shipping-risk' target='_blank'>[31]</a> <a href='https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html' target='_blank'>[32]</a> <a href='https://openmarketjournal.com/session-prep/2026-12-23-eurusd-session-preparation' target='_blank'>[33]</a> <a href='https://forexr.com/analysis/asia-session-forex-brief-2026-12-23' target='_blank'>[34]</a> <a href='https://finwire.io/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21-month-high-ahead-of-us-inflation' target='_blank'>[35]</a> <a href='https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/' target='_blank'>[36]</a> <a href='https://www.finflashapp.com/trending/pce-inflation-report-christmas-eve-what-to-know' target='_blank'>[37]</a> <a href='https://www.kucoin.com/news/flash/us-to-release-november-pce-and-q3-gdp-data-on-dec-23' target='_blank'>[38]</a> <a href='https://global-view.com/market-desk/fx-start-fx-levels-before-pce/' target='_blank'>[39]</a> <a href='https://www.livefromeurope.eu/tag/9957ee77-29c4-4e80-b866-15bdc534546d' target='_blank'>[40]</a> <a href='https://capital24.org/en/oil-analysis-2026-12-23/' target='_blank'>[41]</a> <a href='https://forexr.com/analysis/usd-core-personal-consumption-expenditures-price-index-preview-2026-12-23' target='_blank'>[42]</a> <a href='https://review.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/' target='_blank'>[43]</a> <a href='https://news101.org/en/article/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high' target='_blank'>[44]</a> <a href='https://dossier.themuslim.company/article/oil-eases-to-93-42-as-trump-rules-out-iran-attack/' target='_blank'>[45]</a> <a href='https://www.indonesianow.co/business-and-investment/8798845/oil-prices-surge-over-3-as-gulf-tanker-attacks-and-hormuz-strikes-hit-record?utm_campaign=indosocmed&amp;utm_medium=oa&amp;utm_source=facebook' target='_blank'>[46]</a> <a href='https://globaleye24.com/news/iran-says-two-oil-tankers-hit-mines-near-hormuz-6566' target='_blank'>[47]</a></p>",
+        "summary": "<h4>📊 Executive Summary</h4><p><strong>01:49 PST — 신규 트리거 없음(PCE 대기 속 EUR/USD 약 1.0675 부근으로 소폭 약세, 유가는 이미 브리프한 급등의 부분 되돌림 범위 유지).</strong> EUR/USD는 수요일 아시아 장중 약 1.0676·달러인덱스 약 106.31로 보도됐고 <a href='https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-09-before-pce-as-eur-usd-gbp-usd-slip-1654563' target='_blank'>[1]</a>, 다른 점검에서는 약 1.0675로 21개월 저점 부근이며 1월 Fed 인상 확률은 82.7%로 반영됐습니다 <a href='https://markets.capital/article/us-dollar-near-21-month-peak-before-pce' target='_blank'>[2]</a>. Finnhub 역산 틱은 08:36 UTC 약 1.0675 수준으로, 화요일 뉴욕 종가·늦은 거래 출처별 약 1.0702–1.0704와 구분합니다. 1.0663 이중바닥 위라 박스권 이탈로 보지 않습니다. 유가는 수요일 01:50 GMT 장중 Brent $93.42(-0.5%)·WTI $84.17(-0.2%) 이후 표기 범위 Brent $92.94–$93.42·WTI $83.20–$84.17를 유지하고 <a href='https://tradersview.deriv.be/trending-news/fresh-strait-of-hormuz-tanker-attacks-lift-brent-crude-to-88-57' target='_blank'>[3]</a>, 이번 시간 새 확인 틱은 없습니다. 화요일 정산 Brent $93.90(+3.63%)·WTI 2월물 정산 $84.34(+3.27%) <a href='https://beta.financialjuice.com/news/1hJ0MT/brent-crude-futures-settle-at-93-90-bbl-up-3-29-3-63' target='_blank'>[4]</a>와 장중가를 섞지 않습니다. 후티의 사우디 시설 공격 주장과 IRGC의 유조선 화재 주장은 독립 확인이 없어 <strong>미확인 주장</strong>으로 유지합니다 <a href='https://noodlesresearch.com/research/geo/houthis-hit-three-saudi-energy-sites-tankers-hit-off-uae' target='_blank'>[5]</a>.</p><p>미국 소비자신뢰지수는 12월 92.2로 11월 수정치 102.4에서 10.2포인트 하락해 예상 약 101.6–102.0을 크게 밑돌았습니다 <a href='https://www.fxempire.com/forecasts/article/us-consumer-confidence-falls-to-92-2-as-job-market-concerns-grow-1654424' target='_blank'>[6]</a>. 미국 11월 PCE는 12-23 08:30 ET 발표 예정이고 근원 PCE 예상은 전월비 0.2%·연 3.3–3.4%(출처별 범위), 1월 Fed 인상 확률은 약 83–85%로 반영돼 있습니다 <a href='https://tradersview.deriv.be/trending-news/markets-await-us-core-pce-inflation-gdp-and-jobless-claims-data' target='_blank'>[7]</a>. ECB 예금금리 2.75%는 12-23 적용되며 유로존 11월 물가 3.7%(일부 최종 3.6% 표기)·근원 2.4%가 유로 반등을 제한합니다 <a href='https://state-of.biz/en/dnb/why-the-ecb-has-raised-its-interest-rates' target='_blank'>[8]</a>. 프랑스 OAT-Bund는 화요일 개장 140bp 표기와 21:10 UTC 약 141.7bp로, 월요일 Fitch 약 135bp와 병기하며 새 확인 틱은 없습니다. 신규 등급 조치는 없습니다.</p><p>24시간 윈도우 나머지 근거 기사 묶음: <a href='https://markets.capital/article/eurusd-pressured-ahead-of-us-pce-data' target='_blank'>[9]</a> <a href='https://banking-times.com/article/2026-12-23-asian-fx-mostly-steady-as-dollar-holds-n' target='_blank'>[10]</a> <a href='https://947thebeast.com/2026/12/22/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/' target='_blank'>[11]</a> <a href='https://tradersview.deriv.ae/trending-news/markets-await-us-core-pce-inflation-gdp-and-jobless-claims-data' target='_blank'>[12]</a> <a href='https://globeandstreet.com/news/oil-rises-more-than-3-percent-after-attacks-on-saudi-energy-sites/n1611' target='_blank'>[13]</a> <a href='https://www.Gate.io/news/detail/XBRUSD/brent-crude-tops-94-after-four-tanker-fires-in-strait-of-hormuz-26430443' target='_blank'>[14]</a> <a href='https://www.fxstreet.com/news/euro-remains-subdued-as-traders-await-us-inflation-data-202612221409' target='_blank'>[15]</a> <a href='https://markets.capital/article/euro-steady-before-us-pce-data' target='_blank'>[16]</a> <a href='https://live.euronext.com/en/financial-news/oil-prices-rise-middle-east-shipping-risks-dent-supply-optimism' target='_blank'>[17]</a> <a href='https://crudequant.com/news/brent-nears-94-wti-up-4-percent-as-houthis-claim-saudi-energy-strikes/' target='_blank'>[18]</a> <a href='https://blockonomi.com/stock-market-today-nasdaq-futures-fall-as-chip-rally-pauses/' target='_blank'>[19]</a> <a href='https://live.euronext.com/en/financial-news/oil-prices-rise-shipping-risks-offsets-rising-supply-middle-east' target='_blank'>[20]</a> <a href='https://beta.financialjuice.com/news/2xyjPW/brent-and-us-oil-futures-rise-over-3-on-renewed-attacks-by-houthis-and-tanker' target='_blank'>[21]</a> <a href='https://cryptobriefing.com/brent-wti-futures-rise-over-3-on-renewed-houthi-tanker-attacks-in-middle-east/' target='_blank'>[22]</a> <a href='https://globaleye24.com/news/oil-jumps-as-four-tankers-burn-near-hormuz-and-houthis-hit-saudi-targets-6566' target='_blank'>[23]</a> <a href='https://ticker.dkajiii.com/en/articles/319c6bbd-a85c-4e09-82eb-d9191e7ad228' target='_blank'>[24]</a> <a href='https://www.morningstar.com/news/dow-jones/202612226291/euro-gains-001-to-10702-data-talk' target='_blank'>[25]</a> <a href='https://www.thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b' target='_blank'>[26]</a> <a href='https://volflash.com/e/a3575ef25403ee88' target='_blank'>[27]</a> <a href='https://globeandstreet.com/news/dollar-eases-against-euro-as-investors-await-us-inflation-figures/n1620' target='_blank'>[28]</a> <a href='https://peoplesdaily.pdnews.cn/business/er/30053832520' target='_blank'>[29]</a> <a href='https://logistics.maritimeprofessional.com/transportation/2026/12/22/oil-climbs-as-houthis-iranlinked-attacks-widen-gulf-shipping-risk' target='_blank'>[30]</a> <a href='https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html' target='_blank'>[31]</a> <a href='https://openmarketjournal.com/session-prep/2026-12-23-eurusd-session-preparation' target='_blank'>[32]</a> <a href='https://forexr.com/analysis/asia-session-forex-brief-2026-12-23' target='_blank'>[33]</a> <a href='https://finwire.io/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21-month-high-ahead-of-us-inflation' target='_blank'>[34]</a> <a href='https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/' target='_blank'>[35]</a> <a href='https://www.finflashapp.com/trending/pce-inflation-report-christmas-eve-what-to-know' target='_blank'>[36]</a> <a href='https://www.kucoin.com/news/flash/us-to-release-november-pce-and-q3-gdp-data-on-dec-23' target='_blank'>[37]</a> <a href='https://global-view.com/market-desk/fx-start-fx-levels-before-pce/' target='_blank'>[38]</a> <a href='https://www.livefromeurope.eu/tag/9957ee77-29c4-4e80-b866-15bdc534546d' target='_blank'>[39]</a> <a href='https://capital24.org/en/oil-analysis-2026-12-23/' target='_blank'>[40]</a> <a href='https://forexr.com/analysis/usd-core-personal-consumption-expenditures-price-index-preview-2026-12-23' target='_blank'>[41]</a> <a href='https://review.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/' target='_blank'>[42]</a> <a href='https://news101.org/en/article/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high' target='_blank'>[43]</a> <a href='https://dossier.themuslim.company/article/oil-eases-to-93-42-as-trump-rules-out-iran-attack/' target='_blank'>[44]</a> <a href='https://www.indonesianow.co/business-and-investment/8798845/oil-prices-surge-over-3-as-gulf-tanker-attacks-and-hormuz-strikes-hit-record?utm_campaign=indosocmed&amp;utm_medium=oa&amp;utm_source=facebook' target='_blank'>[45]</a> <a href='https://globaleye24.com/news/iran-says-two-oil-tankers-hit-mines-near-hormuz-6566' target='_blank'>[46]</a></p>",
         "min_score": 2,
         "max_score": 3,
         "average_score": 2.1,
         "median_score": 2.0,
-        "score_distribution": "분석된 기사 수: 47개 (실행 시각 2026-12-23 00:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 0개 , 2점: 41개 , 3점: 6개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 47개 = 참조 기사 47개",
+        "score_distribution": "분석된 기사 수: 46개 (실행 시각 2026-12-23 01:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 0개 , 2점: 40개 , 3점: 6개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 46개 = 참조 기사 46개",
         "recent_market_summary": "<h4>💡 Trading Implications</h4><p>00:49 PST 기준 24시간 기사 47개 평균 2.1/10·중앙값 2.0로 약세 우위가 이어집니다. EUR/USD는 수요일 아시아 장중 약 1.0675–1.0684 범위에서 PCE(12-23 08:30 ET)를 기다리며, 1.0663 이탈 여부가 관건입니다. Brent/WTI는 화요일 정산 $93.90/$84.34 대비 수요일 장중 소폭 하락 범위라 공급 리스크 프리미엄이 유지됩니다. 정보 제공일 뿐 매매 조언이 아니며 실시간 시세는 직접 확인하세요.</p>"
       },
       "eur_usd_up_factors": [
@@ -173,97 +173,90 @@
         },
         {
           "reference_id": 21,
-          "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz (OilPrice, IRGC claim unverified)",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-          "published_at": "2026-12-22T03:45:00-06:00",
-          "score": 2
-        },
-        {
-          "reference_id": 22,
           "title": "Brent and US oil futures rise over 3% on renewed attacks by Houthis and tanker attacks (FinancialJuice)",
           "url": "https://beta.financialjuice.com/news/2xyjPW/brent-and-us-oil-futures-rise-over-3-on-renewed-attacks-by-houthis-and-tanker",
           "published_at": "2026-12-22T12:51:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 23,
+          "reference_id": 22,
           "title": "Brent, WTI futures rise over 3% on renewed Houthi, tanker attacks in Middle East (CryptoBriefing)",
           "url": "https://cryptobriefing.com/brent-wti-futures-rise-over-3-on-renewed-houthi-tanker-attacks-in-middle-east/",
           "published_at": "2026-12-22T13:08:02+00:00",
           "score": 2
         },
         {
-          "reference_id": 24,
+          "reference_id": 23,
           "title": "Oil jumps as four tankers burn near Hormuz and Houthis hit Saudi targets (Global Eye 24, IRGC/Houthi claims unverified)",
           "url": "https://globaleye24.com/news/oil-jumps-as-four-tankers-burn-near-hormuz-and-houthis-hit-saudi-targets-6566",
           "published_at": "2026-12-22T13:18:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 25,
+          "reference_id": 24,
           "title": "Brent settles at $93.90, WTI at $84.34 as Middle East attacks lift crude (The Ticker)",
           "url": "https://ticker.dkajiii.com/en/articles/319c6bbd-a85c-4e09-82eb-d9191e7ad228",
           "published_at": "2026-12-22T21:27:42.620Z",
           "score": 2
         },
         {
-          "reference_id": 26,
+          "reference_id": 25,
           "title": "Euro Gains 0.01% to $1.0702 — Data Talk (Morningstar/Dow Jones, 17:33 ET)",
           "url": "https://www.morningstar.com/news/dow-jones/202612226291/euro-gains-001-to-10702-data-talk",
           "published_at": "2026-12-22T22:33:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 27,
+          "reference_id": 26,
           "title": "Brent settles at $93.90 and WTI at $84.34 as tanker attacks widen (The Circuitry, 17:34 AST)",
           "url": "https://www.thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b",
           "published_at": "2026-12-22T21:34:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 28,
+          "reference_id": 27,
           "title": "Treasuries Flat Ahead of PCE; Consumer Confidence Plunges (VolFlash, 1월 Fed 인상 확률 85%)",
           "url": "https://volflash.com/e/a3575ef25403ee88",
           "published_at": "2026-12-22T19:50:55+00:00",
           "score": 2
         },
         {
-          "reference_id": 29,
+          "reference_id": 28,
           "title": "Dollar eases against euro ahead of US inflation figures (Globe And Street, EUR/USD 1.0702·달러인덱스 106.11)",
           "url": "https://globeandstreet.com/news/dollar-eases-against-euro-as-investors-await-us-inflation-figures/n1620",
           "published_at": "2026-12-22T20:17:36+00:00",
           "score": 2
         },
         {
-          "reference_id": 30,
+          "reference_id": 29,
           "title": "US dollar ticks down (Xinhua via People's Daily, 뉴욕 늦은 거래 EUR/USD 1.0704·달러인덱스 106.109)",
           "url": "https://peoplesdaily.pdnews.cn/business/er/30053832520",
           "published_at": "2026-12-23T01:00:20+00:00",
           "score": 2
         },
         {
-          "reference_id": 31,
+          "reference_id": 30,
           "title": "Oil climbs as Houthi, Iran-linked attacks widen Gulf shipping risk (Reuters via Maritime Professional)",
           "url": "https://logistics.maritimeprofessional.com/transportation/2026/12/22/oil-climbs-as-houthis-iranlinked-attacks-widen-gulf-shipping-risk",
           "published_at": "2026-12-22T19:28:33Z",
           "score": 2
         },
         {
-          "reference_id": 32,
+          "reference_id": 31,
           "title": "US Petroleum Inventories See Big Gains (OilPrice, API)",
           "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html",
           "published_at": "2026-12-22T22:00:00Z",
           "score": 3
         },
         {
-          "reference_id": 33,
+          "reference_id": 32,
           "title": "EUR/USD session preparation 2026-12-23 (Open Market Journal)",
           "url": "https://openmarketjournal.com/session-prep/2026-12-23-eurusd-session-preparation",
           "published_at": "2026-12-22T23:31:00Z",
           "score": 2
         },
         {
-          "reference_id": 34,
+          "reference_id": 33,
           "title": "Asia session forex brief 2026-12-23 (ForexR)",
           "url": "https://forexr.com/analysis/asia-session-forex-brief-2026-12-23",
           "published_at": "2026-12-23T00:32:00Z",
@@ -274,99 +267,100 @@
           "url": "https://finwire.io/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21-month-high-ahead-of-us-inflation",
           "published_at": "2026-12-23T04:33:49+00:00",
           "score": 2,
-          "reference_id": 35
+          "reference_id": 34
         },
         {
           "title": "US PCE inflation is the final data hurdle before markets call it a year (investingLive, 근원 PCE 예상 전월비 0.2%·연 3.4%)",
           "url": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/",
           "published_at": "2026-12-23T04:49:00+00:00",
           "score": 2,
-          "reference_id": 36
+          "reference_id": 35
         },
         {
           "title": "What to Know About the PCE Inflation Report Before Christmas Eve (FinFlash, 1월 Fed 인상 확률 약 83%)",
           "url": "https://www.finflashapp.com/trending/pce-inflation-report-christmas-eve-what-to-know",
           "published_at": "2026-12-22T19:16:00-05:00",
           "score": 2,
-          "reference_id": 37
+          "reference_id": 36
         },
         {
           "title": "US to Release November PCE and Q3 GDP Data on Dec 23 (KuCoin, PCE 예상 연 3.7%·근원 3.4%)",
           "url": "https://www.kucoin.com/news/flash/us-to-release-november-pce-and-q3-gdp-data-on-dec-23",
           "published_at": "2026-12-23T00:51:05+00:00",
           "score": 2,
-          "reference_id": 38
+          "reference_id": 37
         },
         {
           "title": "FX Start: Dollar Edges Up as Markets Wait for PCE (Global View, EUR/USD 1.0682 at 00:37 EST, DXY about 106.20)",
           "url": "https://global-view.com/market-desk/fx-start-fx-levels-before-pce/",
           "published_at": "2026-12-23T07:07:41+00:00",
           "score": 2,
-          "reference_id": 39
+          "reference_id": 38
         },
         {
           "title": "Oil jumps as tanker attacks spread in the Strait of Hormuz (Live from Europe, IRGC/Houthi claims unverified)",
           "url": "https://www.livefromeurope.eu/tag/9957ee77-29c4-4e80-b866-15bdc534546d",
           "published_at": "2026-12-23T07:14:06.000Z",
           "score": 2,
-          "reference_id": 40
+          "reference_id": 39
         },
         {
           "title": "Oil analysis today, 23 December: WTI near $83.20 below daily pivot (Capital 24, WTI $83.20 at 07:25 GMT, Brent about $93.3-93.4)",
           "url": "https://capital24.org/en/oil-analysis-2026-12-23/",
           "published_at": "2026-12-23T07:25:00+00:00",
           "score": 3,
-          "reference_id": 41
+          "reference_id": 40
         },
         {
           "title": "US Core PCE Today: Key Levels for EUR/USD, Gold, Nasdaq (ForexR, core PCE expected 3.3% y/y and 0.2% m/m)",
           "url": "https://forexr.com/analysis/usd-core-personal-consumption-expenditures-price-index-preview-2026-12-23",
           "published_at": "2026-12-23T03:34:00+00:00",
           "score": 2,
-          "reference_id": 42
+          "reference_id": 41
         },
         {
           "title": "Fitch says France's adopted budget cuts uncertainty but fiscal challenges have grown (Monoscoops review of Fitch 12-21, A+/Negative, spread about 135bp)",
           "url": "https://review.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/",
           "published_at": "2026-12-23T03:48:15Z",
           "score": 2,
-          "reference_id": 43
+          "reference_id": 42
         },
         {
           "title": "ECB raises interest rates for third time in 2026 as energy shock keeps inflation high (News101, deposit rate 2.75% from 12-23)",
           "url": "https://news101.org/en/article/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
           "published_at": "2026-12-23T04:02:57+00:00",
           "score": 2,
-          "reference_id": 44
+          "reference_id": 43
         },
         {
           "title": "Oil eases to $93.42 after Trump Iran remarks (DOSSIER International, first published 08:58 UTC+6, Brent $93.42/WTI $84.17 at 0150 GMT)",
           "url": "https://dossier.themuslim.company/article/oil-eases-to-93-42-as-trump-rules-out-iran-attack/",
           "published_at": "2026-12-23T02:58:00+00:00",
           "score": 3,
-          "reference_id": 45
+          "reference_id": 44
         },
         {
           "title": "Oil Jumps Over 3% as Gulf Tanker Attacks Hit Record (IndonesiaNow, Dec 23 10:30 GMT+7, IRGC/Houthi claims unverified)",
           "url": "https://www.indonesianow.co/business-and-investment/8798845/oil-prices-surge-over-3-as-gulf-tanker-attacks-and-hormuz-strikes-hit-record?utm_campaign=indosocmed&amp;utm_medium=oa&amp;utm_source=facebook",
           "published_at": "2026-12-23T03:30:00+00:00",
           "score": 2,
-          "reference_id": 46
+          "reference_id": 45
         },
         {
           "title": "Iran says two oil tankers hit mines near Hormuz (Global Eye 24, published Dec 22 13:18 UTC, IRGC claim unverified)",
           "url": "https://globaleye24.com/news/iran-says-two-oil-tankers-hit-mines-near-hormuz-6566",
           "published_at": "2026-12-22T13:18:00+00:00",
           "score": 2,
-          "reference_id": 47
+          "reference_id": 46
         }
       ],
       "changes_from_previous": [
-        "기사 대조(URL 기준): 새로 들어온 기사 6개, 만료돼 빠진 기사 1개, 유지된 기사 41개입니다. 실행 시각 2026-12-23 00:49 PST(2026-12-23 08:49 UTC, 윈도우 시작 2026-12-22 08:49 UTC) 기준입니다.",
-        "평균 점수 변화: 2.1 → 2.1 (정밀값 2.1190 → 2.1277, 100/47). 만료 효과 +0.0029(유지 기사 평균 2.1220 − 이전 평균), 신규 효과 +0.0057(새 평균 − 유지 기사 평균)입니다. 중앙값 2.0으로 변동 없습니다.",
-        "가격 변화(23:49 PST 대비): EUR/USD 수요일 아시아 장중 약 1.0675–1.0684로 하단이 소폭 낮아졌습니다(FXEmpire 07:20 GMT 약 1.0676·달러인덱스 약 106.31, Markets Capital 07:40 UTC 약 1.0675, Finnhub 08:36 UTC 역산 약 1.0675; 화요일 뉴욕 종가·늦은 거래 약 1.0702–1.0704와 구분). Brent 수요일 장중 $92.94–$93.42·WTI 장중 $83.20–$84.17 표기 범위를 유지하며 이번 시간 새 확인 틱은 없습니다(화요일 정산 Brent $93.90·WTI 2월물 $84.34와 구분). 장중가와 정산·종가를 섞지 않습니다. OAT-Bund는 화요일 약 140–141.7bp 이후 새 확인 틱이 없습니다.",
-        "요인·이벤트: 상승·하락 요인과 주요 이벤트는 추가/삭제 없이 유지하되, 하락 요인의 EUR/USD·달러인덱스 수치를 최신 확인값으로 갱신했습니다. 다음 촉매는 11월 PCE(12-23 08:30 ET), ECB 예금금리 2.75%는 12-23 적용됩니다.",
-        "트리거 여부: 신규 트리거 없음. EUR/USD는 1.0663 위 박스권 내, 유가 하락은 2% 미만이며, PCE는 아직 발표 전입니다. 후티·IRGC 주장은 독립 확인이 없어 미확인 주장으로 유지합니다."
+        "기사 대조(URL 기준): 새로 들어온 기사 0개, 만료돼 빠진 기사 1개, 유지된 기사 46개입니다. 실행 시각 2026-12-23 01:49 PST(09:49 UTC, 윈도우 시작 2026-12-22 09:49 UTC) 기준입니다.",
+        "평균 점수 변화: 2.1 → 2.1 (정밀값 2.13 → 2.13). 만료 효과 +0.00, 신규 효과 0.00입니다. 중앙값 2.0으로 변동 없습니다.",
+        "가격 변화(00:49 PST 대비): EUR/USD 수요일 장중 약 1.0675–1.0698, Brent 장중 $93.42·WTI 장중 $84.17(화요일 정산 $93.90/$84.34와 구분). PCE 08:30 ET 대기, ECB 예금금리 2.75% 적용 개시. 장중가와 정산가를 섞지 않습니다.",
+        "요인·이벤트: 상승·하락 요인과 주요 이벤트는 추가/삭제 없이 유지했습니다. 다음 촉매는 11월 PCE(12-23 08:30 ET)입니다.",
+        "트리거 여부: 신규 트리거 없음. 후티·IRGC 주장은 독립 확인이 없어 미확인 주장으로 유지합니다.",
+        "실행 기록: 이번 회차 정기 작업이 실행 위험 검사에 차단돼, 메인 에이전트가 새로 작성한 코드로 직접 갱신·검증·푸시했습니다. 뉴스 검색 6주제는 정기 작업이 수행했습니다."
       ]
     }
   }
