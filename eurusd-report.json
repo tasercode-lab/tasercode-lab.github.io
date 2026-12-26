@@ -1,338 +1,338 @@
 [
- {
-  "report_content": {
-   "market_sentiment_analysis": {
-    "summary": "<h4>📊 Executive Summary</h4><p><strong>01:49 PST — 신규 트리거 없음.</strong> 크리스마스·주말 휴장 구간이라 새 정산가는 없습니다. EUR/USD 주간 종가 표기 1.07043(+0.31%) <a href='https://borearis.com/en/analysis/articles/weekly-market-review-2026-w52/' target='_blank'>[1]</a>, 목요일 뉴욕 17시 종가 표기 1.0706(+0.27%, Morningstar/Dow Jones), ECB 기준환율 1.0695(2026-12-24)를 구분합니다. Reuters 장중 표기 약 1.0708(+0.32%)·달러인덱스 106.05(-0.28%)도 종가와 구분하며, Borearis 제공자 DXY 103.859는 출처가 달라 섞지 않습니다. 박스권 이탈로 보지 않습니다. 유가는 목요일 2월물 정산 Brent $90.80(+0.17%)·WTI $80.93(-0.44%)으로 수요일 정산 Brent $90.65·WTI $81.29와 구분합니다 <a href='https://energyreader.io/brief/22247' target='_blank'>[2]</a>. 휴장 구간 표기 Brent $90.59(2026-12-26 06:49 UTC)는 정산가가 아니며, Brent 3월물 $87.99 표기는 계약월이 달라 2월물 정산과 섞지 않습니다.</p><p>미국 11월 근원 PCE 연 3.4%·헤드라인 연 3.8%로 달러 강세 구도가 유지됩니다 <a href='https://news.trip-wave.com/core-pce-inflation-3-4-fed-hike-january/' target='_blank'>[3]</a>. ECB Schnabel은 3월 결정을 서비스 물가·임금 데이터에 연동했고(12-24 인터뷰), Stournaras는 다음 회의 인상 중단 가능성이 매우 높다고 밝혀 온도 차가 있습니다. 예금금리 2.75%는 12-23 적용됐습니다. 이란 해군·IRGC의 기뢰 주장과 후티 주장은 선박명·독립 확인이 없어 <strong>미확인 주장</strong>입니다 <a href='https://elhasel.com/en/world/story/252' target='_blank'>[4]</a>. 프랑스는 Fitch A+/Negative·2027년 적자 전망 GDP의 5.4%(12-21 코멘트)가 재확인됐고 신규 등급 조치는 없습니다. OAT-Bund 새 틱은 확인하지 못했습니다(직전 확인 약 141–142bp).</p><p>24시간 기사 42개 평균 2.4/10·중앙값 2.0로 약세 우위가 이어집니다. 분포: 2점 26개·3점 16개 (합계 42개).</p><p>분석된 기사 수: 42개 (실행 시각 2026-12-26 01:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 0개 , 2점: 26개 , 3점: 16개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 42개 = 참조 기사 42개</p>",
-    "min_score": 2,
-    "max_score": 3,
-    "average_score": 2.4,
-    "median_score": 2.0,
-    "score_distribution": "분석된 기사 수: 42개 (실행 시각 2026-12-26 01:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 0개 , 2점: 26개 , 3점: 16개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 42개 = 참조 기사 42개",
-    "recent_market_summary": "<h4>💡 Trading Implications</h4><p>01:49 PST 기준 24시간 기사 42개 평균 2.4/10·중앙값 2.0입니다. EUR/USD 주간 종가 표기 1.07043(+0.31%) <a href='https://borearis.com/en/analysis/articles/weekly-market-review-2026-w52/' target='_blank'>[1]</a>와 목요일 뉴욕 17시 종가 표기 1.0706(+0.27%, Morningstar/Dow Jones)은 박스권 이탈로 보기 어렵습니다. Brent·WTI 목요일 2월물 정산 변동 +0.17%·-0.44% <a href='https://energyreader.io/brief/22247' target='_blank'>[2]</a>는 2% 기준에 미달합니다. 크리스마스·주말 휴장으로 새 정산가가 없으니 실시간 시세를 직접 확인하세요. 정보 제공용이며 매매 조언이 아닙니다.</p>"
-   },
-   "eur_usd_up_factors": [
-    "<strong>얇은 거래 속 반등 (2026-12-24 목요일):</strong> EUR/USD 주간 종가 표기 1.07043(+0.31%) <a href='https://borearis.com/en/analysis/articles/weekly-market-review-2026-w52/' target='_blank'>[1]</a>, 목요일 뉴욕 17시 종가 표기 1.0706(+0.27%, Morningstar/Dow Jones)이나 주초 고점 아래입니다",
-    "<strong>ECB 인상·매파 발언 (12-17 결정, 12-23 적용; 12-24 Schnabel 인터뷰):</strong> 예금금리 2.75%, Schnabel은 물가 거의 4%에서 2% 복귀를 강조하고 3월 결정을 서비스 물가·임금 데이터에 연동합니다",
-    "<strong>EIA 재고 증가·목요일 유가 보합 정산 (2026-12-24):</strong> 원유 재고 +0.828백만 배럴, Brent 2월물 목요일 정산 $90.80(+0.17%)·WTI 2월물 목요일 정산 $80.93(-0.44%)으로 수요일 정산 $90.65/$81.29와 구분합니다 <a href='https://leprivatebanker.com/2026/12/25/crude-oil-update-brent-holds-near-91-after-a-13-rally-as-u-s-stocks-build-and-refining-margins-shrink/' target='_blank'>[5]</a>"
-   ],
-   "eur_usd_down_factors": [
-    "<strong>PCE 고착·달러 강세 (2026-12-23 발표):</strong> 근원 PCE 연 3.4%·헤드라인 연 3.8%, 1월 Fed 인상 기대 약 85%입니다 <a href='https://news.trip-wave.com/core-pce-inflation-3-4-fed-hike-january/' target='_blank'>[3]</a>",
-    "<strong>ECB 인상 중단 신호 (2026-12-24):</strong> Stournaras는 다음 회의에서 인상을 쉴 가능성이 매우 높다고 밝혔습니다",
-    "<strong>프랑스 재정·발행 부담 (Fitch 12-21 코멘트 재확인):</strong> 2027년 적자 전망 GDP의 5.4%·A+/Negative 유지, OAT-Bund 직전 확인 약 141–142bp(새 틱 확인 못 함). 호르무즈 공급 리스크도 하방 요인으로, 이란 해군·IRGC·후티 주장은 <strong>미확인 주장</strong>입니다 <a href='https://elhasel.com/en/world/story/252' target='_blank'>[4]</a>"
-   ],
-   "major_economic_events": [
-    "<strong>프랑스 헌법위원회 심사·공포 — 2026-12-31 전 목표:</strong> 2027 예산 채택 후 남은 법적 절차",
-    "<strong>유로존 12월 물가 속보 — 2027-01-06:</strong> ECB 전망 경로 확인",
-    "<strong>FOMC — 2027-01-26–27:</strong> 11월 PCE(근원 연 3.4%) 이후 1월 인상 기대 유지 여부"
-   ],
-   "other_key_points": [
-    "UKMTO는 금요일 사우디 주바일 북동 66해리에서 유조선이 미확인 발사체에 맞아 화재가 났다 진압됐고 승무원은 무사하다고 보고했으며, 공격자는 확인되지 않았습니다. 이란 해군·IRGC·후티 주장은 <strong>미확인 주장</strong>으로 유지합니다 <a href='https://elhasel.com/en/world/story/252' target='_blank'>[4]</a>.",
-    "OPEC+ 신규 결정 없음. 2027년 쿼터 결정은 2027-06-06 회의로 연기된 상태입니다.",
-    "후속 정리(같은 구도 재확인): 목요일 정산·UKMTO 정리 <a href='https://ontimebrief.com/en/2026/12/25/brent-steadies-at-90-80-after-3-46-slide-on-trumps-iran-remarks/' target='_blank'>[6]</a>, IRGC 추가 기뢰 주장(미확인 주장) <a href='https://www.newspointapp.com/english/world/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc-ianslive/articleshow/1450482001a0b1c84f5d69ccf182a9d26e2bef8b' target='_blank'>[7]</a>, IRGC 추가 기뢰 주장(미확인 주장) <a href='https://gradientebusiness.com/news/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc' target='_blank'>[8]</a>, PCE 근원 연 3.4% <a href='https://talkmarkets.com/article/fed-gets-another-warning-as-inflation-reaches-a-3-year-high' target='_blank'>[9]</a>, 목요일 종가 표기 1.07100 <a href='https://xirolink.com/insights/market-insight-2026-12-25' target='_blank'>[10]</a>, 목요일 정산 Brent $90.80·WTI $80.93 <a href='https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/' target='_blank'>[11]</a>, 미국 측 부인·해상센터 미확인(미확인 주장) <a href='https://zarknews.com/bessent-rejects-iran-hormuz-mine-claims/' target='_blank'>[12]</a>, 호르무즈 통항 감소·기뢰 주장(미확인 주장) <a href='https://samawarnews.com/stories/2026-12-25-us-iran-hormuz-mine-claims/' target='_blank'>[13]</a>, 달러 약세·EUR/USD 약 1.071 장중 <a href='https://www.financialmarkets.com/article/dollar-slips-despite-signs-of-a-wider-us-rate-advantage-over-europe' target='_blank'>[14]</a>, 크리스마스 런던 픽스 없음·목요일 DXY 106.05 <a href='https://global-view.com/market-desk/christmas-day-fix-dollar-weekly-streak/' target='_blank'>[15]</a>, PCE·1월 인상 기대 약 85% <a href='https://pomegra.io/news/core-pce-hits-34-raising-fed-rate-hike-odds-for-january' target='_blank'>[16]</a>, 금요일 도쿄 구간 1.0693–1.0705 <a href='https://www.gogojungle.co.jp/en/finance/navi/articles/136870' target='_blank'>[17]</a>, EUR/USD 1.0710(12-25 14:28 GMT) <a href='https://www.macroherald.com/dollar-hits-strongest-level-versus-euro-since-march-2025/' target='_blank'>[18]</a>, 휴장 구간 WTI $80.93 보합 표기 <a href='https://bakkenwire.com/article/oil-markets-hold-steady-on-christmas-bakken-differential-at-dollar342-2026-12-25-ixvlp' target='_blank'>[19]</a>, IRGC 추가 기뢰 주장(미확인 주장) <a href='https://www.newkerala.com/news/a/two-more-tankers-catch-fire-after-hitting-naval-450.htm' target='_blank'>[20]</a>, PCE 후속 정리 <a href='https://briefme.com/story/the-feds-preferred-inflation-gauge-rose-3-8-in-november-and-core-prices-rose-at-the-fastest-pace-since-2023/' target='_blank'>[21]</a>, 주간 정리(달러 랠리 정체) <a href='https://jafx.com/briefings/25-12-2026/week-in-review/' target='_blank'>[22]</a>, 주간 랩 EUR/USD 1.06986 <a href='https://forexr.com/analysis/forex-week-wrap-2026-12-25' target='_blank'>[23]</a>, EUR 펄스(1.0662 저점·1.0700 상단) <a href='https://jafx.com/market-pulse/eur/25-12-2026/' target='_blank'>[24]</a>, Stournaras 중단 발언 <a href='https://businessnews.com.my/ecb-pause-rate-hikes-stournaras/' target='_blank'>[25]</a>, USD 펄스(DXY 약 106.20–106.30) <a href='https://jafx.com/market-pulse/usd/25-12-2026/' target='_blank'>[26]</a>, IRGC 네 척 기뢰 주장(미확인 주장) <a href='https://elhasel.com/en/world/story/252' target='_blank'>[4]</a>, 금요일 세션 종가 표기 1.07041(22:00 UK) <a href='https://forexelo.com/today/eur-usd/2026-12-25/' target='_blank'>[27]</a>, IRGC 네 척 기뢰 주장(미확인 주장) <a href='https://s2sorigineconomictimes.timesofindia.co.in/news/defence/iran-claims-four-oil-tankers-hit-naval-mines-in-strait-of-hormuz-in-a-single-day/articleshow/137051206.cms' target='_blank'>[28]</a>, PCE·1월 인상 기대 85.0% <a href='https://insightbriefnews.com/en/a/pce-3-4-4-6-161-9-yen-january-27-20261226.html' target='_blank'>[29]</a>, 푸자이라 화재 영상(원인 미확인)·IRGC 여섯 척 주장(미확인 주장) <a href='https://mananews.ai/2026-12-25-evening/tankers-burn-militia-claims-kuwait-attack/' target='_blank'>[30]</a>, 증류유 재고 +1.7백만 배럴·Brent 장중 $89.90(수요일 표기, 목요일 정산과 구분) <a href='https://energyreader.io/brief/22286' target='_blank'>[31]</a>, PCE 근원 연 3.4%·1월 인상 기대 85–88% <a href='https://shortvertical.substack.com/p/state-of-the-economy-dec-25-2026' target='_blank'>[32]</a>, 크리스마스 전망(EUR/USD 1.070–1.071·목요일 정산 Brent $90.80·WTI $80.93) <a href='https://mqlfix.top/news/market-outlook-2026-12-26' target='_blank'>[33]</a>, 프랑스 Fitch A+/Negative·2027 적자 전망 GDP 5.4% 재확인 <a href='https://www.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/' target='_blank'>[34]</a>, IRGC 네 척 기뢰 주장·걸프 원유 위협(미확인 주장) <a href='https://satarcode.com/en/markets/2026-12-26-iran-four-tanker-fires-oil-ai-threat-kuwait' target='_blank'>[35]</a>, IRGC 네 척 기뢰 주장 후속(미확인 주장) <a href='https://en.abna24.com/news/1905734/IRGC-said-four-oil-tankers-struck-naval-mines-near-Strait-of' target='_blank'>[36]</a>, 주간 전망 EUR/USD 종가 표기 1.0700·Brent 3월물 $87.99(2월물 목요일 정산 $90.80과 계약월 구분) <a href='https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-28-january-01-2027' target='_blank'>[37]</a>, IRGC 네 척 기뢰 주장 후속(미확인 주장) <a href='https://www.tbsnews.net/worldbiz/middle-east/iran-says-four-oil-tankers-explode-after-hitting-naval-mines-hormuz-strait' target='_blank'>[38]</a>, 러시아 유가스 수입·Brent 휴장 구간 표기 $90.59(2026-12-26 06:49 UTC, 정산가 아님) <a href='https://energyreader.io/brief/22310' target='_blank'>[39]</a>, 주간 정리 EUR/USD 종가 표기 1.07043(+0.31%)·제공자 DXY 103.859(Reuters 106.05와 구분) <a href='https://borearis.com/en/analysis/articles/weekly-market-review-2026-w52/' target='_blank'>[1]</a>, IRGC 네 척 기뢰 주장 후속(미확인 주장) <a href='https://www.newspointapp.com/english/world/iranian-navy-claims-four-oil-tankers-hit-sea-mines-in-strait-of-hormuz-dailykiran/articleshow/1450482011802c9e980362c54a560a7f65b21186' target='_blank'>[40]</a>, EUR 무기한선물 휴장 구간 표기 1.0710(2026-12-26 09:34 UTC, 목요일 종가와 구분) <a href='https://swiftedge.uk/eurusd/2026-12-26' target='_blank'>[41]</a>, 주간 원자재 정리(목요일 2월물 정산 Brent $90.80·WTI $80.93·근원 PCE 연 3.4%) <a href='https://kimkj.com/en/economy-board/?mod=document&uid=26135' target='_blank'>[42]</a>."
-   ],
-   "reference_articles": [
-    {
-     "reference_id": 1,
-     "title": "Weekly Market Recap: Hang Seng Leads Gains as Gold Slips; Dollar and Next Week's Focus (Borearis, EUR/USD week close 1.07043 +0.31%, DXY 103.859 +0.13% weekly — provider DXY differs from Reuters 106.05, kept separate)",
-     "url": "https://borearis.com/en/analysis/articles/weekly-market-review-2026-w52/",
-     "published_at": "2026-12-26T11:04:43+08:00",
-     "score": 3
-    },
-    {
-     "reference_id": 2,
-     "title": "Brent settles at $90.80 after Trump rules out immediate Iran strike, heading for 48% annual gain (EnergyReader, Brent Thu settlement $90.80 +0.17%, WTI Thu settlement $80.93 -0.44%; holiday quote Brent $90.59 at 12:49 UTC Fri distinguished)",
-     "url": "https://energyreader.io/brief/22247",
-     "published_at": "2026-12-25T13:37:00+00:00",
-     "score": 3
-    },
-    {
-     "reference_id": 3,
-     "title": "Core PCE Inflation Hits 3.4%, Keeping a January Fed Hike in Play (WaveWire, core PCE 3.4% YoY Nov, headline 3.8%, Jan hike odds about 85%)",
-     "url": "https://news.trip-wave.com/core-pce-inflation-3-4-fed-hike-january/",
-     "published_at": "2026-12-25T06:34:34-05:00",
-     "score": 2
-    },
-    {
-     "reference_id": 4,
-     "title": "Iran says four oil tankers damaged near Hormuz (Elhasel/Al Jazeera/Anadolu, IRGC Friday four-tanker mine claim, no independent confirmation, unverified claim; Ras Isa strike report)",
-     "url": "https://elhasel.com/en/world/story/252",
-     "published_at": "2026-12-26T03:12:00+02:00",
-     "score": 2
-    },
-    {
-     "reference_id": 5,
-     "title": "Crude Oil Update: Brent Holds Near $91 After a 13% Rally (The Private Banker, Feb Brent Thu settlement $90.80 +0.2%, WTI $80.93; EIA stocks +0.8M bbl, OPEC+ 2027 targets deferred)",
-     "url": "https://leprivatebanker.com/2026/12/25/crude-oil-update-brent-holds-near-91-after-a-13-rally-as-u-s-stocks-build-and-refining-margins-shrink/",
-     "published_at": "2026-12-25T12:47:18+00:00",
-     "score": 3
-    },
-    {
-     "reference_id": 6,
-     "title": "Brent steadies at $90.80 after 3.46% slide on Trump's Iran remarks (OnTimeBrief/Reuters, Brent Thu settlement $90.80 +0.17%, WTI Thu settlement $80.93 -0.44%; UKMTO two tankers off Oman; Houthi claims unverified)",
-     "url": "https://ontimebrief.com/en/2026/12/25/brent-steadies-at-90-80-after-3-46-slide-on-trumps-iran-remarks/",
-     "published_at": "2026-12-25T10:29:26+00:00",
-     "score": 3
-    },
-    {
-     "reference_id": 7,
-     "title": "Two more tankers catch fire after hitting naval mines near Strait of Hormuz: IRGC (NewsPoint/IANS, IRGC additional two-tanker claim, no vessel names, unverified claim)",
-     "url": "https://www.newspointapp.com/english/world/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc-ianslive/articleshow/1450482001a0b1c84f5d69ccf182a9d26e2bef8b",
-     "published_at": "2026-12-25T16:52:19+05:30",
-     "score": 2
-    },
-    {
-     "reference_id": 8,
-     "title": "Two more tankers catch fire after hitting naval mines near Strait of Hormuz: IRGC (Gradiente/ANI, IRGC additional two-tanker claim, no independent confirmation, unverified claim)",
-     "url": "https://gradientebusiness.com/news/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc",
-     "published_at": "2026-12-25T17:44:00+05:30",
-     "score": 2
-    },
-    {
-     "reference_id": 9,
-     "title": "Fed Gets Another Warning As Inflation Reaches A 3-Year High (TalkMarkets, core PCE 3.4% YoY Nov, headline 3.8%, Jan hike expectations)",
-     "url": "https://talkmarkets.com/article/fed-gets-another-warning-as-inflation-reaches-a-3-year-high",
-     "published_at": "2026-12-25T12:53:00+00:00",
-     "score": 2
-    },
-    {
-     "reference_id": 10,
-     "title": "Market insight 25 Dec 2026 (XiroLink, EUR/USD last-session close 1.07100 +0.36% Thu, data as of 2026-12-25 15:02 UTC)",
-     "url": "https://xirolink.com/insights/market-insight-2026-12-25",
-     "published_at": "2026-12-25T15:02:00+00:00",
-     "score": 3
-    },
-    {
-     "reference_id": 11,
-     "title": "Christmas Oil Update: Oil Markets Closed for Christmas as Brent Holds Above US$90 (EnergyNow, Brent Feb Thu settlement $90.80 +0.17%, WTI Feb Thu settlement $80.93 -0.44%)",
-     "url": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/",
-     "published_at": "2026-12-25T05:35:00-06:00",
-     "score": 3
-    },
-    {
-     "reference_id": 12,
-     "title": "Bessent Calls Iran's Hormuz Mine Claims a Lie, and the Maritime Center Says No Authority Has Confirmed Them (Zark News, IRGC claims unverified)",
-     "url": "https://zarknews.com/bessent-rejects-iran-hormuz-mine-claims/",
-     "published_at": "2026-12-25T05:44:20-05:00",
-     "score": 2
-    },
-    {
-     "reference_id": 13,
-     "title": "US calls Iran's Hormuz mine claims lies as traffic falls (Samawar, Iran army 14-vessel claim unverified, crossings down)",
-     "url": "https://samawarnews.com/stories/2026-12-25-us-iran-hormuz-mine-claims/",
-     "published_at": "2026-12-25T14:37:00+03:00",
-     "score": 2
-    },
-    {
-     "reference_id": 14,
-     "title": "Dollar Slips Despite Signs of a Wider U.S. Rate Advantage Over Europe (FinancialMarkets, Thu DXY about 105.76 -0.4%, EUR/USD about 1.071 +0.3% intraday)",
-     "url": "https://www.financialmarkets.com/article/dollar-slips-despite-signs-of-a-wider-us-rate-advantage-over-europe",
-     "published_at": "2026-12-25T15:09:28.966Z",
-     "score": 3
-    },
-    {
-     "reference_id": 15,
-     "title": "London Fix: No Christmas Day Fix as Dollar Streak Slips (Global-View, no 25 Dec WM/Reuters fix, Thu DXY 106.05 -0.28%, EUR/USD 1.0708 +0.32%)",
-     "url": "https://global-view.com/market-desk/christmas-day-fix-dollar-weekly-streak/",
-     "published_at": "2026-12-25T16:11:32+00:00",
-     "score": 3
-    },
-    {
-     "reference_id": 16,
-     "title": "Core PCE Hits 3.4%, Raising Fed Rate Hike Odds for January (Pomegra, core PCE 3.4% YoY Nov, headline 3.8%, Jan hike odds about 85%)",
-     "url": "https://pomegra.io/news/core-pce-hits-34-raising-fed-rate-hike-odds-for-january",
-     "published_at": "2026-12-25T11:35:21.226+00:00",
-     "score": 2
-    },
-    {
-     "reference_id": 17,
-     "title": "12/25 Night EUR/USD: Trading sideways around 1.0700, below last night's 1.0717 (GogoJungle, Tokyo range 1.0693-1.0705 Fri, daily chart bearish, Christmas closure)",
-     "url": "https://www.gogojungle.co.jp/en/finance/navi/articles/136870",
-     "published_at": "2026-12-25T11:00:00.000Z",
-     "score": 2
-    },
-    {
-     "reference_id": 18,
-     "title": "Dollar hits strongest level versus euro since March 2025 (MacroHerald, EUR/USD 1.0710 at 14:28 GMT 25 Dec, Fed/ECB both hiked in December)",
-     "url": "https://www.macroherald.com/dollar-hits-strongest-level-versus-euro-since-march-2025/",
-     "published_at": "2026-12-25T14:19:46+00:00",
-     "score": 2
-    },
-    {
-     "reference_id": 19,
-     "title": "Oil Markets Hold Steady on Christmas, Bakken Differential at -$3.42 (BakkenWire, WTI $80.93 unchanged Fri holiday quote, Brent $88.22 static quote distinguished from Thu Feb settlement $90.80)",
-     "url": "https://bakkenwire.com/article/oil-markets-hold-steady-on-christmas-bakken-differential-at-dollar342-2026-12-25-ixvlp",
-     "published_at": "2026-12-25T17:16:21.143Z",
-     "score": 3
-    },
-    {
-     "reference_id": 20,
-     "title": "IRGC says two oil tankers catch fire after hitting mines near Strait of Hormuz (NewKerala/IANS, IRGC additional two-tanker claim, no vessel names, unverified claim)",
-     "url": "https://www.newkerala.com/news/a/two-more-tankers-catch-fire-after-hitting-naval-450.htm",
-     "published_at": "2026-12-25T18:24:10+05:30",
-     "score": 2
-    },
-    {
-     "reference_id": 21,
-     "title": "The Fed's Preferred Inflation Gauge Rose 3.8% in November, and Core Prices Rose at the Fastest Pace Since 2023 (Briefme/AP, headline PCE 3.8% YoY Nov, core PCE 3.4% YoY, Q3 GDP 4.3%)",
-     "url": "https://briefme.com/story/the-feds-preferred-inflation-gauge-rose-3-8-in-november-and-core-prices-rose-at-the-fastest-pace-since-2023/",
-     "published_at": "2026-12-25T18:28:00+00:00",
-     "score": 2
-    },
-    {
-     "reference_id": 22,
-     "title": "Week in Review, 25 Dec 2026: Dollar rally stalls as US-China trade truce extended",
-     "url": "https://jafx.com/briefings/25-12-2026/week-in-review/",
-     "published_at": "2026-12-25T22:15:00+00:00",
-     "score": 3
-    },
-    {
-     "reference_id": 23,
-     "title": "Forex Market Wrap: Currencies End Mixed Ahead of the Weekend",
-     "url": "https://forexr.com/analysis/forex-week-wrap-2026-12-25",
-     "published_at": "2026-12-25T22:32:00+00:00",
-     "score": 3
-    },
-    {
-     "reference_id": 24,
-     "title": "EUR news analysis, 25 December 2026: AI Market Pulse (JAFX, EUR heavy near 21-month lows 1.0662 capped at 1.0700, bearish bias; read 15:14 UTC)",
-     "url": "https://jafx.com/market-pulse/eur/25-12-2026/",
-     "published_at": "2026-12-25T15:14:00+00:00",
-     "score": 2
-    },
-    {
-     "reference_id": 25,
-     "title": "ECB Likely to Pause Rate Hikes After 3 Increases, Stournaras Says (BusinessNews Malaysia/Reuters, deposit rate 2.75%, 60% chance of March move)",
-     "url": "https://businessnews.com.my/ecb-pause-rate-hikes-stournaras/",
-     "published_at": "2026-12-26T01:29:18+08:00",
-     "score": 2
-    },
-    {
-     "reference_id": 26,
-     "title": "USD news analysis, 25 December 2026: AI Market Pulse (JAFX, USD firm near 21-month highs DXY about 106.20-106.30, Jan Fed hike odds about 85%; read 20:54 UTC)",
-     "url": "https://jafx.com/market-pulse/usd/25-12-2026/",
-     "published_at": "2026-12-25T20:54:00+00:00",
-     "score": 2
-    },
-    {
-     "reference_id": 27,
-     "title": "EUR/USD on Friday 25 December 2026: session ranges, pivots and what moved it (Forexelo, Fri session close 1.07041 at 22:00 UK, range 1.07041-1.07081, updated 26 Dec 01:42 UK)",
-     "url": "https://forexelo.com/today/eur-usd/2026-12-25/",
-     "published_at": "2026-12-26T01:42:00+00:00",
-     "score": 3
-    },
-    {
-     "reference_id": 28,
-     "title": "Iran claims four oil tankers hit naval mines in Strait of Hormuz in a single day (Economic Times/IRNA, IRGC Friday four-tanker mine claim, no vessel names, no independent confirmation, unverified claim)",
-     "url": "https://s2sorigineconomictimes.timesofindia.co.in/news/defence/iran-claims-four-oil-tankers-hit-naval-mines-in-strait-of-hormuz-in-a-single-day/articleshow/137051206.cms",
-     "published_at": "2026-12-26T06:29:00+05:30",
-     "score": 2
-    },
-    {
-     "reference_id": 29,
-     "title": "3.4%, 4.6% and 161.9 yen — the last inflation print before the January vote (Insight Brief, core PCE 3.4% YoY Nov, headline 3.8%, Jan hike odds 85.0%, DXY 106.06 Dec 24 close)",
-     "url": "https://insightbriefnews.com/en/a/pce-3-4-4-6-161-9-yen-january-27-20261226.html",
-     "published_at": "2026-12-26T11:30:00+09:00",
-     "score": 2
-    },
-    {
-     "reference_id": 30,
-     "title": "Tankers burn off Fujairah and near Al Jubail as Iran claims six mine strikes in a day (MANA News, UKMTO Jubail tanker confirmed, Fujairah fire cause unconfirmed, IRGC six-tanker claim unverified, Bessent rejects)",
-     "url": "https://mananews.ai/2026-12-25-evening/tankers-burn-militia-claims-kuwait-attack/",
-     "published_at": "2026-12-26T03:00:00Z",
-     "score": 2
-    },
-    {
-     "reference_id": 31,
-     "title": "US distillate stocks rise 1.7 million barrels but stay 3% below five-year average as Brent slips under $90 on ceasefire news (EnergyReader, EIA distillate +1.7M bbl week ended 18 Dec, Brent intraday $89.90 -0.83% Wed ceasefire headline distinguished from Thu settlement $90.80)",
-     "url": "https://energyreader.io/brief/22286",
-     "published_at": "2026-12-26T00:29:00+00:00",
-     "score": 3
-    },
-    {
-     "reference_id": 32,
-     "title": "State of the Economy - Dec 25 2026 (ShortVertical, refreshed 25 Dec 20:30 ET; core PCE 3.4% YoY Nov, Jan Fed hike odds 85-88%, Brent Thu settlement $90.80)",
-     "url": "https://shortvertical.substack.com/p/state-of-the-economy-dec-25-2026",
-     "published_at": "2026-12-25T20:30:00-05:00",
-     "score": 2
-    },
-    {
-     "reference_id": 33,
-     "title": "Dec 26 Market Outlook: Gold Parked at $3,637 Over Christmas (MQLFix, EUR/USD thin Friday quotes 1.070-1.071, DXY 106.05-106.15, Brent Feb Thu settlement $90.80 +0.17%, WTI Feb Thu settlement $80.93 -0.44%)",
-     "url": "https://mqlfix.top/news/market-outlook-2026-12-26",
-     "published_at": "2026-12-26T00:50:34.431Z",
-     "score": 3
-    },
-    {
-     "reference_id": 34,
-     "title": "Fitch says France's adopted budget cuts uncertainty but fiscal challenges have grown (Monoscoops/Fitch 21 Dec comment, France A+/Negative, 2027 deficit forecast 5.4% of GDP, spreads about 135bp in Fitch comment; no new rating action)",
-     "url": "https://www.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/",
-     "published_at": "2026-12-26T03:59:06Z",
-     "score": 2
-    },
-    {
-     "reference_id": 35,
-     "title": "Iran claims four tanker fires, threatens Gulf oil and AI sites (satarcode, IRGC four-tanker mine claim unverified, none named; Brent Thu settlement $90.80)",
-     "url": "https://satarcode.com/en/markets/2026-12-26-iran-four-tanker-fires-oil-ai-threat-kuwait",
-     "published_at": "2026-12-26T08:55:00+03:00",
-     "score": 2
-    },
-    {
-     "reference_id": 36,
-     "title": "IRGC said four oil tankers struck naval mines near Strait of Hormuz (ABNA24, IRGC claim unverified, no independent confirmation)",
-     "url": "https://en.abna24.com/news/1905734/IRGC-said-four-oil-tankers-struck-naval-mines-near-Strait-of",
-     "published_at": "2026-12-26T05:56:29Z",
-     "score": 2
-    },
-    {
-     "reference_id": 37,
-     "title": "Forex and Crypto Forecast December 28 – January 1: Fed Minutes (NordFX, EUR/USD week close 1.0700 +0.31%, Brent March contract $87.99 distinct from Feb settlement $90.80, core PCE 3.4%)",
-     "url": "https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-28-january-01-2027",
-     "published_at": "2026-12-26T06:49:42+00:00",
-     "score": 2
-    },
-    {
-     "reference_id": 38,
-     "title": "Iran says four oil tankers explode after hitting naval mines in Hormuz Strait (TBS News/UNB/Xinhua, IRGC four-tanker claim unverified, no independent confirmation)",
-     "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-says-four-oil-tankers-explode-after-hitting-naval-mines-hormuz-strait",
-     "published_at": "2026-12-26T13:05:00+06:00",
-     "score": 2
-    },
-    {
-     "reference_id": 39,
-     "title": "Russia's 2026 oil and gas revenue heads for a six-year low despite a 50% Brent surge (EnergyReader, Brent live quote $90.59 at 2026-12-26 06:49 UTC not a settlement, OPEC+ Q1 2027 hold expected per Reuters sources)",
-     "url": "https://energyreader.io/brief/22310",
-     "published_at": "2026-12-26T07:17:00+00:00",
-     "score": 3
-    },
-    {
-     "reference_id": 40,
-     "title": "Iranian Navy Claims Four Oil Tankers Hit Sea Mines in Strait of Hormuz (NewsPoint/Daily Kiran, IRGC four-tanker mine claim unverified, no independent confirmation)",
-     "url": "https://www.newspointapp.com/english/world/iranian-navy-claims-four-oil-tankers-hit-sea-mines-in-strait-of-hormuz-dailykiran/articleshow/1450482011802c9e980362c54a560a7f65b21186",
-     "published_at": "2026-12-26T13:18:03+05:30",
-     "score": 2
-    },
-    {
-     "reference_id": 41,
-     "title": "EUR/USD 26 Dec 2026: positioning, call/put wall alternative (SwiftEdge, EUR perpetual 1.0710 at 09:34 UTC 26 Dec, range 1.0706-1.0717, holiday thin trade distinguished from Thu close)",
-     "url": "https://swiftedge.uk/eurusd/2026-12-26",
-     "published_at": "2026-12-26T09:34:00+00:00",
-     "score": 3
-    },
-    {
-     "reference_id": 42,
-     "title": "Global Commodity and Agriculture Weekly Review 2026-12-26 (KimKJ, reference 00:00 KST 26 Dec; Brent Feb Thu settlement $90.80, WTI Feb Thu settlement $80.93, core PCE 3.4% YoY Nov, DXY 106.03-106.21 Thu)",
-     "url": "https://kimkj.com/en/economy-board/?mod=document&uid=26135",
-     "published_at": "2026-12-26T00:00:00+09:00",
-     "score": 2
+  {
+    "report_content": {
+      "market_sentiment_analysis": {
+        "summary": "<h4>📊 Executive Summary</h4><p><strong>02:49 PST — 신규 트리거 없음.</strong> 크리스마스·주말 휴장 구간이라 새 정산가는 없습니다. EUR/USD 주간 종가 표기 1.07043(+0.31%) <a href='https://borearis.com/en/analysis/articles/weekly-market-review-2026-w52/' target='_blank'>[1]</a>, 목요일 뉴욕 17시 종가 표기 1.0706(+0.27%, Morningstar/Dow Jones), ECB 기준환율 1.0695(2026-12-24)를 구분합니다. Reuters 장중 표기 약 1.0708(+0.32%)·달러인덱스 106.05(-0.28%)도 종가와 구분하며, Borearis 제공자 DXY 103.859는 출처가 달라 섞지 않습니다. 박스권 이탈로 보지 않습니다. 유가는 목요일 2월물 정산 Brent $90.80(+0.17%)·WTI $80.93(-0.44%)으로 수요일 정산 Brent $90.65·WTI $81.29와 구분합니다 <a href='https://energyreader.io/brief/22247' target='_blank'>[2]</a>. 휴장 구간 표기 Brent $90.59(2026-12-26 06:49 UTC)는 정산가가 아니며, Brent 3월물 $87.99 표기는 계약월이 달라 2월물 정산과 섞지 않습니다.</p><p>미국 11월 근원 PCE 연 3.4%·헤드라인 연 3.8%로 달러 강세 구도가 유지됩니다 <a href='https://news.trip-wave.com/core-pce-inflation-3-4-fed-hike-january/' target='_blank'>[3]</a>. ECB Schnabel은 3월 결정을 서비스 물가·임금 데이터에 연동했고(12-24 인터뷰), Stournaras는 다음 회의 인상 중단 가능성이 매우 높다고 밝혀 온도 차가 있습니다. 예금금리 2.75%는 12-23 적용됐습니다. 이란 해군·IRGC의 기뢰 주장과 후티 주장은 선박명·독립 확인이 없어 <strong>미확인 주장</strong>입니다 <a href='https://elhasel.com/en/world/story/252' target='_blank'>[4]</a>. 프랑스는 Fitch A+/Negative·2027년 적자 전망 GDP의 5.4%(12-21 코멘트)가 재확인됐고 신규 등급 조치는 없습니다. OAT-Bund 새 틱은 확인하지 못했습니다(직전 확인 약 141–142bp).</p><p>24시간 기사 42개 평균 2.4/10·중앙값 2.0로 약세 우위가 이어집니다. 분포: 2점 27개·3점 15개 (합계 42개).</p><p>분석된 기사 수: 42개 (실행 시각 2026-12-26 02:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 0개 , 2점: 27개 , 3점: 15개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 42개 = 참조 기사 42개</p>",
+        "min_score": 2,
+        "max_score": 3,
+        "average_score": 2.4,
+        "median_score": 2.0,
+        "score_distribution": "분석된 기사 수: 42개 (실행 시각 2026-12-26 02:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 0개 , 2점: 27개 , 3점: 15개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 42개 = 참조 기사 42개",
+        "recent_market_summary": "<h4>💡 Trading Implications</h4><p>02:49 PST 기준 24시간 기사 42개 평균 2.4/10·중앙값 2.0입니다. EUR/USD 주간 종가 표기 1.07043(+0.31%) <a href='https://borearis.com/en/analysis/articles/weekly-market-review-2026-w52/' target='_blank'>[1]</a>와 목요일 뉴욕 17시 종가 표기 1.0706(+0.27%, Morningstar/Dow Jones)은 박스권 이탈로 보기 어렵습니다. Brent·WTI 목요일 2월물 정산 변동 +0.17%·-0.44% <a href='https://energyreader.io/brief/22247' target='_blank'>[2]</a>는 2% 기준에 미달합니다. 크리스마스·주말 휴장으로 새 정산가가 없으니 실시간 시세를 직접 확인하세요. 정보 제공용이며 매매 조언이 아닙니다.</p>"
+      },
+      "eur_usd_up_factors": [
+        "<strong>얇은 거래 속 반등 (2026-12-24 목요일):</strong> EUR/USD 주간 종가 표기 1.07043(+0.31%) <a href='https://borearis.com/en/analysis/articles/weekly-market-review-2026-w52/' target='_blank'>[1]</a>, 목요일 뉴욕 17시 종가 표기 1.0706(+0.27%, Morningstar/Dow Jones)이나 주초 고점 아래입니다",
+        "<strong>ECB 인상·매파 발언 (12-17 결정, 12-23 적용; 12-24 Schnabel 인터뷰):</strong> 예금금리 2.75%, Schnabel은 물가 거의 4%에서 2% 복귀를 강조하고 3월 결정을 서비스 물가·임금 데이터에 연동합니다",
+        "<strong>EIA 재고 증가·목요일 유가 보합 정산 (2026-12-24):</strong> 원유 재고 +0.828백만 배럴, Brent 2월물 목요일 정산 $90.80(+0.17%)·WTI 2월물 목요일 정산 $80.93(-0.44%)으로 수요일 정산 $90.65/$81.29와 구분합니다 <a href='https://leprivatebanker.com/2026/12/25/crude-oil-update-brent-holds-near-91-after-a-13-rally-as-u-s-stocks-build-and-refining-margins-shrink/' target='_blank'>[5]</a>"
+      ],
+      "eur_usd_down_factors": [
+        "<strong>PCE 고착·달러 강세 (2026-12-23 발표):</strong> 근원 PCE 연 3.4%·헤드라인 연 3.8%, 1월 Fed 인상 기대 약 85%입니다 <a href='https://news.trip-wave.com/core-pce-inflation-3-4-fed-hike-january/' target='_blank'>[3]</a>",
+        "<strong>ECB 인상 중단 신호 (2026-12-24):</strong> Stournaras는 다음 회의에서 인상을 쉴 가능성이 매우 높다고 밝혔습니다",
+        "<strong>프랑스 재정·발행 부담 (Fitch 12-21 코멘트 재확인):</strong> 2027년 적자 전망 GDP의 5.4%·A+/Negative 유지, OAT-Bund 직전 확인 약 141–142bp(새 틱 확인 못 함). 호르무즈 공급 리스크도 하방 요인으로, 이란 해군·IRGC·후티 주장은 <strong>미확인 주장</strong>입니다 <a href='https://elhasel.com/en/world/story/252' target='_blank'>[4]</a>"
+      ],
+      "major_economic_events": [
+        "<strong>프랑스 헌법위원회 심사·공포 — 2026-12-31 전 목표:</strong> 2027 예산 채택 후 남은 법적 절차",
+        "<strong>유로존 12월 물가 속보 — 2027-01-06:</strong> ECB 전망 경로 확인",
+        "<strong>FOMC — 2027-01-26–27:</strong> 11월 PCE(근원 연 3.4%) 이후 1월 인상 기대 유지 여부"
+      ],
+      "other_key_points": [
+        "UKMTO는 금요일 사우디 주바일 북동 66해리에서 유조선이 미확인 발사체에 맞아 화재가 났다 진압됐고 승무원은 무사하다고 보고했으며, 공격자는 확인되지 않았습니다. 이란 해군·IRGC·후티 주장은 <strong>미확인 주장</strong>으로 유지합니다 <a href='https://elhasel.com/en/world/story/252' target='_blank'>[4]</a>.",
+        "OPEC+ 신규 결정 없음. 2027년 쿼터 결정은 2027-06-06 회의로 연기된 상태입니다.",
+        "후속 정리(같은 구도 재확인): IRGC 추가 기뢰 주장(미확인 주장) <a href='https://www.newspointapp.com/english/world/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc-ianslive/articleshow/1450482001a0b1c84f5d69ccf182a9d26e2bef8b' target='_blank'>[6]</a>, IRGC 추가 기뢰 주장(미확인 주장) <a href='https://gradientebusiness.com/news/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc' target='_blank'>[7]</a>, PCE 근원 연 3.4% <a href='https://talkmarkets.com/article/fed-gets-another-warning-as-inflation-reaches-a-3-year-high' target='_blank'>[8]</a>, 목요일 종가 표기 1.07100 <a href='https://xirolink.com/insights/market-insight-2026-12-25' target='_blank'>[9]</a>, 목요일 정산 Brent $90.80·WTI $80.93 <a href='https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/' target='_blank'>[10]</a>, 호르무즈 통항 감소·기뢰 주장(미확인 주장) <a href='https://samawarnews.com/stories/2026-12-25-us-iran-hormuz-mine-claims/' target='_blank'>[11]</a>, 달러 약세·EUR/USD 약 1.071 장중 <a href='https://www.financialmarkets.com/article/dollar-slips-despite-signs-of-a-wider-us-rate-advantage-over-europe' target='_blank'>[12]</a>, 크리스마스 런던 픽스 없음·목요일 DXY 106.05 <a href='https://global-view.com/market-desk/christmas-day-fix-dollar-weekly-streak/' target='_blank'>[13]</a>, PCE·1월 인상 기대 약 85% <a href='https://pomegra.io/news/core-pce-hits-34-raising-fed-rate-hike-odds-for-january' target='_blank'>[14]</a>, 금요일 도쿄 구간 1.0693–1.0705 <a href='https://www.gogojungle.co.jp/en/finance/navi/articles/136870' target='_blank'>[15]</a>, EUR/USD 1.0710(12-25 14:28 GMT) <a href='https://www.macroherald.com/dollar-hits-strongest-level-versus-euro-since-march-2025/' target='_blank'>[16]</a>, 휴장 구간 WTI $80.93 보합 표기 <a href='https://bakkenwire.com/article/oil-markets-hold-steady-on-christmas-bakken-differential-at-dollar342-2026-12-25-ixvlp' target='_blank'>[17]</a>, IRGC 추가 기뢰 주장(미확인 주장) <a href='https://www.newkerala.com/news/a/two-more-tankers-catch-fire-after-hitting-naval-450.htm' target='_blank'>[18]</a>, PCE 후속 정리 <a href='https://briefme.com/story/the-feds-preferred-inflation-gauge-rose-3-8-in-november-and-core-prices-rose-at-the-fastest-pace-since-2023/' target='_blank'>[19]</a>, 주간 정리(달러 랠리 정체) <a href='https://jafx.com/briefings/25-12-2026/week-in-review/' target='_blank'>[20]</a>, 주간 랩 EUR/USD 1.06986 <a href='https://forexr.com/analysis/forex-week-wrap-2026-12-25' target='_blank'>[21]</a>, EUR 펄스(1.0662 저점·1.0700 상단) <a href='https://jafx.com/market-pulse/eur/25-12-2026/' target='_blank'>[22]</a>, Stournaras 중단 발언 <a href='https://businessnews.com.my/ecb-pause-rate-hikes-stournaras/' target='_blank'>[23]</a>, USD 펄스(DXY 약 106.20–106.30) <a href='https://jafx.com/market-pulse/usd/25-12-2026/' target='_blank'>[24]</a>, IRGC 네 척 기뢰 주장(미확인 주장) <a href='https://elhasel.com/en/world/story/252' target='_blank'>[4]</a>, 금요일 세션 종가 표기 1.07041(22:00 UK) <a href='https://forexelo.com/today/eur-usd/2026-12-25/' target='_blank'>[25]</a>, IRGC 네 척 기뢰 주장(미확인 주장) <a href='https://s2sorigineconomictimes.timesofindia.co.in/news/defence/iran-claims-four-oil-tankers-hit-naval-mines-in-strait-of-hormuz-in-a-single-day/articleshow/137051206.cms' target='_blank'>[26]</a>, PCE·1월 인상 기대 85.0% <a href='https://insightbriefnews.com/en/a/pce-3-4-4-6-161-9-yen-january-27-20261226.html' target='_blank'>[27]</a>, 푸자이라 화재 영상(원인 미확인)·IRGC 여섯 척 주장(미확인 주장) <a href='https://mananews.ai/2026-12-25-evening/tankers-burn-militia-claims-kuwait-attack/' target='_blank'>[28]</a>, 증류유 재고 +1.7백만 배럴·Brent 장중 $89.90(수요일 표기, 목요일 정산과 구분) <a href='https://energyreader.io/brief/22286' target='_blank'>[29]</a>, PCE 근원 연 3.4%·1월 인상 기대 85–88% <a href='https://shortvertical.substack.com/p/state-of-the-economy-dec-25-2026' target='_blank'>[30]</a>, 크리스마스 전망(EUR/USD 1.070–1.071·목요일 정산 Brent $90.80·WTI $80.93) <a href='https://mqlfix.top/news/market-outlook-2026-12-26' target='_blank'>[31]</a>, 프랑스 Fitch A+/Negative·2027 적자 전망 GDP 5.4% 재확인 <a href='https://www.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/' target='_blank'>[32]</a>, IRGC 네 척 기뢰 주장·걸프 원유 위협(미확인 주장) <a href='https://satarcode.com/en/markets/2026-12-26-iran-four-tanker-fires-oil-ai-threat-kuwait' target='_blank'>[33]</a>, IRGC 네 척 기뢰 주장 후속(미확인 주장) <a href='https://en.abna24.com/news/1905734/IRGC-said-four-oil-tankers-struck-naval-mines-near-Strait-of' target='_blank'>[34]</a>, 주간 전망 EUR/USD 종가 표기 1.0700·Brent 3월물 $87.99(2월물 목요일 정산 $90.80과 계약월 구분) <a href='https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-28-january-01-2027' target='_blank'>[35]</a>, IRGC 네 척 기뢰 주장 후속(미확인 주장) <a href='https://www.tbsnews.net/worldbiz/middle-east/iran-says-four-oil-tankers-explode-after-hitting-naval-mines-hormuz-strait' target='_blank'>[36]</a>, 러시아 유가스 수입·Brent 휴장 구간 표기 $90.59(2026-12-26 06:49 UTC, 정산가 아님) <a href='https://energyreader.io/brief/22310' target='_blank'>[37]</a>, 주간 정리 EUR/USD 종가 표기 1.07043(+0.31%)·제공자 DXY 103.859(Reuters 106.05와 구분) <a href='https://borearis.com/en/analysis/articles/weekly-market-review-2026-w52/' target='_blank'>[1]</a>, IRGC 네 척 기뢰 주장 후속(미확인 주장) <a href='https://www.newspointapp.com/english/world/iranian-navy-claims-four-oil-tankers-hit-sea-mines-in-strait-of-hormuz-dailykiran/articleshow/1450482011802c9e980362c54a560a7f65b21186' target='_blank'>[38]</a>, EUR 무기한선물 휴장 구간 표기 1.0710(2026-12-26 09:34 UTC, 목요일 종가와 구분) <a href='https://swiftedge.uk/eurusd/2026-12-26' target='_blank'>[39]</a>, 주간 원자재 정리(목요일 2월물 정산 Brent $90.80·WTI $80.93·근원 PCE 연 3.4%) <a href='https://kimkj.com/en/economy-board/?mod=document&uid=26135' target='_blank'>[40]</a>, 주간 외환 정리(근원 PCE 연 3.4%·1월 인상 기대 약 86%·목요일 종가 약 1.0700) <a href='https://1trader.com/en/forex-weekly-2026-12-25/' target='_blank'>[41]</a>, 금요일 종가 정리(EUR/USD 1.0693·DXY 106.06 표기는 목요일 뉴욕 종가 1.0706과 구분) <a href='https://fundedquants.com/blog/friday-closes-set-fx-and-rates-levels-for-coming-week' target='_blank'>[42]</a>."
+      ],
+      "reference_articles": [
+        {
+          "reference_id": 1,
+          "title": "Weekly Market Recap: Hang Seng Leads Gains as Gold Slips; Dollar and Next Week's Focus (Borearis, EUR/USD week close 1.07043 +0.31%, DXY 103.859 +0.13% weekly — provider DXY differs from Reuters 106.05, kept separate)",
+          "url": "https://borearis.com/en/analysis/articles/weekly-market-review-2026-w52/",
+          "published_at": "2026-12-26T11:04:43+08:00",
+          "score": 3
+        },
+        {
+          "reference_id": 2,
+          "title": "Brent settles at $90.80 after Trump rules out immediate Iran strike, heading for 48% annual gain (EnergyReader, Brent Thu settlement $90.80 +0.17%, WTI Thu settlement $80.93 -0.44%; holiday quote Brent $90.59 at 12:49 UTC Fri distinguished)",
+          "url": "https://energyreader.io/brief/22247",
+          "published_at": "2026-12-25T13:37:00+00:00",
+          "score": 3
+        },
+        {
+          "reference_id": 3,
+          "title": "Core PCE Inflation Hits 3.4%, Keeping a January Fed Hike in Play (WaveWire, core PCE 3.4% YoY Nov, headline 3.8%, Jan hike odds about 85%)",
+          "url": "https://news.trip-wave.com/core-pce-inflation-3-4-fed-hike-january/",
+          "published_at": "2026-12-25T06:34:34-05:00",
+          "score": 2
+        },
+        {
+          "reference_id": 4,
+          "title": "Iran says four oil tankers damaged near Hormuz (Elhasel/Al Jazeera/Anadolu, IRGC Friday four-tanker mine claim, no independent confirmation, unverified claim; Ras Isa strike report)",
+          "url": "https://elhasel.com/en/world/story/252",
+          "published_at": "2026-12-26T03:12:00+02:00",
+          "score": 2
+        },
+        {
+          "reference_id": 5,
+          "title": "Crude Oil Update: Brent Holds Near $91 After a 13% Rally (The Private Banker, Feb Brent Thu settlement $90.80 +0.2%, WTI $80.93; EIA stocks +0.8M bbl, OPEC+ 2027 targets deferred)",
+          "url": "https://leprivatebanker.com/2026/12/25/crude-oil-update-brent-holds-near-91-after-a-13-rally-as-u-s-stocks-build-and-refining-margins-shrink/",
+          "published_at": "2026-12-25T12:47:18+00:00",
+          "score": 3
+        },
+        {
+          "reference_id": 6,
+          "title": "Two more tankers catch fire after hitting naval mines near Strait of Hormuz: IRGC (NewsPoint/IANS, IRGC additional two-tanker claim, no vessel names, unverified claim)",
+          "url": "https://www.newspointapp.com/english/world/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc-ianslive/articleshow/1450482001a0b1c84f5d69ccf182a9d26e2bef8b",
+          "published_at": "2026-12-25T16:52:19+05:30",
+          "score": 2
+        },
+        {
+          "reference_id": 7,
+          "title": "Two more tankers catch fire after hitting naval mines near Strait of Hormuz: IRGC (Gradiente/ANI, IRGC additional two-tanker claim, no independent confirmation, unverified claim)",
+          "url": "https://gradientebusiness.com/news/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc",
+          "published_at": "2026-12-25T17:44:00+05:30",
+          "score": 2
+        },
+        {
+          "reference_id": 8,
+          "title": "Fed Gets Another Warning As Inflation Reaches A 3-Year High (TalkMarkets, core PCE 3.4% YoY Nov, headline 3.8%, Jan hike expectations)",
+          "url": "https://talkmarkets.com/article/fed-gets-another-warning-as-inflation-reaches-a-3-year-high",
+          "published_at": "2026-12-25T12:53:00+00:00",
+          "score": 2
+        },
+        {
+          "reference_id": 9,
+          "title": "Market insight 25 Dec 2026 (XiroLink, EUR/USD last-session close 1.07100 +0.36% Thu, data as of 2026-12-25 15:02 UTC)",
+          "url": "https://xirolink.com/insights/market-insight-2026-12-25",
+          "published_at": "2026-12-25T15:02:00+00:00",
+          "score": 3
+        },
+        {
+          "reference_id": 10,
+          "title": "Christmas Oil Update: Oil Markets Closed for Christmas as Brent Holds Above US$90 (EnergyNow, Brent Feb Thu settlement $90.80 +0.17%, WTI Feb Thu settlement $80.93 -0.44%)",
+          "url": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/",
+          "published_at": "2026-12-25T05:35:00-06:00",
+          "score": 3
+        },
+        {
+          "reference_id": 11,
+          "title": "US calls Iran's Hormuz mine claims lies as traffic falls (Samawar, Iran army 14-vessel claim unverified, crossings down)",
+          "url": "https://samawarnews.com/stories/2026-12-25-us-iran-hormuz-mine-claims/",
+          "published_at": "2026-12-25T14:37:00+03:00",
+          "score": 2
+        },
+        {
+          "reference_id": 12,
+          "title": "Dollar Slips Despite Signs of a Wider U.S. Rate Advantage Over Europe (FinancialMarkets, Thu DXY about 105.76 -0.4%, EUR/USD about 1.071 +0.3% intraday)",
+          "url": "https://www.financialmarkets.com/article/dollar-slips-despite-signs-of-a-wider-us-rate-advantage-over-europe",
+          "published_at": "2026-12-25T15:09:28.966Z",
+          "score": 3
+        },
+        {
+          "reference_id": 13,
+          "title": "London Fix: No Christmas Day Fix as Dollar Streak Slips (Global-View, no 25 Dec WM/Reuters fix, Thu DXY 106.05 -0.28%, EUR/USD 1.0708 +0.32%)",
+          "url": "https://global-view.com/market-desk/christmas-day-fix-dollar-weekly-streak/",
+          "published_at": "2026-12-25T16:11:32+00:00",
+          "score": 3
+        },
+        {
+          "reference_id": 14,
+          "title": "Core PCE Hits 3.4%, Raising Fed Rate Hike Odds for January (Pomegra, core PCE 3.4% YoY Nov, headline 3.8%, Jan hike odds about 85%)",
+          "url": "https://pomegra.io/news/core-pce-hits-34-raising-fed-rate-hike-odds-for-january",
+          "published_at": "2026-12-25T11:35:21.226+00:00",
+          "score": 2
+        },
+        {
+          "reference_id": 15,
+          "title": "12/25 Night EUR/USD: Trading sideways around 1.0700, below last night's 1.0717 (GogoJungle, Tokyo range 1.0693-1.0705 Fri, daily chart bearish, Christmas closure)",
+          "url": "https://www.gogojungle.co.jp/en/finance/navi/articles/136870",
+          "published_at": "2026-12-25T11:00:00.000Z",
+          "score": 2
+        },
+        {
+          "reference_id": 16,
+          "title": "Dollar hits strongest level versus euro since March 2025 (MacroHerald, EUR/USD 1.0710 at 14:28 GMT 25 Dec, Fed/ECB both hiked in December)",
+          "url": "https://www.macroherald.com/dollar-hits-strongest-level-versus-euro-since-march-2025/",
+          "published_at": "2026-12-25T14:19:46+00:00",
+          "score": 2
+        },
+        {
+          "reference_id": 17,
+          "title": "Oil Markets Hold Steady on Christmas, Bakken Differential at -$3.42 (BakkenWire, WTI $80.93 unchanged Fri holiday quote, Brent $88.22 static quote distinguished from Thu Feb settlement $90.80)",
+          "url": "https://bakkenwire.com/article/oil-markets-hold-steady-on-christmas-bakken-differential-at-dollar342-2026-12-25-ixvlp",
+          "published_at": "2026-12-25T17:16:21.143Z",
+          "score": 3
+        },
+        {
+          "reference_id": 18,
+          "title": "IRGC says two oil tankers catch fire after hitting mines near Strait of Hormuz (NewKerala/IANS, IRGC additional two-tanker claim, no vessel names, unverified claim)",
+          "url": "https://www.newkerala.com/news/a/two-more-tankers-catch-fire-after-hitting-naval-450.htm",
+          "published_at": "2026-12-25T18:24:10+05:30",
+          "score": 2
+        },
+        {
+          "reference_id": 19,
+          "title": "The Fed's Preferred Inflation Gauge Rose 3.8% in November, and Core Prices Rose at the Fastest Pace Since 2023 (Briefme/AP, headline PCE 3.8% YoY Nov, core PCE 3.4% YoY, Q3 GDP 4.3%)",
+          "url": "https://briefme.com/story/the-feds-preferred-inflation-gauge-rose-3-8-in-november-and-core-prices-rose-at-the-fastest-pace-since-2023/",
+          "published_at": "2026-12-25T18:28:00+00:00",
+          "score": 2
+        },
+        {
+          "reference_id": 20,
+          "title": "Week in Review, 25 Dec 2026: Dollar rally stalls as US-China trade truce extended",
+          "url": "https://jafx.com/briefings/25-12-2026/week-in-review/",
+          "published_at": "2026-12-25T22:15:00+00:00",
+          "score": 3
+        },
+        {
+          "reference_id": 21,
+          "title": "Forex Market Wrap: Currencies End Mixed Ahead of the Weekend",
+          "url": "https://forexr.com/analysis/forex-week-wrap-2026-12-25",
+          "published_at": "2026-12-25T22:32:00+00:00",
+          "score": 3
+        },
+        {
+          "reference_id": 22,
+          "title": "EUR news analysis, 25 December 2026: AI Market Pulse (JAFX, EUR heavy near 21-month lows 1.0662 capped at 1.0700, bearish bias; read 15:14 UTC)",
+          "url": "https://jafx.com/market-pulse/eur/25-12-2026/",
+          "published_at": "2026-12-25T15:14:00+00:00",
+          "score": 2
+        },
+        {
+          "reference_id": 23,
+          "title": "ECB Likely to Pause Rate Hikes After 3 Increases, Stournaras Says (BusinessNews Malaysia/Reuters, deposit rate 2.75%, 60% chance of March move)",
+          "url": "https://businessnews.com.my/ecb-pause-rate-hikes-stournaras/",
+          "published_at": "2026-12-26T01:29:18+08:00",
+          "score": 2
+        },
+        {
+          "reference_id": 24,
+          "title": "USD news analysis, 25 December 2026: AI Market Pulse (JAFX, USD firm near 21-month highs DXY about 106.20-106.30, Jan Fed hike odds about 85%; read 20:54 UTC)",
+          "url": "https://jafx.com/market-pulse/usd/25-12-2026/",
+          "published_at": "2026-12-25T20:54:00+00:00",
+          "score": 2
+        },
+        {
+          "reference_id": 25,
+          "title": "EUR/USD on Friday 25 December 2026: session ranges, pivots and what moved it (Forexelo, Fri session close 1.07041 at 22:00 UK, range 1.07041-1.07081, updated 26 Dec 01:42 UK)",
+          "url": "https://forexelo.com/today/eur-usd/2026-12-25/",
+          "published_at": "2026-12-26T01:42:00+00:00",
+          "score": 3
+        },
+        {
+          "reference_id": 26,
+          "title": "Iran claims four oil tankers hit naval mines in Strait of Hormuz in a single day (Economic Times/IRNA, IRGC Friday four-tanker mine claim, no vessel names, no independent confirmation, unverified claim)",
+          "url": "https://s2sorigineconomictimes.timesofindia.co.in/news/defence/iran-claims-four-oil-tankers-hit-naval-mines-in-strait-of-hormuz-in-a-single-day/articleshow/137051206.cms",
+          "published_at": "2026-12-26T06:29:00+05:30",
+          "score": 2
+        },
+        {
+          "reference_id": 27,
+          "title": "3.4%, 4.6% and 161.9 yen — the last inflation print before the January vote (Insight Brief, core PCE 3.4% YoY Nov, headline 3.8%, Jan hike odds 85.0%, DXY 106.06 Dec 24 close)",
+          "url": "https://insightbriefnews.com/en/a/pce-3-4-4-6-161-9-yen-january-27-20261226.html",
+          "published_at": "2026-12-26T11:30:00+09:00",
+          "score": 2
+        },
+        {
+          "reference_id": 28,
+          "title": "Tankers burn off Fujairah and near Al Jubail as Iran claims six mine strikes in a day (MANA News, UKMTO Jubail tanker confirmed, Fujairah fire cause unconfirmed, IRGC six-tanker claim unverified, Bessent rejects)",
+          "url": "https://mananews.ai/2026-12-25-evening/tankers-burn-militia-claims-kuwait-attack/",
+          "published_at": "2026-12-26T03:00:00Z",
+          "score": 2
+        },
+        {
+          "reference_id": 29,
+          "title": "US distillate stocks rise 1.7 million barrels but stay 3% below five-year average as Brent slips under $90 on ceasefire news (EnergyReader, EIA distillate +1.7M bbl week ended 18 Dec, Brent intraday $89.90 -0.83% Wed ceasefire headline distinguished from Thu settlement $90.80)",
+          "url": "https://energyreader.io/brief/22286",
+          "published_at": "2026-12-26T00:29:00+00:00",
+          "score": 3
+        },
+        {
+          "reference_id": 30,
+          "title": "State of the Economy - Dec 25 2026 (ShortVertical, refreshed 25 Dec 20:30 ET; core PCE 3.4% YoY Nov, Jan Fed hike odds 85-88%, Brent Thu settlement $90.80)",
+          "url": "https://shortvertical.substack.com/p/state-of-the-economy-dec-25-2026",
+          "published_at": "2026-12-25T20:30:00-05:00",
+          "score": 2
+        },
+        {
+          "reference_id": 31,
+          "title": "Dec 26 Market Outlook: Gold Parked at $3,637 Over Christmas (MQLFix, EUR/USD thin Friday quotes 1.070-1.071, DXY 106.05-106.15, Brent Feb Thu settlement $90.80 +0.17%, WTI Feb Thu settlement $80.93 -0.44%)",
+          "url": "https://mqlfix.top/news/market-outlook-2026-12-26",
+          "published_at": "2026-12-26T00:50:34.431Z",
+          "score": 3
+        },
+        {
+          "reference_id": 32,
+          "title": "Fitch says France's adopted budget cuts uncertainty but fiscal challenges have grown (Monoscoops/Fitch 21 Dec comment, France A+/Negative, 2027 deficit forecast 5.4% of GDP, spreads about 135bp in Fitch comment; no new rating action)",
+          "url": "https://www.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/",
+          "published_at": "2026-12-26T03:59:06Z",
+          "score": 2
+        },
+        {
+          "reference_id": 33,
+          "title": "Iran claims four tanker fires, threatens Gulf oil and AI sites (satarcode, IRGC four-tanker mine claim unverified, none named; Brent Thu settlement $90.80)",
+          "url": "https://satarcode.com/en/markets/2026-12-26-iran-four-tanker-fires-oil-ai-threat-kuwait",
+          "published_at": "2026-12-26T08:55:00+03:00",
+          "score": 2
+        },
+        {
+          "reference_id": 34,
+          "title": "IRGC said four oil tankers struck naval mines near Strait of Hormuz (ABNA24, IRGC claim unverified, no independent confirmation)",
+          "url": "https://en.abna24.com/news/1905734/IRGC-said-four-oil-tankers-struck-naval-mines-near-Strait-of",
+          "published_at": "2026-12-26T05:56:29Z",
+          "score": 2
+        },
+        {
+          "reference_id": 35,
+          "title": "Forex and Crypto Forecast December 28 – January 1: Fed Minutes (NordFX, EUR/USD week close 1.0700 +0.31%, Brent March contract $87.99 distinct from Feb settlement $90.80, core PCE 3.4%)",
+          "url": "https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-28-january-01-2027",
+          "published_at": "2026-12-26T06:49:42+00:00",
+          "score": 2
+        },
+        {
+          "reference_id": 36,
+          "title": "Iran says four oil tankers explode after hitting naval mines in Hormuz Strait (TBS News/UNB/Xinhua, IRGC four-tanker claim unverified, no independent confirmation)",
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-says-four-oil-tankers-explode-after-hitting-naval-mines-hormuz-strait",
+          "published_at": "2026-12-26T13:05:00+06:00",
+          "score": 2
+        },
+        {
+          "reference_id": 37,
+          "title": "Russia's 2026 oil and gas revenue heads for a six-year low despite a 50% Brent surge (EnergyReader, Brent live quote $90.59 at 2026-12-26 06:49 UTC not a settlement, OPEC+ Q1 2027 hold expected per Reuters sources)",
+          "url": "https://energyreader.io/brief/22310",
+          "published_at": "2026-12-26T07:17:00+00:00",
+          "score": 3
+        },
+        {
+          "reference_id": 38,
+          "title": "Iranian Navy Claims Four Oil Tankers Hit Sea Mines in Strait of Hormuz (NewsPoint/Daily Kiran, IRGC four-tanker mine claim unverified, no independent confirmation)",
+          "url": "https://www.newspointapp.com/english/world/iranian-navy-claims-four-oil-tankers-hit-sea-mines-in-strait-of-hormuz-dailykiran/articleshow/1450482011802c9e980362c54a560a7f65b21186",
+          "published_at": "2026-12-26T13:18:03+05:30",
+          "score": 2
+        },
+        {
+          "reference_id": 39,
+          "title": "EUR/USD 26 Dec 2026: positioning, call/put wall alternative (SwiftEdge, EUR perpetual 1.0710 at 09:34 UTC 26 Dec, range 1.0706-1.0717, holiday thin trade distinguished from Thu close)",
+          "url": "https://swiftedge.uk/eurusd/2026-12-26",
+          "published_at": "2026-12-26T09:34:00+00:00",
+          "score": 3
+        },
+        {
+          "reference_id": 40,
+          "title": "Global Commodity and Agriculture Weekly Review 2026-12-26 (KimKJ, reference 00:00 KST 26 Dec; Brent Feb Thu settlement $90.80, WTI Feb Thu settlement $80.93, core PCE 3.4% YoY Nov, DXY 106.03-106.21 Thu)",
+          "url": "https://kimkj.com/en/economy-board/?mod=document&uid=26135",
+          "published_at": "2026-12-26T00:00:00+09:00",
+          "score": 2
+        },
+        {
+          "title": "Weekly Forex Recap 21–25 Dec 2026: Core PCE at 3-Year High (1TRADER, core PCE 3.4% YoY Nov, Jan Fed hike odds about 86%, EUR/USD Thu close near 1.0700 +0.3% weekly, DXY near 106.2)",
+          "url": "https://1trader.com/en/forex-weekly-2026-12-25/",
+          "published_at": "2026-12-26T02:20:00+00:00",
+          "score": 2,
+          "reference_id": 41
+        },
+        {
+          "title": "Friday Closes Set FX and Rates Levels for Coming Week (FundedQuants, EUR/USD 1.0693 and DXY 106.06 Friday-close prints distinguished from Thu New York close 1.0706, WTI $80.93)",
+          "url": "https://fundedquants.com/blog/friday-closes-set-fx-and-rates-levels-for-coming-week",
+          "published_at": "2026-12-26T07:30:07+00:00",
+          "score": 2,
+          "reference_id": 42
+        }
+      ],
+      "changes_from_previous": [
+        "기사 대조(URL 기준): 새로 들어온 기사 2개, 만료돼 빠진 기사 2개, 유지된 기사 40개입니다. 실행 시각 2026-12-26 02:49 PST 기준입니다. 발행 시각을 확인할 수 없는 후속 보도(ForexKnight·Exy Prime·PriceOfOil·GridGist·FuelSignal·Artesh 등)는 점수 모집단에서 제외했습니다. GridGist의 Brent $90.98·WTI $81.44 표기는 Reuters 목요일 정산 $90.80/$80.93과 달라 채택하지 않았습니다.",
+        "평균 점수 변화: 2.4 → 2.4 (정밀값 2.381 → 2.357). 만료 효과 -0.006, 신규 효과 -0.018입니다. 중앙값 2.0입니다.",
+        "가격 변화(직전 실행 대비): 크리스마스·주말 휴장으로 새 거래·새 정산가 없음. EUR/USD 목요일 뉴욕 17시 종가 표기 1.0706(+0.27%, Morningstar/Dow Jones), Reuters 장중 약 1.0708(+0.32%)·달러인덱스 106.05, ECB 기준환율 1.0695(12-24), Borearis 주간 종가 표기 1.07043·제공자 DXY 103.859는 출처가 달라 구분합니다. FundedQuants 금요일 종가 표기 EUR/USD 1.0693·DXY 106.06도 목요일 종가와 구분합니다. Brent 2월물 목요일 정산 $90.80(+0.17%)·WTI 2월물 목요일 정산 $80.93(-0.44%), 수요일 정산 $90.65/$81.29와 구분합니다. 휴장 구간 Brent 표기 $90.59(2026-12-26 06:49 UTC)와 Brent 3월물 $87.99 표기는 정산가·2월물과 구분합니다. 금요일·토요일 정산가 없음, 시장 12-28 재개. OAT-Bund 새 틱 확인 못 함(직전 약 141–142bp; Fitch 12-21 코멘트 약 135bp와 구분).",
+        "요인·이벤트: 추가/삭제 없이 유지했습니다.",
+        "트리거 여부: 신규 트리거 없음. 이란 해군·IRGC·후티 주장은 독립 확인이 없어 미확인 주장으로 유지합니다."
+      ]
     }
-   ],
-   "changes_from_previous": [
-    "기사 대조(URL 기준): 새로 들어온 기사 2개, 만료돼 빠진 기사 2개, 유지된 기사 40개입니다. 실행 시각 2026-12-26 01:49 PST 기준입니다. 발행 시각을 확인할 수 없는 후속 보도(GridGist·PriceOfOil·FuelSignal·Artesh 등)는 점수 모집단에서 제외했습니다. GridGist의 Brent $90.98·WTI $81.44 표기는 Reuters 목요일 정산 $90.80/$80.93과 달라 채택하지 않았습니다.",
-    "평균 점수 변화: 2.4 → 2.4 (정밀값 2.381 → 2.381). 만료 효과 -0.006, 신규 효과 +0.006입니다. 중앙값 2.0입니다.",
-    "가격 변화(직전 실행 대비): 크리스마스·주말 휴장으로 새 거래·새 정산가 없음. EUR/USD 목요일 뉴욕 17시 종가 표기 1.0706(+0.27%, Morningstar/Dow Jones), Reuters 장중 약 1.0708(+0.32%)·달러인덱스 106.05, ECB 기준환율 1.0695(12-24), Borearis 주간 종가 표기 1.07043·제공자 DXY 103.859는 출처가 달라 구분합니다. SwiftEdge EUR 무기한선물 표기 1.0710(2026-12-26 09:34 UTC)은 휴장 구간 표기로 종가와 구분합니다. Brent 2월물 목요일 정산 $90.80(+0.17%)·WTI 2월물 목요일 정산 $80.93(-0.44%), 수요일 정산 $90.65/$81.29와 구분합니다. 휴장 구간 Brent 표기 $90.59(2026-12-26 06:49 UTC)와 Brent 3월물 $87.99 표기는 정산가·2월물과 구분합니다. 금요일·토요일 정산가 없음, 시장 12-28 재개. OAT-Bund 새 틱 확인 못 함(직전 약 141–142bp; Fitch 12-21 코멘트 약 135bp와 구분).",
-    "요인·이벤트: 추가/삭제 없이 유지했습니다.",
-    "트리거 여부: 신규 트리거 없음. 이란 해군·IRGC·후티 주장은 독립 확인이 없어 미확인 주장으로 유지합니다."
-   ]
   }
- }
 ]
