@@ -3,16 +3,16 @@
   <channel>
     <title>Currency Updates Feed</title>
     <link>https://tasercode-lab.github.io/</link>
-    <description>13:49 PST 확인 — 신규 트리거 없음. 주말 휴장. EUR/USD 금요일 종가 표기 1.0704(+0.31%), 목요일 뉴욕 종가 표기 1.0706, ECB 기준환율 1.0695(2026-12-24). Brent 2월물 목요일 정산 $90.80(+0.17%)·WTI 목요일 정산 $80.93(-0.44%), 수요일 정산 $90.65/$81.29와 구분. 금요일·주말 정산가 없음. OAT-Bund 새 틱 확인 못 함(직전 약 141–142bp). 이란 해군·IRGC 일요일 주장·후티 미확인 주장, UKMTO 271-26·272-26 미확인 발사체 보고는 기뢰 확인 아님. 24시간 심리 평균 2.1/10 (기사 38개, 중앙값 2.0; 신규 3·만료 2).</description>
+    <description>14:49 PST 확인 — 신규 트리거 없음. 주말 휴장. EUR/USD 금요일 종가 표기 1.0704(+0.31%), 목요일 뉴욕 종가 표기 1.0706, ECB 기준환율 1.0695(2026-12-24). Brent 2월물 목요일 정산 $90.80(+0.17%)·WTI 목요일 정산 $80.93(-0.44%), 수요일 정산 $90.65/$81.29와 구분. 금요일·주말 정산가 없음. OAT-Bund 새 틱 확인 못 함(직전 약 141–142bp). 이란 해군·IRGC 일요일 주장·후티 미확인 주장, UKMTO 271-26·272-26 미확인 발사체 보고는 기뢰 확인 아님. 24시간 심리 평균 2.1/10 (기사 38개, 중앙값 2.0; 신규 1·만료 1).</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:49:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:49:00 GMT</lastBuildDate>
     <atom:link href="https://tasercode-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>기준 스냅샷 — 2026-11-27 종가</title>
       <link>https://www.morningstar.com/news/dow-jones/202612243487/euro-gains-036-to-10706-data-talk</link>
       <guid isPermaLink="false">currency-updates-2026-11-27-close</guid>
-      <pubDate>Sun, 27 Dec 2026 21:49:00 GMT</pubDate>
-      <description>13:49 PST 확인 — 신규 트리거 없음. 주말 휴장. EUR/USD 금요일 종가 표기 1.0704(+0.31%), 목요일 뉴욕 종가 표기 1.0706, ECB 기준환율 1.0695(2026-12-24). Brent 2월물 목요일 정산 $90.80(+0.17%)·WTI 목요일 정산 $80.93(-0.44%), 수요일 정산 $90.65/$81.29와 구분. 금요일·주말 정산가 없음. OAT-Bund 새 틱 확인 못 함(직전 약 141–142bp). 이란 해군·IRGC 일요일 주장·후티 미확인 주장, UKMTO 271-26·272-26 미확인 발사체 보고는 기뢰 확인 아님. 24시간 심리 평균 2.1/10 (기사 38개, 중앙값 2.0; 신규 3·만료 2).</description>
+      <pubDate>Sun, 27 Dec 2026 22:49:00 GMT</pubDate>
+      <description>14:49 PST 확인 — 신규 트리거 없음. 주말 휴장. EUR/USD 금요일 종가 표기 1.0704(+0.31%), 목요일 뉴욕 종가 표기 1.0706, ECB 기준환율 1.0695(2026-12-24). Brent 2월물 목요일 정산 $90.80(+0.17%)·WTI 목요일 정산 $80.93(-0.44%), 수요일 정산 $90.65/$81.29와 구분. 금요일·주말 정산가 없음. OAT-Bund 새 틱 확인 못 함(직전 약 141–142bp). 이란 해군·IRGC 일요일 주장·후티 미확인 주장, UKMTO 271-26·272-26 미확인 발사체 보고는 기뢰 확인 아님. 24시간 심리 평균 2.1/10 (기사 38개, 중앙값 2.0; 신규 1·만료 1).</description>
     </item>
   </channel>
 </rss>
