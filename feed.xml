@@ -3,16 +3,16 @@
   <channel>
     <title>Currency Updates Feed</title>
     <link>https://tasercode-lab.github.io/</link>
-    <description>16:49 PST 확인 — 신규 트리거 없음. 아시아 재개장 장중 EUR/USD 1.07006(2026-12-27 23:46 UTC, JAFX), 금요일 종가 표기 1.0704·목요일 뉴욕 종가 표기 1.0706·ECB 기준환율 1.0695(2026-12-24)와 구분. Brent 2월물 목요일 정산 $90.80(+0.17%)·WTI 목요일 정산 $80.93(-0.44%), 수요일 정산 $90.65/$81.29와 구분, 새 정산 없음. OAT-Bund 새 틱 확인 못 함(직전 약 141–142bp). 21:50 UTC 유조선 피격 보고는 IRGC 기뢰 주장·UKMTO 미확인 발사체로 갈려 미확인 주장, 후티 주장도 미확인. 24시간 심리 평균 2.1/10 (기사 36개, 중앙값 2.0; 신규 2·만료 4).</description>
+    <description>17:49 PST 확인 — 신규 트리거 없음. 아시아 장중 EUR/USD 1.06876(2026-12-28 01:36 UTC, Finnhub/OANDA, 전일 종가 표기 1.07036 대비 -0.15%), 재개장 장중 1.07006(23:46 UTC, JAFX)·금요일 종가 표기 1.0704·목요일 뉴욕 종가 표기 1.0706·ECB 기준환율 1.0695(2026-12-24)와 구분. Brent 2월물 목요일 정산 $90.80(+0.17%)·WTI 목요일 정산 $80.93(-0.44%), 수요일 정산 $90.65/$81.29와 구분, 새 정산 없음. OAT-Bund 새 틱 확인 못 함(직전 약 141–142bp). UKMTO 273-26(19:02 UTC 미확인 발사체·승무원 무사)은 기뢰 확인 아님, 이란 해군·IRGC·후티 주장은 미확인 주장. 24시간 심리 평균 2.1/10 (기사 40개, 중앙값 2.0; 신규 4·만료 0).</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:49:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:49:00 GMT</lastBuildDate>
     <atom:link href="https://tasercode-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>기준 스냅샷 — 2026-11-27 종가</title>
-      <link>https://jafx.com/live-scan/27-12-2026/15m/</link>
+      <link>https://dailyedutalk.com/2026/12/28/us-inflation-pce-3-8-percent-fed-rate-hike-january-dow-50000/</link>
       <guid isPermaLink="false">currency-updates-2026-11-27-close</guid>
-      <pubDate>Mon, 28 Dec 2026 00:49:00 GMT</pubDate>
-      <description>16:49 PST 확인 — 신규 트리거 없음. 아시아 재개장 장중 EUR/USD 1.07006(2026-12-27 23:46 UTC, JAFX), 금요일 종가 표기 1.0704·목요일 뉴욕 종가 표기 1.0706·ECB 기준환율 1.0695(2026-12-24)와 구분. Brent 2월물 목요일 정산 $90.80(+0.17%)·WTI 목요일 정산 $80.93(-0.44%), 수요일 정산 $90.65/$81.29와 구분, 새 정산 없음. OAT-Bund 새 틱 확인 못 함(직전 약 141–142bp). 21:50 UTC 유조선 피격 보고는 IRGC 기뢰 주장·UKMTO 미확인 발사체로 갈려 미확인 주장, 후티 주장도 미확인. 24시간 심리 평균 2.1/10 (기사 36개, 중앙값 2.0; 신규 2·만료 4).</description>
+      <pubDate>Mon, 28 Dec 2026 01:49:00 GMT</pubDate>
+      <description>17:49 PST 확인 — 신규 트리거 없음. 아시아 장중 EUR/USD 1.06876(2026-12-28 01:36 UTC, Finnhub/OANDA, 전일 종가 표기 1.07036 대비 -0.15%), 재개장 장중 1.07006(23:46 UTC, JAFX)·금요일 종가 표기 1.0704·목요일 뉴욕 종가 표기 1.0706·ECB 기준환율 1.0695(2026-12-24)와 구분. Brent 2월물 목요일 정산 $90.80(+0.17%)·WTI 목요일 정산 $80.93(-0.44%), 수요일 정산 $90.65/$81.29와 구분, 새 정산 없음. OAT-Bund 새 틱 확인 못 함(직전 약 141–142bp). UKMTO 273-26(19:02 UTC 미확인 발사체·승무원 무사)은 기뢰 확인 아님, 이란 해군·IRGC·후티 주장은 미확인 주장. 24시간 심리 평균 2.1/10 (기사 40개, 중앙값 2.0; 신규 4·만료 0).</description>
     </item>
   </channel>
 </rss>
