@@ -2,13 +2,13 @@
   {
     "report_content": {
       "market_sentiment_analysis": {
-        "summary": "<h4>📊 Executive Summary</h4><p><strong>23:49 PST — 신규 트리거 없음.</strong> Finnhub/OANDA 역산 틱은 1 USD = 0.9376 EUR(2026-12-29 07:36 UTC)로 EUR/USD 장중 약 1.0666이며 1.0663 지지선 바로 위입니다 <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>. Reuters 아시아 보도(2026-12-29 00:48 UTC 발행, 05:28 UTC 갱신)는 달러인덱스 장중 106.44·유로 장중 1.0666, Brent 선물 장중 $91.27(+1.2%)·미국 원유 장중 $80.90(+1.3%, 계약월 미표기)을 전합니다 <a href='https://wtbx.com/2026/12/28/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief/' target='_blank'>[2]</a>. ForexR 아시아 세션(2026-12-29 00:50 UTC 발행)은 EUR/USD 장중 1.06747(+0.07%, 00:30 UTC 기준)이지만 일봉·H4 추세는 하락이라고 봅니다 <a href='https://forexr.com/analysis/asia-session-forex-brief-2026-12-29' target='_blank'>[3]</a>. Markets Capital(2026-12-29 03:00 UTC 발행)은 화요일 아시아 장중 EUR/USD가 약 1.0680으로 회복했다고 전합니다 <a href='https://markets.capital/article/euro-rises-as-dollar-eases' target='_blank'>[4]</a>. TRENDS MENA(2026-12-29 04:33 UTC 발행)는 UKMTO 발사체 피격 2건과 CENTCOM 해상 드론 파괴를 전하며, IRGC 폭발 주장은 독립 확인이 없는 미확인 주장입니다 <a href='http://trendsmena.com/two-tankers-struck-off-oman-as-us-says-it-destroyed-iranian-sea-drone/' target='_blank'>[5]</a>.</p><p>월요일 뉴욕 종가 표기는 Andra 1.0672(-0.32%)·달러인덱스 106.40(+0.32%) <a href='https://andramarkets.com/reports/2026-12-28/' target='_blank'>[6]</a>, Dow Jones 뉴욕 17:00 ET 기준값 1.0671(-0.33%, 2026-12-28) <a href='https://www.morningstar.com/news/dow-jones/202612285095/euro-loses-033-to-10671-data-talk' target='_blank'>[7]</a>, ECB 기준환율 1.0677(2026-12-28, -0.17%)과 장중 틱을 서로 구분합니다. 월요일 정산은 Brent 2월물 $90.15(-0.72%)·WTI 2월물 $79.89(-1.29%)이며 화요일 아시아 장중 반등(+1.2~1.3%대, 계약월 미표기 표기 포함)은 2% 트리거 기준 미만이고 새 유가 틱은 확인 못 했습니다 <a href='https://energyreader.io/brief/22499' target='_blank'>[8]</a>. OAT-Bund는 월요일 약 144–145.3bp(출처별)가 최신 확인치이고 새 틱은 확인 못 했습니다 <a href='https://www.tradingnews.com/news/eur-usd-price-forecast-euro-slides-to-1-0672-1-0663-low-must-hold-1-0784-usd-target' target='_blank'>[9]</a>. 24시간 기사 31개 평균 2.3/10(정밀값 2.323)·중앙값 2.0로, 박스권 하단 근접 구도가 이어집니다.</p>",
+        "summary": "<h4>📊 Executive Summary</h4><p><strong>00:49 PST — 신규 트리거 없음.</strong> Finnhub/OANDA 역산 틱은 1 USD = 0.9369 EUR(2026-12-29 08:36 UTC)로 EUR/USD 장중 약 1.0674이며 1.0663 지지선 위입니다 <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>. Reuters 아시아 보도(2026-12-29 00:48 UTC 발행, 05:28 UTC 갱신)는 달러인덱스 장중 106.44·유로 장중 1.0666, Brent 선물 장중 $91.27(+1.2%)·미국 원유 장중 $80.90(+1.3%, 계약월 미표기)을 전합니다 <a href='https://wtbx.com/2026/12/28/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief/' target='_blank'>[2]</a>. ForexR 아시아 세션(2026-12-29 00:50 UTC 발행)은 EUR/USD 장중 1.06747(+0.07%, 00:30 UTC 기준)이지만 일봉·H4 추세는 하락이라고 봅니다 <a href='https://forexr.com/analysis/asia-session-forex-brief-2026-12-29' target='_blank'>[3]</a>. Markets Capital(2026-12-29 03:00 UTC 발행)은 화요일 아시아 장중 EUR/USD가 약 1.0680으로 회복했다고 전합니다 <a href='https://markets.capital/article/euro-rises-as-dollar-eases' target='_blank'>[4]</a>. TRENDS MENA(2026-12-29 04:33 UTC 발행)는 UKMTO 발사체 피격 2건과 CENTCOM 해상 드론 파괴를 전하며, IRGC 폭발 주장은 독립 확인이 없는 미확인 주장입니다 <a href='http://trendsmena.com/two-tankers-struck-off-oman-as-us-says-it-destroyed-iranian-sea-drone/' target='_blank'>[5]</a>.</p><p>월요일 뉴욕 종가 표기는 Andra 1.0672(-0.32%)·달러인덱스 106.40(+0.32%) <a href='https://andramarkets.com/reports/2026-12-28/' target='_blank'>[6]</a>, Dow Jones 뉴욕 17:00 ET 기준값 1.0671(-0.33%, 2026-12-28) <a href='https://www.morningstar.com/news/dow-jones/202612285095/euro-loses-033-to-10671-data-talk' target='_blank'>[7]</a>, ECB 기준환율 1.0677(2026-12-28, -0.17%)과 장중 틱을 서로 구분합니다. 월요일 정산은 Brent 2월물 $90.15(-0.72%)·WTI 2월물 $79.89(-1.29%)이며 화요일 아시아 장중 최신 확인 틱은 Brent 장중 $90.89(+0.8%)·WTI 장중 $80.81(+1.16%, Reuters/TBS 07:24 GMT, 계약월 미표기)로 2% 트리거 기준 미만입니다 <a href='https://energyreader.io/brief/22499' target='_blank'>[8]</a>. OAT-Bund는 월요일 약 144–145.3bp(출처별)가 최신 확인치이고 새 틱은 확인 못 했습니다 <a href='https://www.tradingnews.com/news/eur-usd-price-forecast-euro-slides-to-1-0672-1-0663-low-must-hold-1-0784-usd-target' target='_blank'>[9]</a>. 24시간 기사 32개 평균 2.3/10(정밀값 2.313)·중앙값 2.0로, 박스권 하단 근접 구도가 이어집니다.</p>",
         "min_score": 2,
         "max_score": 3,
         "average_score": 2.3,
         "median_score": 2.0,
-        "score_distribution": "분석된 기사 수: 31개 (실행 시각 2026-12-28 23:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 0개 , 2점: 21개 , 3점: 10개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 31개 = 참조 기사 31개",
-        "recent_market_summary": "<h4>💡 Trading Implications</h4><p>23:49 PST 기준 24시간 기사 31개 평균 2.3/10(정밀값 2.323)·중앙값 2.0입니다. EUR/USD 장중 약 1.0666(역산, 2026-12-29 07:36 UTC) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>과 Reuters 장중 1.0666 <a href='https://wtbx.com/2026/12/28/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief/' target='_blank'>[2]</a>은 1.0663 지지선 위이나 여유가 작고, 아시아 장중 출처별 범위 1.0666–1.0680 안에서 움직이고 있습니다. 유가 화요일 아시아 장중은 출처·계약월 표기가 달라 Brent $90.56–$91.27·WTI $80.33–$80.90 범위로 병기하며 <a href='https://finance.biggo.com/news/c9c8042a-34f0-414f-b103-fae89f1dc4eb' target='_blank'>[10]</a> <a href='https://wtbx.com/2026/12/28/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief/' target='_blank'>[2]</a>, 월요일 정산 2월물 $90.15/$79.89와 섞지 않습니다. 1st Afrika(2026-12-29 00:47 UTC 발행)의 미·이란 접촉 가능성 보도는 기뢰 주장을 눌렀으나 그 주장은 미확인 주장입니다 <a href='https://1stafrika.com/2026/12/28/oil-and-gas-report-brent-slips-to-90-as-talk-of-us-iran-contact-outweighs-new-hormuz-mine/' target='_blank'>[11]</a>.</p><p>11월 근원 PCE 연 3.4%·헤드라인 연 3.8%와 1월 Fed 인상 기대 약 85% <a href='https://angelinvestorsnetwork.com/market-analysis/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year' target='_blank'>[12]</a>가 달러 하방을 막고 있어, 12-30 FOMC 의사록 전까지는 박스권 하단 테스트가 이어질 수 있습니다. 정보 제공용이며 매매 조언이 아닙니다.</p>"
+        "score_distribution": "분석된 기사 수: 32개 (실행 시각 2026-12-29 00:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 0개 , 2점: 22개 , 3점: 10개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 32개 = 참조 기사 32개",
+        "recent_market_summary": "<h4>💡 Trading Implications</h4><p>00:49 PST 기준 24시간 기사 32개 평균 2.3/10(정밀값 2.313)·중앙값 2.0입니다. EUR/USD 장중 약 1.0674(역산, 2026-12-29 08:36 UTC) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>과 Reuters 장중 1.0666 <a href='https://wtbx.com/2026/12/28/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief/' target='_blank'>[2]</a>은 1.0663 지지선 위이나 여유가 작고, 아시아 장중 출처별 범위 1.0666–1.0680 안에서 움직이고 있습니다. 유가 화요일 아시아 장중은 출처·계약월 표기가 달라 Brent $90.56–$91.27·WTI $80.33–$80.90 범위로 병기하며 <a href='https://finance.biggo.com/news/c9c8042a-34f0-414f-b103-fae89f1dc4eb' target='_blank'>[10]</a> <a href='https://wtbx.com/2026/12/28/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief/' target='_blank'>[2]</a>, 월요일 정산 2월물 $90.15/$79.89와 섞지 않습니다. 1st Afrika(2026-12-29 00:47 UTC 발행)의 미·이란 접촉 가능성 보도는 기뢰 주장을 눌렀으나 그 주장은 미확인 주장입니다 <a href='https://1stafrika.com/2026/12/28/oil-and-gas-report-brent-slips-to-90-as-talk-of-us-iran-contact-outweighs-new-hormuz-mine/' target='_blank'>[11]</a>.</p><p>11월 근원 PCE 연 3.4%·헤드라인 연 3.8%와 1월 Fed 인상 기대 약 85% <a href='https://angelinvestorsnetwork.com/market-analysis/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year' target='_blank'>[12]</a>가 달러 하방을 막고 있어, 12-30 FOMC 의사록 전까지는 박스권 하단 테스트가 이어질 수 있습니다. 정보 제공용이며 매매 조언이 아닙니다.</p>"
       },
       "eur_usd_up_factors": [
         "<strong>박스권 하단 유지·아시아 소폭 회복 (2026-12-29):</strong> EUR/USD 장중 약 1.0666–1.0680(출처별) <a href='https://wtbx.com/2026/12/28/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief/' target='_blank'>[2]</a> <a href='https://markets.capital/article/euro-rises-as-dollar-eases' target='_blank'>[4]</a>, Forexelo 월요일 범위 1.06669–1.07066·22:00 영국 세션 종가 표기 1.06669 <a href='https://forexelo.com/today/eur-usd/2026-12-28/' target='_blank'>[13]</a>로 1.0663 지지선이 아직 지켜지고 있습니다.",
@@ -27,15 +27,15 @@
       ],
       "other_key_points": [
         "월요일 유로 약세 보도 모음: Markets Capital 1.06729·달러인덱스 106.50 부근(13:56 UTC) <a href='https://markets.capital/article/euro-holds-near-1-0663-before-fed-minutes' target='_blank'>[21]</a>, Markets Capital 21개월 저점 근접(10:00 UTC) <a href='https://markets.capital/article/euro-near-21-month-low-on-risk-aversion' target='_blank'>[22]</a>.",
-        "유가·호르무즈 보도 모음: The Edge 정오 원자재 정리(12:28 UTC) <a href='https://edgeconsultancykw.com/commodities-wrap-28-december-2026/' target='_blank'>[23]</a>, MarketRadar Brent $91 부근(12:47) <a href='https://marketradarpk.com/news/oil-prices-us-strike-cuba-brent-91-spike-fades/' target='_blank'>[24]</a>, Houston Standard WTI 정산 재확인(15:01 CST) <a href='https://houstonstandard.com/story/2026-12-28-wti-brent-havana-strike-monday-oil' target='_blank'>[25]</a>, MarketRadar 유조선 피격 후 정리(2026-12-29 00:45 UTC) <a href='https://marketradarpk.com/news/oil-price-today-hormuz-two-tankers-brent-9015/' target='_blank'>[26]</a>, New Kerala UKMTO 발사체 보고(18:03 +05:30) <a href='https://www.newkerala.com/news/a/tanker-hit-projectile-strait-hormuz-ukmto-reports-crew-707.htm' target='_blank'>[27]</a>, MigoNews 이란군 기뢰 주장 미확인 주장(02:04 -06:00) <a href='https://migonews.com/2026/12/28/iran-three-tankers-sea-mines-strait-of-hormuz/' target='_blank'>[28]</a>, MENAFN IRGC 폭발 주장 미확인 주장(08:08 UTC) <a href='https://www.newproductsdigest.com/article/965251406-irgc-reports-new-tanker-explosions-near-strait-of-hormuz' target='_blank'>[29]</a>.",
-        "화요일 아시아 EUR/USD 세부: ForexR 전망(2026-12-29 06:04 UTC 발행)은 장중 1.06682(+0.01%, 06:02 UTC 기준)·일중 범위 1.06640–1.06778·일봉 피벗 1.06809 아래 하락 추세라고 봅니다 <a href='https://forexr.com/analysis/eur-usd-forecast-2026-12-29' target='_blank'>[30]</a>. Forexelo 화요일 페이지(07:04 영국 시각)는 1.06668·아시아 세션 범위 1.06656–1.06773을 전합니다 <a href='https://forexelo.com/today/eur-usd/2026-12-29/' target='_blank'>[31]</a>. OPEC+ 신규 결정은 없으며 2027년 쿼터 결정은 2027-06-06 회의로 연기된 상태입니다. CENTCOM 해상 드론 파괴 발표(2026-12-28)는 공급 중단 확인이 아니고, 이란 해군·IRGC·후티 주장은 미확인 주장입니다."
+        "유가·호르무즈 보도 모음: The Edge 정오 원자재 정리(12:28 UTC) <a href='https://edgeconsultancykw.com/commodities-wrap-28-december-2026/' target='_blank'>[23]</a>, MarketRadar Brent $91 부근(12:47) <a href='https://marketradarpk.com/news/oil-prices-us-strike-cuba-brent-91-spike-fades/' target='_blank'>[24]</a>, Houston Standard WTI 정산 재확인(15:01 CST) <a href='https://houstonstandard.com/story/2026-12-28-wti-brent-havana-strike-monday-oil' target='_blank'>[25]</a>, MarketRadar 유조선 피격 후 정리(2026-12-29 00:45 UTC) <a href='https://marketradarpk.com/news/oil-price-today-hormuz-two-tankers-brent-9015/' target='_blank'>[26]</a>, New Kerala UKMTO 발사체 보고(18:03 +05:30) <a href='https://www.newkerala.com/news/a/tanker-hit-projectile-strait-hormuz-ukmto-reports-crew-707.htm' target='_blank'>[27]</a>.",
+        "화요일 아시아 EUR/USD 세부: ForexR 전망(2026-12-29 06:04 UTC 발행)은 장중 1.06682(+0.01%, 06:02 UTC 기준)·일중 범위 1.06640–1.06778·일봉 피벗 1.06809 아래 하락 추세라고 봅니다 <a href='https://forexr.com/analysis/eur-usd-forecast-2026-12-29' target='_blank'>[28]</a>. Forexelo 화요일 페이지(07:04 영국 시각)는 1.06668·아시아 세션 범위 1.06656–1.06773을 전합니다 <a href='https://forexelo.com/today/eur-usd/2026-12-29/' target='_blank'>[29]</a>. 신규 기사: TradersKE(2026-12-29 03:23 UTC 발행)는 EUR/USD 장중 1.0670·달러인덱스 106.452로 2026년 저점 근접을 전하고 <a href='https://www.traderske.com/insights/eur-usd-near-2026-low-support-test-or-breakdown' target='_blank'>[30]</a>, Finoways(2026-12-29 03:30 UTC 발행)는 EUR/USD 장중 1.0670(-0.27%) 하락 추세를 전하며 <a href='https://www.finoways.com/market/forex/2026-12-29' target='_blank'>[31]</a>, Reuters/TBS(2026-12-29 07:45 UTC 발행)는 Brent 장중 $90.89(+0.8%)·WTI 장중 $80.81(+1.16%, 07:24 GMT, 계약월 미표기)를 전합니다 <a href='https://www.tbsnews.net/world/global-economy/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concerns-1646016' target='_blank'>[32]</a>. OPEC+ 신규 결정은 없으며 2027년 쿼터 결정은 2027-06-06 회의로 연기된 상태입니다. CENTCOM 해상 드론 파괴 발표(2026-12-28)는 공급 중단 확인이 아니고, 이란 해군·IRGC·후티 주장은 미확인 주장입니다."
       ],
       "reference_articles": [
         {
           "reference_id": 1,
-          "title": "EUR/USD (Finnhub/OANDA, intraday reverse print 1 USD = 0.9376 EUR as of 2026-12-29 07:36 UTC, about 1.0666; Monday daily candle close print 1.06742 distinguished)",
+          "title": "EUR/USD (Finnhub/OANDA, intraday reverse print 1 USD = 0.9369 EUR as of 2026-12-29 08:36 UTC, about 1.0674; Monday daily candle close print distinguished)",
           "url": "https://finnhub.io/?q=%22EUR%2FUSD%22",
-          "published_at": "2026-12-29T07:36:09+00:00",
+          "published_at": "2026-12-29T08:36:09+00:00",
           "score": 2
         },
         {
@@ -221,40 +221,47 @@
           "score": 2
         },
         {
-          "reference_id": 28,
-          "title": "Iran says three more tankers struck sea mines east of the Strait of Hormuz (MigoNews/Anadolu, published 2026-12-28 02:04 CT, vessels not identified, not independently verified — unverified claim)",
-          "url": "https://migonews.com/2026/12/28/iran-three-tankers-sea-mines-strait-of-hormuz/",
-          "published_at": "2026-12-28T02:04:00-06:00",
-          "score": 2
-        },
-        {
-          "reference_id": 29,
-          "title": "IRGC Reports New Tanker Explosions Near Strait of Hormuz (MENAFN via New Products Digest, 2026-12-28 08:08 GMT, IRGC four-tanker mine claim Sunday, vessels not identified — unverified claim)",
-          "url": "https://www.newproductsdigest.com/article/965251406-irgc-reports-new-tanker-explosions-near-strait-of-hormuz",
-          "published_at": "2026-12-28T08:08:00+00:00",
-          "score": 2
-        },
-        {
           "title": "EUR/USD Forecast Today: Downtrend Holds Below Daily Pivot (ForexR, Dec 29 2026 06:04 UTC; EUR/USD intraday 1.06682 +0.01% as of 06:02 UTC, day range 1.06640-1.06778, daily/H4/H1 trends down, daily pivot 1.06809)",
           "url": "https://forexr.com/analysis/eur-usd-forecast-2026-12-29",
           "published_at": "2026-12-29T06:04:00+00:00",
           "score": 2,
-          "reference_id": 30
+          "reference_id": 28
         },
         {
           "title": "EUR/USD on Tuesday 29 December 2026: pivots, session ranges and the day's releases (Forexelo, 1.06668 at 07:04 UK time Dec 29, Asia session range 1.06656-1.06773, pivot 1.06802, previous session close print 1.06669 distinguished)",
           "url": "https://forexelo.com/today/eur-usd/2026-12-29/",
           "published_at": "2026-12-29T07:04:00+00:00",
           "score": 2,
+          "reference_id": 29
+        },
+        {
+          "title": "EUR/USD Near Its 2026 Low: Support Test or Breakdown at 1.0662 (TradersKE, 29 Dec 2026 06:23 EAT; EUR/USD intraday 1.0670, dollar index 106.452, Monday close print 1.06678 distinguished)",
+          "url": "https://www.traderske.com/insights/eur-usd-near-2026-low-support-test-or-breakdown",
+          "published_at": "2026-12-29T03:23:00+00:00",
+          "score": 2,
+          "reference_id": 30
+        },
+        {
+          "title": "Forex Market Analysis 29 Dec 2026 (Finoways, published 29 Dec 2026 07:30 UAE; EUR/USD bearish intraday 1.0670 -0.27%, below 20/50-day averages, FOMC minutes Wednesday)",
+          "url": "https://www.finoways.com/market/forex/2026-12-29",
+          "published_at": "2026-12-29T03:30:00+00:00",
+          "score": 2,
           "reference_id": 31
+        },
+        {
+          "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns (Reuters via TBS News, published 2026-12-29T13:45:00+06:00; Brent futures intraday $90.89 +0.8% and WTI intraday $80.81 +1.16% by 0724 GMT, Monday Brent settlement $90.15 distinguished, contract month not stated)",
+          "url": "https://www.tbsnews.net/world/global-economy/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concerns-1646016",
+          "published_at": "2026-12-29T13:45:00+06:00",
+          "score": 2,
+          "reference_id": 32
         }
       ],
       "changes_from_previous": [
-        "기사 대조(URL 기준): 새로 들어온 기사 2개, 만료돼 빠진 기사 3개, 유지된 기사 29개입니다. 실행 시각 2026-12-28 23:49 PST 기준 최근 24시간(2026-12-28 07:49 UTC 이후 발행)만 사용했습니다. 신규 기사는 ForexR EUR/USD 전망(2026-12-29 06:04 UTC 발행), Forexelo 화요일 페이지(07:04 영국 시각)입니다. Finnhub 틱은 같은 URL이라 유지 기사로 세고 발행 시각만 07:36 UTC로 갱신했습니다. 발행 시각 시간대를 확인할 수 없는 기사(Finwire 아시아 FX, Baird Maritime 선원 사망 보도 등)는 점수 모집단에서 제외했습니다.",
-        "평균 점수 변화: 2.3 → 2.3 (정밀값 2.312 → 2.323). 만료 효과 +0.032, 신규 효과 -0.022입니다. 중앙값 2.0, 분포는 2점 21개·3점 10개로 합계 31개입니다.",
-        "가격 변화(직전 22:49 PST 실행 대비): EUR/USD 장중 역산 약 1.0666(1 USD = 0.9376 EUR, 2026-12-29 07:36 UTC), Forexelo 07:04 영국 시각 1.06668, ForexR 06:02 UTC 1.06682로 아시아 장중 출처별 범위 1.0666–1.0680, 1.0663 지지선 위입니다. 월요일 뉴욕 17:00 ET 기준값 1.0671(-0.33%), Andra 뉴욕 종가 표기 1.0672(-0.32%), ECB 기준환율 1.0677(-0.17%, 2026-12-28)로 구분합니다. 유가는 새 틱을 확인 못 해 화요일 아시아 장중 Brent $90.56–$91.27·WTI $80.33–$80.90(출처·계약월 표기 구분, +1.2~1.3%대)을 유지하고, 월요일 정산 Brent 2월물 $90.15(-0.72%)·WTI 2월물 $79.89(-1.29%)와 구분합니다. 계약월 미표기 Brent $88.87 표기는 기존 범위와 섞지 않았습니다. OAT-Bund는 월요일 약 144–145.3bp(출처별)에서 새 틱을 확인 못 해 유지합니다.",
-        "요인·이벤트: 추가/삭제 없이 현시점 유효한 것만 유지했습니다. CENTCOM 해상 드론 파괴 발표(2026-12-28)는 공급 중단 확인이 아니어서 새 요인으로 넣지 않았습니다.",
-        "트리거 여부: 신규 트리거 없음. EUR/USD는 1.0663 지지선 위 박스권 안, 아시아 유가 장중 변동 +1.2~1.3%대는 약 2% 기준 미만, OAT-Bund 새 틱이 없습니다. 이란 해군·IRGC·후티 주장은 독립 확인이 없어 미확인 주장으로 유지합니다."
+        "기사 대조(URL 기준): 새로 들어온 기사 3개, 만료돼 빠진 기사 2개, 유지된 기사 29개입니다. 실행 시각 2026-12-29 00:49 PST 기준 최근 24시간(2026-12-28 08:49 UTC 이후 발행)만 사용했습니다. 신규 기사는 TradersKE EUR/USD 저점 근접 분석(2026-12-29 03:23 UTC 발행), Finoways 외환 분석(2026-12-29 03:30 UTC 발행), Reuters/TBS 유가 보도(2026-12-29 07:45 UTC 발행)입니다. 만료 기사는 MigoNews 이란군 기뢰 주장 보도(2026-12-28 08:04 UTC 발행, 미확인 주장)와 MENAFN IRGC 폭발 주장 보도(2026-12-28 08:08 UTC 발행, 미확인 주장)입니다. Finnhub 틱은 같은 URL이라 유지 기사로 세고 발행 시각만 08:36 UTC로 갱신했습니다. 발행 시각을 확인할 수 없는 기사는 점수 모집단에서 제외했습니다.",
+        "평균 점수 변화: 2.3 → 2.3 (정밀값 2.323 → 2.313). 만료 효과 +0.022, 신규 효과 -0.032입니다. 중앙값 2.0, 분포는 2점 22개·3점 10개로 합계 32개입니다.",
+        "가격 변화(직전 23:49 PST 실행 대비): EUR/USD 장중 역산 약 1.0674(1 USD = 0.9369 EUR, 2026-12-29 08:36 UTC)로 소폭 올랐고, 아시아 장중 출처별 범위 1.0666–1.0680, 1.0663 지지선 위입니다. 월요일 뉴욕 17:00 ET 기준값 1.0671(-0.33%), Andra 뉴욕 종가 표기 1.0672(-0.32%), ECB 기준환율 1.0677(-0.17%, 2026-12-28)로 구분합니다. 유가 최신 확인 틱은 Brent 장중 $90.89(+0.8%)·WTI 장중 $80.81(+1.16%, Reuters/TBS 07:24 GMT, 계약월 미표기)로 기존 아시아 장중 범위 Brent $90.56–$91.27·WTI $80.33–$80.90 안이며, 월요일 정산 Brent 2월물 $90.15(-0.72%)·WTI 2월물 $79.89(-1.29%)와 구분합니다. OAT-Bund는 월요일 약 144–145.3bp(출처별)에서 새 틱을 확인 못 해 유지합니다.",
+        "요인·이벤트: 추가/삭제 없이 현시점 유효한 것만 유지했습니다. IRGC의 12-29 새벽 유조선 3척 기뢰 주장 보도는 독립 확인이 없어 미확인 주장으로만 취급하고 새 요인으로 넣지 않았습니다.",
+        "트리거 여부: 신규 트리거 없음. EUR/USD는 1.0663 지지선 위 박스권 안, 유가 장중 변동 +0.8~1.16%는 약 2% 기준 미만, OAT-Bund 새 틱이 없습니다. 이란 해군·IRGC·후티 주장은 독립 확인이 없어 미확인 주장으로 유지합니다."
       ]
     }
   }
