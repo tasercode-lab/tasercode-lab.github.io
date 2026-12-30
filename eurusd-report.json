@@ -2,23 +2,23 @@
   {
     "report_content": {
       "market_sentiment_analysis": {
-        "summary": "<h4>📊 Executive Summary</h4><p><strong>12:49 PST — 신규 트리거 없음. EUR/USD 장중 1.0598–1.0604, 수요일 유가 정산 확정.</strong> Reuters는 FOMC 의사록 이후 달러가 상승분을 유지하며 유로가 장중 $1.0604(-0.19%)·달러인덱스 장중 106.92(+0.13%)라고 전했습니다 <a href='https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/' target='_blank'>[1]</a>. BotTradeForex의 19:54 GMT 장중 가격은 EUR/USD 1.0598(-0.28%, 당일 저점 1.0595)·달러인덱스 장중 106.98입니다 <a href='https://bottradeforex.com/en/news/bien-ban-fed-tang-lai-suat-usd-vang-31-12-2026' target='_blank'>[2]</a>. 의사록 직후 틱인 장중 $1.0602·달러인덱스 장중 106.93(19:12 UTC) <a href='https://aped.fi/app/news/dollar-rises-after-fed-minutes-as-euro-and-sterling-slip-evt_fd8535f968236a65d8944b24761b41b7' target='_blank'>[3]</a>와 19:36 UTC Finnhub 역산 약 1.0604 <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[4]</a>도 같은 구간입니다. 12월 FOMC 의사록(오늘 14:00 ET 공개)에서 거의 모든 참석자가 추가 인상이 적절할 것으로 판단했고 일부는 50bp 인상도 검토했다는 내용은 직전 실행에서 이미 브리프했습니다 <a href='https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/' target='_blank'>[5]</a> <a href='https://cranesfinancialnews.com/2026/12/fed-minutes-further-rate-hikes-likely-december-30-2026/' target='_blank'>[6]</a>.</p><p>유가는 수요일 정산이 확인됐습니다: Brent 2월물 정산 $87.03(-2.6%)·WTI 2월물 정산 $76.36(-3.3%, Bloomberg/Rigzone 15:41 EST) <a href='https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/' target='_blank'>[7]</a>. 이는 오늘 장중 -2% 이상 하락(직전 브리프)의 정산 확인이며, 화요일 정산 Brent 2월물 $89.37·WTI 2월물 $78.93 및 오늘 장중 가격과 구분합니다. 오전 Reuters 장중 유로 $1.0618·달러인덱스 장중 106.81 <a href='https://cpanel.mwcradio.com/news/articles/2026/dec/30/dollar-gains-before-fed-meeting-minutes/1564922/?refer-section=business' target='_blank'>[8]</a>, ECB 기준환율 1.0597(2026-12-30) <a href='https://tickandbar.com/en/news/ecb-fx-2026-12-30/' target='_blank'>[9]</a>, 화요일 뉴욕 17:00 ET 기준값 1.0628은 장중 틱과 구분합니다. OAT-Bund는 약 144–145bp(출처별, 새 틱 미채택)이고, IRGC·후티 주장은 독립 확인이 없는 미확인 주장입니다.</p>",
+        "summary": "<h4>📊 Executive Summary</h4><p><strong>13:49 PST — 신규 트리거 없음. EUR/USD 장중 1.0597–1.05973, 달러인덱스 장중 106.978.</strong> EuropeQuant는 수요일 저녁 EUR/USD 장중 1.0597(-0.25%)로 22개월 저점 부근이라고 전했습니다 <a href='https://europequant.com/news/fed-minutes-december-2026-more-rate-hikes-euro-22-month-low-dollar-europe/' target='_blank'>[1]</a>. BotTradeForex 미국 세션 마감 정리는 EUR/USD 장중 1.05973(-0.28%, 당일 범위 1.05946–1.06327)·달러인덱스 장중 106.978(+0.19%)입니다 <a href='https://bottradeforex.com/en/news/tong-ket-phien-my-dem-qua-31-12-2026' target='_blank'>[2]</a>. 직전 Reuters 장중 유로 $1.0604(-0.19%)·달러인덱스 장중 106.92 <a href='https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/' target='_blank'>[3]</a>, 19:54 GMT 장중 1.0598·달러인덱스 장중 106.98 <a href='https://bottradeforex.com/en/news/bien-ban-fed-tang-lai-suat-usd-vang-31-12-2026' target='_blank'>[4]</a>, 의사록 직후 장중 $1.0602 <a href='https://aped.fi/app/news/dollar-rises-after-fed-minutes-as-euro-and-sterling-slip-evt_fd8535f968236a65d8944b24761b41b7' target='_blank'>[5]</a>, 19:36 UTC Finnhub 역산 약 1.0604 <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[6]</a>와 같은 구간입니다. 12월 FOMC 의사록(오늘 14:00 ET 공개)에서 거의 모든 참석자가 추가 인상이 적절할 것으로 판단했고 일부는 50bp 인상도 검토했다는 내용은 이미 브리프했습니다 <a href='https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/' target='_blank'>[7]</a> <a href='https://cranesfinancialnews.com/2026/12/fed-minutes-further-rate-hikes-likely-december-30-2026/' target='_blank'>[8]</a>.</p><p>유가는 수요일 정산 Brent 2월물 $87.03(-2.6%)·WTI 2월물 $76.36(-3.3%) <a href='https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/' target='_blank'>[9]</a>이며, 정산 후 장중 Brent $84.86·WTI $76.84(계약월 미표기) <a href='https://bottradeforex.com/en/news/tong-ket-phien-my-dem-qua-31-12-2026' target='_blank'>[2]</a>는 정산가와 구분합니다. 이는 오늘 장중 -2% 이상 하락의 정산 확인이고 화요일 정산 Brent 2월물 $89.37·WTI 2월물 $78.93과도 구분합니다. 오전 Reuters 장중 $1.0618 <a href='https://cpanel.mwcradio.com/news/articles/2026/dec/30/dollar-gains-before-fed-meeting-minutes/1564922/?refer-section=business' target='_blank'>[10]</a>, ECB 기준환율 1.0597(2026-12-30) <a href='https://tickandbar.com/en/news/ecb-fx-2026-12-30/' target='_blank'>[11]</a>은 장중 틱과 값이 같아도 구분하고, 화요일 뉴욕 17:00 ET 기준값 1.0628과도 구분합니다. OAT-Bund는 약 144–145bp(출처별, 새 틱 미채택)이고, IRGC·후티 주장은 독립 확인이 없는 미확인 주장입니다.</p>",
         "min_score": 2,
         "max_score": 3,
         "average_score": 2.3,
         "median_score": 2.0,
-        "score_distribution": "분석된 기사 수: 78개 (실행 시각 2026-12-30 12:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 0개 , 2점: 57개 , 3점: 21개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 78개 = 참조 기사 78개",
-        "recent_market_summary": "<h4>💡 Trading Implications</h4><p>12:49 PST 기준 24시간 기사 78개 평균 2.3/10(정밀값 2.269)·중앙값 2.0입니다. FOMC 의사록의 매파적 기울기 <a href='https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/' target='_blank'>[5]</a> <a href='https://cranesfinancialnews.com/2026/12/fed-minutes-further-rate-hikes-likely-december-30-2026/' target='_blank'>[6]</a> 이후 EUR/USD 장중 1.0598–1.0604 <a href='https://bottradeforex.com/en/news/bien-ban-fed-tang-lai-suat-usd-vang-31-12-2026' target='_blank'>[2]</a> <a href='https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/' target='_blank'>[1]</a> 구간에서 1.0600 지지선 재시험이 이어지고 있습니다. 유가 정산 하락 <a href='https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/' target='_blank'>[7]</a>은 에너지 수입 부담을 완화하지만, Stournaras의 ECB 2월 중단 가능성 신호와 스페인 물가 둔화는 Fed-ECB 경로 차이를 키워 유로에 부담입니다. 다음 확인점은 12-31 미국 실업수당 청구와 2027-01-26–27 FOMC이며, 정보 제공용일 뿐 매매 조언이 아닙니다.</p>"
+        "score_distribution": "분석된 기사 수: 76개 (실행 시각 2026-12-30 13:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 0개 , 2점: 55개 , 3점: 21개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 76개 = 참조 기사 76개",
+        "recent_market_summary": "<h4>💡 Trading Implications</h4><p>13:49 PST 기준 24시간 기사 76개 평균 2.3/10(정밀값 2.276)·중앙값 2.0입니다. FOMC 의사록의 매파적 기울기 <a href='https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/' target='_blank'>[7]</a> <a href='https://cranesfinancialnews.com/2026/12/fed-minutes-further-rate-hikes-likely-december-30-2026/' target='_blank'>[8]</a> 이후 EUR/USD 장중 1.0597–1.05973 <a href='https://europequant.com/news/fed-minutes-december-2026-more-rate-hikes-euro-22-month-low-dollar-europe/' target='_blank'>[1]</a> <a href='https://bottradeforex.com/en/news/tong-ket-phien-my-dem-qua-31-12-2026' target='_blank'>[2]</a> 구간에서 1.0600 아래 거래가 이어지고 있습니다. 유가 정산 하락 <a href='https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/' target='_blank'>[9]</a>은 에너지 수입 부담을 완화하지만, Fed-ECB 정책 경로 차이는 유로에 부담입니다. 다음 확인점은 12-31 미국 실업수당 청구와 2027-01-26–27 FOMC이며, 정보 제공용일 뿐 매매 조언이 아닙니다.</p>"
       },
       "eur_usd_up_factors": [
-        "<strong>유가 수요일 정산 -2.6%~-3.3%·EIA 재고 증가 (이미 브리프한 하락의 정산 확인):</strong> Brent 2월물 정산 $87.03(-2.6%)·WTI 2월물 정산 $76.36(-3.3%, 2026-12-30) <a href='https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/' target='_blank'>[7]</a>. 장중으로는 Brent 2월물 $87.10–$87.15·WTI 2월물 $76.82–$76.87(8:26 AM–10:39 ET) <a href='https://www.ttnews.com/articles/oil-prices-mideast-tensions' target='_blank'>[10]</a>, Reuters 09:56 GMT Brent 장중 $87.36·WTI 장중 $77.13(계약월 미표기) <a href='https://www.lse.co.uk/news/oil-falls-more-than-2-on-rising-us-inventories-7ua1z6l21eq0r2b.html' target='_blank'>[11]</a> <a href='https://energynow.ca/2026/12/oil-prices-fall-more-than-2-as-surging-u-s-crude-inventories-outweigh-middle-eastern-supply-risks/' target='_blank'>[12]</a>였습니다. EIA는 12월 25일 종료 주 원유 재고 +496만 배럴을 발표했습니다 <a href='https://crudequant.com/news/us-crude-stocks-jump-4-96m-barrels-in-biggest-weekly-build-since-august/' target='_blank'>[13]</a> <a href='https://www.oilmarketbrief.com/oil-inventory-recap-2026-12-25/' target='_blank'>[14]</a>. 화요일 정산 Brent 2월물 $89.37·WTI 2월물 $78.93과 정산·장중을 구분합니다.",
-        "<strong>Chicago PMI 예상 하회 (2026-12-30 발표):</strong> 12월 Chicago PMI 53.9로 11월 57.4·예상 56.0을 밑돌고 생산지수 -13.1·지불가격 -11.0으로 둔화됐습니다 <a href='https://www.myfxbook.com/news/chicago-business-barometer-drops-much-more-than-expected-in-december/58199' target='_blank'>[15]</a>. 미국 경기 둔화 신호는 달러 강세를 일부 상쇄할 수 있습니다.",
-        "<strong>과매도 구간·1.0600 부근 지지 재시험:</strong> EUR/USD 장중 1.0598(19:54 GMT) <a href='https://bottradeforex.com/en/news/bien-ban-fed-tang-lai-suat-usd-vang-31-12-2026' target='_blank'>[2]</a>–$1.0604(Reuters, 20:01 UTC 발행) <a href='https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/' target='_blank'>[1]</a> 구간에 머물러 단기 반등 여지가 거론됩니다 <a href='https://www.fxstreet.com/news/euro-extends-losses-as-markets-expect-more-rate-hikes-from-fed-than-ecb-202612301410' target='_blank'>[16]</a>. 화요일 뉴욕 17:00 ET 기준값 1.0628(-0.40%) <a href='https://www.morningstar.com/news/dow-jones/202612294729/euro-loses-040-to-10628-data-talk' target='_blank'>[17]</a>·ECB 기준환율 1.0597(2026-12-30) <a href='https://tickandbar.com/en/news/ecb-fx-2026-12-30/' target='_blank'>[9]</a>은 장중 틱과 구분합니다."
+        "<strong>유가 수요일 정산 -2.6%~-3.3%·EIA 재고 증가 (이미 브리프한 하락의 정산 확인):</strong> Brent 2월물 정산 $87.03(-2.6%)·WTI 2월물 정산 $76.36(-3.3%, 2026-12-30) <a href='https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/' target='_blank'>[9]</a>. 장중으로는 Brent 2월물 $87.10–$87.15·WTI 2월물 $76.82–$76.87(8:26 AM–10:39 ET) <a href='https://www.ttnews.com/articles/oil-prices-mideast-tensions' target='_blank'>[12]</a>, Reuters 09:56 GMT Brent 장중 $87.36·WTI 장중 $77.13(계약월 미표기) <a href='https://www.lse.co.uk/news/oil-falls-more-than-2-on-rising-us-inventories-7ua1z6l21eq0r2b.html' target='_blank'>[13]</a> <a href='https://energynow.ca/2026/12/oil-prices-fall-more-than-2-as-surging-u-s-crude-inventories-outweigh-middle-eastern-supply-risks/' target='_blank'>[14]</a>였습니다. EIA는 12월 25일 종료 주 원유 재고 +496만 배럴을 발표했습니다 <a href='https://crudequant.com/news/us-crude-stocks-jump-4-96m-barrels-in-biggest-weekly-build-since-august/' target='_blank'>[15]</a> <a href='https://www.oilmarketbrief.com/oil-inventory-recap-2026-12-25/' target='_blank'>[16]</a>. 화요일 정산 Brent 2월물 $89.37·WTI 2월물 $78.93과 정산·장중을 구분합니다.",
+        "<strong>Chicago PMI 예상 하회 (2026-12-30 발표):</strong> 12월 Chicago PMI 53.9로 11월 57.4·예상 56.0을 밑돌고 생산지수 -13.1·지불가격 -11.0으로 둔화됐습니다 <a href='https://www.myfxbook.com/news/chicago-business-barometer-drops-much-more-than-expected-in-december/58199' target='_blank'>[17]</a>. 미국 경기 둔화 신호는 달러 강세를 일부 상쇄할 수 있습니다.",
+        "<strong>과매도 구간·1.0600 부근 지지 재시험:</strong> EUR/USD 장중 1.0598(19:54 GMT) <a href='https://bottradeforex.com/en/news/bien-ban-fed-tang-lai-suat-usd-vang-31-12-2026' target='_blank'>[4]</a>–$1.0604(Reuters, 20:01 UTC 발행) <a href='https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/' target='_blank'>[3]</a> 구간에 머물러 단기 반등 여지가 거론됩니다 <a href='https://www.fxstreet.com/news/euro-extends-losses-as-markets-expect-more-rate-hikes-from-fed-than-ecb-202612301410' target='_blank'>[18]</a>. 화요일 뉴욕 17:00 ET 기준값 1.0628(-0.40%) <a href='https://www.morningstar.com/news/dow-jones/202612294729/euro-loses-040-to-10628-data-talk' target='_blank'>[19]</a>·ECB 기준환율 1.0597(2026-12-30) <a href='https://tickandbar.com/en/news/ecb-fx-2026-12-30/' target='_blank'>[11]</a>은 장중 틱과 구분합니다."
       ],
       "eur_usd_down_factors": [
-        "<strong>EUR/USD 장중 1.0600 하회·달러 강세 (2026-12-30):</strong> 장중 1.0598(19:54 GMT, 당일 저점 1.0595)·달러인덱스 장중 106.98 <a href='https://bottradeforex.com/en/news/bien-ban-fed-tang-lai-suat-usd-vang-31-12-2026' target='_blank'>[2]</a>, Reuters 장중 유로 $1.0604·달러인덱스 장중 106.92 <a href='https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/' target='_blank'>[1]</a>. 오전에는 장중 1.06070(12:45 UTC) <a href='https://forexr.com/analysis/newyork-session-forex-brief-2026-12-30' target='_blank'>[18]</a>, 13:00 UTC 캔들 저점 1.05961 <a href='https://markets.capital/article/eurusd-slides-toward-1-0600' target='_blank'>[19]</a>, 유럽 세션 장중 1.0606·달러인덱스 장중 106.92(12:00 GMT) <a href='https://bottradeforex.com/en/news/tong-ket-phien-au-30-12-2026' target='_blank'>[20]</a>였습니다. ECB 기준환율 1.0597과 장중을 구분합니다.",
-        "<strong>Fed-ECB 정책 경로 차이 (FOMC 의사록 공개):</strong> 오늘 14:00 ET 공개된 12월 FOMC 의사록에서 거의 모든 참석자가 추가 인상이 적절할 것으로 판단했고 일부는 50bp 인상도 검토했습니다 <a href='https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/' target='_blank'>[5]</a> <a href='https://cranesfinancialnews.com/2026/12/fed-minutes-further-rate-hikes-likely-december-30-2026/' target='_blank'>[6]</a>. 11월 근원 PCE 연 3.4%·헤드라인 연 3.8%입니다. 반면 Stournaras는 ECB 2월 중단 가능성이 매우 높다고 말했습니다 <a href='https://www.admis.com/indexes-edge-higher-ahead-of-minutes/' target='_blank'>[21]</a>. 스페인 물가 둔화 <a href='https://www.morningstar.com/news/dow-jones/20261230826/spanish-inflation-cools-to-nine-month-low-on-lower-fuel-prices' target='_blank'>[22]</a>도 ECB 경로를 Fed보다 완만하게 만듭니다.",
-        "<strong>프랑스 재정·호르무즈 리스크:</strong> Fitch A+/Negative·2027년 적자 전망 GDP의 5.4%(12-21 코멘트, 24시간 점수 모집단 밖), OAT-Bund 약 144–145bp(출처별, 새 틱 미채택). 후티의 사우디 에너지 시설 타격 주장은 미확인 주장이며 <a href='https://amaravatipatrika.in/article/houthis-claim-saudi-energy-sites-7-ports-india-oil-2026/' target='_blank'>[23]</a>, IRGC·이란군의 12-30 유조선 폭발·화재 주장도 독립 확인이 없는 미확인 주장입니다 <a href='https://www.azernews.az/region/270142.html' target='_blank'>[24]</a> <a href='https://geopolitiki.com/military/iran-claims-more-tankers-hit-mines-exploded-hormuz/' target='_blank'>[25]</a>."
+        "<strong>EUR/USD 장중 1.0600 하회·달러 강세 (2026-12-30):</strong> 장중 1.0598(19:54 GMT, 당일 저점 1.0595)·달러인덱스 장중 106.98 <a href='https://bottradeforex.com/en/news/bien-ban-fed-tang-lai-suat-usd-vang-31-12-2026' target='_blank'>[4]</a>, Reuters 장중 유로 $1.0604·달러인덱스 장중 106.92 <a href='https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/' target='_blank'>[3]</a>. 오전에는 장중 1.06070(12:45 UTC) <a href='https://forexr.com/analysis/newyork-session-forex-brief-2026-12-30' target='_blank'>[20]</a>, 13:00 UTC 캔들 저점 1.05961 <a href='https://markets.capital/article/eurusd-slides-toward-1-0600' target='_blank'>[21]</a>, 유럽 세션 장중 1.0606·달러인덱스 장중 106.92(12:00 GMT) <a href='https://bottradeforex.com/en/news/tong-ket-phien-au-30-12-2026' target='_blank'>[22]</a>였습니다. ECB 기준환율 1.0597과 장중을 구분합니다.",
+        "<strong>Fed-ECB 정책 경로 차이 (FOMC 의사록 공개):</strong> 오늘 14:00 ET 공개된 12월 FOMC 의사록에서 거의 모든 참석자가 추가 인상이 적절할 것으로 판단했고 일부는 50bp 인상도 검토했습니다 <a href='https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/' target='_blank'>[7]</a> <a href='https://cranesfinancialnews.com/2026/12/fed-minutes-further-rate-hikes-likely-december-30-2026/' target='_blank'>[8]</a>. 11월 근원 PCE 연 3.4%·헤드라인 연 3.8%입니다. 반면 Stournaras는 ECB 2월 중단 가능성이 매우 높다고 말했습니다 <a href='https://www.admis.com/indexes-edge-higher-ahead-of-minutes/' target='_blank'>[23]</a>. 스페인 물가 둔화 <a href='https://www.morningstar.com/news/dow-jones/20261230826/spanish-inflation-cools-to-nine-month-low-on-lower-fuel-prices' target='_blank'>[24]</a>도 ECB 경로를 Fed보다 완만하게 만듭니다.",
+        "<strong>프랑스 재정·호르무즈 리스크:</strong> Fitch A+/Negative·2027년 적자 전망 GDP의 5.4%(12-21 코멘트, 24시간 점수 모집단 밖), OAT-Bund 약 144–145bp(출처별, 새 틱 미채택). 후티의 사우디 에너지 시설 타격 주장은 미확인 주장이며 <a href='https://amaravatipatrika.in/article/houthis-claim-saudi-energy-sites-7-ports-india-oil-2026/' target='_blank'>[25]</a>, IRGC·이란군의 12-30 유조선 폭발·화재 주장도 독립 확인이 없는 미확인 주장입니다 <a href='https://www.azernews.az/region/270142.html' target='_blank'>[26]</a> <a href='https://geopolitiki.com/military/iran-claims-more-tankers-hit-mines-exploded-hormuz/' target='_blank'>[27]</a>."
       ],
       "major_economic_events": [
         "<strong>미국 주간 실업수당 청구 — 2026-12-31:</strong> 연말 노동시장 지표 확인",
@@ -26,553 +26,538 @@
         "<strong>FOMC 금리 결정 — 2027-01-26–27:</strong> 12월 의사록의 추가 인상 기울기가 실제 결정으로 이어지는지 확인 (ECB 다음 결정 2027-02-04)"
       ],
       "other_key_points": [
-        "24시간 윈도우 기사 확인(1): Dollar holds gains after Fed meeting minutes <a href='https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/' target='_blank'>[1]</a>, Fed Minutes: Almost All Officials See More Hikes, DXY Near 107 <a href='https://bottradeforex.com/en/news/bien-ban-fed-tang-lai-suat-usd-vang-31-12-2026' target='_blank'>[2]</a>, Dollar rises 0.15% after Fed minutes; euro and sterling slip <a href='https://aped.fi/app/news/dollar-rises-after-fed-minutes-as-euro-and-sterling-slip-evt_fd8535f968236a65d8944b24761b41b7' target='_blank'>[3]</a>, EUR/USD <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[4]</a>, Fed Minutes Show Almost All Officials Expect More Rate Hikes, and a Couple Weighed a Half-Point Increase in December <a href='https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/' target='_blank'>[5]</a>, Further Rate Hikes Likely, Fed Minutes Show <a href='https://cranesfinancialnews.com/2026/12/fed-minutes-further-rate-hikes-likely-december-30-2026/' target='_blank'>[6]</a>, Oil Slides as US Crude Stockpiles Surge <a href='https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/' target='_blank'>[7]</a>, Dollar gains before Fed meeting minutes <a href='https://cpanel.mwcradio.com/news/articles/2026/dec/30/dollar-gains-before-fed-meeting-minutes/1564922/?refer-section=business' target='_blank'>[8]</a>, ECB reference rates 30 December 2026 <a href='https://tickandbar.com/en/news/ecb-fx-2026-12-30/' target='_blank'>[9]</a>, Oil prices fall as stockpile helps counter Mideast tensions <a href='https://www.ttnews.com/articles/oil-prices-mideast-tensions' target='_blank'>[10]</a>, Oil falls more than 2% on rising US inventories <a href='https://www.lse.co.uk/news/oil-falls-more-than-2-on-rising-us-inventories-7ua1z6l21eq0r2b.html' target='_blank'>[11]</a>, Oil Prices Fall More Than 2% as Surging U.S. Crude Inventories Outweigh Middle Eastern Supply Risks <a href='https://energynow.ca/2026/12/oil-prices-fall-more-than-2-as-surging-u-s-crude-inventories-outweigh-middle-eastern-supply-risks/' target='_blank'>[12]</a>, US crude stocks jump 4.96M barrels in biggest weekly build since August <a href='https://crudequant.com/news/us-crude-stocks-jump-4-96m-barrels-in-biggest-weekly-build-since-august/' target='_blank'>[13]</a>, EIA Oil Inventory Recap: Crude +5.0 Million Barrels, Week Ending Dec 25 <a href='https://www.oilmarketbrief.com/oil-inventory-recap-2026-12-25/' target='_blank'>[14]</a>, Chicago Business Barometer Drops Much More Than Expected In December <a href='https://www.myfxbook.com/news/chicago-business-barometer-drops-much-more-than-expected-in-december/58199' target='_blank'>[15]</a>, Euro extends losses as markets expect more rate hikes from Fed than ECB <a href='https://www.fxstreet.com/news/euro-extends-losses-as-markets-expect-more-rate-hikes-from-fed-than-ecb-202612301410' target='_blank'>[16]</a>, Euro Loses 0.40% to $1.0628 — Data Talk <a href='https://www.morningstar.com/news/dow-jones/202612294729/euro-loses-040-to-10628-data-talk' target='_blank'>[17]</a>, Forex Market Update: New York Session Traders Await FOMC Minutes <a href='https://forexr.com/analysis/newyork-session-forex-brief-2026-12-30' target='_blank'>[18]</a>, EURUSD Slides Toward 1.0600 <a href='https://markets.capital/article/eurusd-slides-toward-1-0600' target='_blank'>[19]</a>, European Session Wrap Dec 30: EUR/USD at 1.0606, WTI Oil Down 2.4% <a href='https://bottradeforex.com/en/news/tong-ket-phien-au-30-12-2026' target='_blank'>[20]</a>, Indexes Edge Higher Ahead of Minutes <a href='https://www.admis.com/indexes-edge-higher-ahead-of-minutes/' target='_blank'>[21]</a>, Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices <a href='https://www.morningstar.com/news/dow-jones/20261230826/spanish-inflation-cools-to-nine-month-low-on-lower-fuel-prices' target='_blank'>[22]</a>, Houthis claim hits on Saudi energy sites, warn 7 ports; India watches oil <a href='https://amaravatipatrika.in/article/houthis-claim-saudi-energy-sites-7-ports-india-oil-2026/' target='_blank'>[23]</a>, Two oil tankers hit naval mines in Strait of Hormuz, IRGC says <a href='https://www.azernews.az/region/270142.html' target='_blank'>[24]</a>, Iran claims more tankers hit mines or exploded in Hormuz <a href='https://geopolitiki.com/military/iran-claims-more-tankers-hit-mines-exploded-hormuz/' target='_blank'>[25]</a>",
-        "24시간 윈도우 기사 확인(2): EURUSD Pressured Near 1.0600 After Fed Minutes <a href='https://markets.capital/article/eurusd-pressured-near-1-0600-after-fed-minutes' target='_blank'>[26]</a>, Oil Prices Slip to $88.62 Brent as US Stockpile Build Offsets Attacks <a href='https://crudequant.com/news/oil-prices-slip-to-88-62-brent-as-us-stockpile-build-offsets-attacks/' target='_blank'>[27]</a>, EIA Crude Oil Inventories Actual 4.96M <a href='https://stocknow.ai/en/breaking-news/k3qw5ir3hxzcijxh1h279eel/eia-crude-oil-inventories-actual-4-96m-forecast-0-5m-previous-0-828m' target='_blank'>[28]</a>, West Coast Accounts for 61% of U.S. Crude Oil Stock Increase <a href='https://24x7news.us/articles/west-coast-crude-oil-inventory-rebound-us-eia-december-25-2026' target='_blank'>[29]</a>, EUR/USD analysis today, 30 Dec: 1.0627 <a href='https://capital24.org/en/eurusd-analysis-2026-12-30/' target='_blank'>[30]</a>, International financial and currency market developments on the morning of December 30 <a href='https://stockbiz.vn/en/news/international-financial-and-currency-market-developments-on-the-morning-of-december-30/43364835' target='_blank'>[31]</a>, Dollar reaches 22-month peak against euro before Fed minutes <a href='https://globeandstreet.com/news/dollar-hits-22-month-high-against-euro-ahead-of-fed-minutes/n1703' target='_blank'>[32]</a>, Spain Flash Inflation Cools to 3.5% in December, Beating Forecasts <a href='https://www.europequant.com/news/spain-flash-inflation-cools-35-percent-december-2026-hicp-34-ine/' target='_blank'>[33]</a>, Flash estimate of the Consumer Price Index <a href='https://www.ine.es/dyngs/Prensa/en/adIPC1226.htm' target='_blank'>[34]</a>, Monetary developments in the euro area: November 2026 <a href='https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html' target='_blank'>[35]</a>, Why Are Oil Prices Down Today <a href='https://auditedtraders.com/news/oil-prices-down-today-december-30' target='_blank'>[36]</a>, Oil Prices Drop Over 2% After Surprise U.S. Stockpile Build Offsets Saudi and Cuba Risks <a href='https://www.tipranks.com/news/oil-prices-drop-over-2-after-surprise-u-s-stockpile-build-offsets-saudi-and-cuba-risks' target='_blank'>[37]</a>, FOMC Minutes Lead Wednesday’s U.S. Data Calendar as Traders Weigh 2027 Rate Hikes, Chicago PMI, and Oil Stocks <a href='https://www.tipranks.com/news/fomc-minutes-lead-wednesdays-u-s-data-calendar-as-traders-weigh-2027-rate-hikes-chicago-pmi-and-oil-stocks' target='_blank'>[38]</a>, Fed minutes to detail debate over inflation, longer-term economic changes <a href='https://wdsm710.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/' target='_blank'>[39]</a>, FOMC minutes to provide cues for monetary policy path in 2027 <a href='https://www.fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500' target='_blank'>[40]</a>, Fed Minutes In Focus As Dollar Holds Firm <a href='https://markets.capital/article/fed-minutes-in-focus-as-dollar-holds-firm' target='_blank'>[41]</a>, Fed Dec Minutes: 2027 Hike Path &amp; Consensus Clarity <a href='https://volflash.com/e/c73f7bcb77b3eeaa' target='_blank'>[42]</a>, Brent and WTI fall after large US crude stock build <a href='https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/' target='_blank'>[43]</a>, EUR/USD on Tuesday 29 December 2026: session ranges, pivots and what moved it <a href='https://forexelo.com/today/eur-usd/2026-12-29/' target='_blank'>[44]</a>, EUR/USD Firms After 21-Month Low <a href='https://markets.capital/article/eurusd-firms-after-21-month-low' target='_blank'>[45]</a>, Forex Market Update Asia Session: Majors Consolidate <a href='https://forexr.com/analysis/asia-session-forex-brief-2026-12-30' target='_blank'>[46]</a>, Dollar Nears 22-Month High Ahead of Fed Minutes <a href='https://volflash.com/e/dfe8db40f4c6cb64' target='_blank'>[47]</a>, Oil prices dip despite fresh Houthi strikes on Saudi energy facilities <a href='https://krro.com/2026/12/29/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/' target='_blank'>[48]</a>, Oil Price Today: Brent Drops 1.1% on 8.5M-Barrel API Build <a href='https://bottradeforex.com/en/news/gia-dau-hom-nay-30-12-2026' target='_blank'>[49]</a>, Brent crude below $90: US oil stock build outweighs Hormuz attacks <a href='https://freekonomist.com/en/news/brent-below-90-us-crude-stockpile-build-2026-12-30/' target='_blank'>[50]</a>",
-        "24시간 윈도우 기사 확인(3): Iran says four tankers hit mines in Strait of Hormuz as UKMTO reports projectile strikes near Khasab <a href='https://aysnews.com/article/iran-four-tankers-mines-strait-of-hormuz-khasab-ukmto-dec-30' target='_blank'>[51]</a>, Dollar Index Softens Before Fed Minutes <a href='https://markets.capital/article/dollar-index-softens-before-fed-minutes' target='_blank'>[52]</a>, EUR/USD Forecast Today <a href='https://bottradeforex.com/en/news/phan-tich-ky-thuat-eur-usd-30-12-2026' target='_blank'>[53]</a>, Intraday Strategies for Beginner Traders on the Euro for December 30 <a href='https://www.fx.co/en/analysis/468553' target='_blank'>[54]</a>, Fed December Minutes Preview: Clues on January Rate Hike Awaited <a href='https://www.nashnova.com/feed/special/fed-december-minutes-preview-clues-on-january-rate-hike-awaited-21180' target='_blank'>[55]</a>, November PCE: Fed most well-liked inflation gauge remained elevated <a href='https://newstech24.com/economy-business/november-pce-feds-most-well-liked-inflation-gauge-remained-elevated/' target='_blank'>[56]</a>, Fed Minutes Today: How Many More Hikes in 2027? <a href='https://financefeeds.com/fed-minutes-today-how-many-hikes-2027/' target='_blank'>[57]</a>, Iran: Revolutionary Guards report two tankers ablaze near Strait of Hormuz <a href='https://smartseithi.com/news/2026-12-30/irgc-says-two-more-tankers-explode-hormu/' target='_blank'>[58]</a>, Markets today, December 29, 2026: chip stocks drag Wall Street lower <a href='https://freekonomist.com/en/news/markets-today-2026-12-29/' target='_blank'>[59]</a>, Dollar hits 22-month high, 10Y yield near one-month peak <a href='https://volflash.com/e/9bbb2fefdf41f0cf' target='_blank'>[60]</a>, investingLive Americas FX news wrap 29 Dec <a href='https://xshorts.news/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble' target='_blank'>[61]</a>, Dollar Hits 1-Year-10-Month High Against Euro as Year-End Buying Continues Ahead of Fed Minutes <a href='https://finance.biggo.com/news/baba78e2-366f-4f51-b3b7-066cd0dc7e3e' target='_blank'>[62]</a>, Why Is the Euro Falling? EUR/USD at Its 2026 Low <a href='https://kenmacro.com/why-is-the-euro-falling-december-2026-eur-usd/' target='_blank'>[63]</a>, Trump again considering major combat operations against Iran within weeks, Axios reports <a href='https://heimdallsbrief.com/briefings/2026-12-30' target='_blank'>[64]</a>, Euro To Dollar conversion 1.0625 <a href='https://www.exchangerates247.com/currency-converter/EUR/USD/' target='_blank'>[65]</a>, International benchmark Brent settles under $90 a barrel despite Hormuz tanker attacks <a href='https://sundaycorrespondent.com/international-benchmark-brent-settles-under-90-a-barrel-despite-hormuz-tanker-attacks/' target='_blank'>[66]</a>, Daily Wrap, 29 Dec 2026: Dollar 21-month high drives EURUSD lower <a href='https://jafx.com/briefings/29-12-2026/daily-wrap/' target='_blank'>[67]</a>, Brent reverses early gains to settle at USD 89.37 <a href='https://www.marcoruizinvestment.com/en/mri-news/crudo-liquidacion-martes-2026-12-29' target='_blank'>[68]</a>, Wednesday&#x27;s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027 <a href='https://www.bx3961.com/insights/news/live-news/article-8-2339822-20261230' target='_blank'>[69]</a>, Brent Oil Slips Below $90 on December 30 as Thin Holiday Trading Collides With Gulf Risk <a href='https://vostranews.com/brent-oil-slips-below-90-on-december-30-as-thin-holiday-trading-collides-with-gulf-risk/' target='_blank'>[70]</a>, Three Oil Tankers Strike Naval Mines in Strait of Hormuz, Sparking Fires <a href='https://www.n24k.com/2026/12/three-oil-tankers-strike-naval-mines-in-strait-of-hormuz-sparking-fires.html' target='_blank'>[71]</a>, Dollar near 22-month high before Fed minutes, euro at 2026 low <a href='https://fxgram.org/news/forex/dollar-near-22-month-high-before-fed-minutes-30-dec-2026' target='_blank'>[72]</a>, Daily Analysis Dec 30, 2026 <a href='https://marketradarpk.com/news/daily-analysis-2026-12-30/' target='_blank'>[73]</a>, IRGC reports two tanker explosions near Hormuz <a href='https://yemen.binamer.org/en/e/20261230T0510Z/' target='_blank'>[74]</a>, Iranian Revolutionary Guard Says Two Oil Tankers Explode in Strait of Hormuz <a href='https://worldattention.com/wire/4503599627456470' target='_blank'>[75]</a>",
-        "24시간 윈도우 기사 확인(4): Dollar Near 22-Month High Ahead of Fed Minutes <a href='https://volflash.com/e/7fa22ee304d99db5' target='_blank'>[76]</a>, Markets Daily Digest #040 2026.12.29 <a href='https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-29/' target='_blank'>[77]</a>, Spain Inflation Falls to 3.5% in December, Below Forecast <a href='https://bottradeforex.com/en/news/lam-phat-tay-ban-nha-thang-12-3-5-eurusd-30-12-2026' target='_blank'>[78]</a>"
+        "24시간 윈도우 기사 확인(1): Fed Signals More Rate Hikes as Euro Trades at a 22-Month Low <a href='https://europequant.com/news/fed-minutes-december-2026-more-rate-hikes-euro-22-month-low-dollar-europe/' target='_blank'>[1]</a>, US Session Wrap Dec 30: Dollar Near 107, Silver Drops 1.7% <a href='https://bottradeforex.com/en/news/tong-ket-phien-my-dem-qua-31-12-2026' target='_blank'>[2]</a>, Dollar holds gains after Fed meeting minutes <a href='https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/' target='_blank'>[3]</a>, Fed Minutes: Almost All Officials See More Hikes, DXY Near 107 <a href='https://bottradeforex.com/en/news/bien-ban-fed-tang-lai-suat-usd-vang-31-12-2026' target='_blank'>[4]</a>, Dollar rises 0.15% after Fed minutes; euro and sterling slip <a href='https://aped.fi/app/news/dollar-rises-after-fed-minutes-as-euro-and-sterling-slip-evt_fd8535f968236a65d8944b24761b41b7' target='_blank'>[5]</a>, EUR/USD <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[6]</a>, Fed Minutes Show Almost All Officials Expect More Rate Hikes, and a Couple Weighed a Half-Point Increase in December <a href='https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/' target='_blank'>[7]</a>, Further Rate Hikes Likely, Fed Minutes Show <a href='https://cranesfinancialnews.com/2026/12/fed-minutes-further-rate-hikes-likely-december-30-2026/' target='_blank'>[8]</a>, Oil Slides as US Crude Stockpiles Surge <a href='https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/' target='_blank'>[9]</a>, Dollar gains before Fed meeting minutes <a href='https://cpanel.mwcradio.com/news/articles/2026/dec/30/dollar-gains-before-fed-meeting-minutes/1564922/?refer-section=business' target='_blank'>[10]</a>, ECB reference rates 30 December 2026 <a href='https://tickandbar.com/en/news/ecb-fx-2026-12-30/' target='_blank'>[11]</a>, Oil prices fall as stockpile helps counter Mideast tensions <a href='https://www.ttnews.com/articles/oil-prices-mideast-tensions' target='_blank'>[12]</a>, Oil falls more than 2% on rising US inventories <a href='https://www.lse.co.uk/news/oil-falls-more-than-2-on-rising-us-inventories-7ua1z6l21eq0r2b.html' target='_blank'>[13]</a>, Oil Prices Fall More Than 2% as Surging U.S. Crude Inventories Outweigh Middle Eastern Supply Risks <a href='https://energynow.ca/2026/12/oil-prices-fall-more-than-2-as-surging-u-s-crude-inventories-outweigh-middle-eastern-supply-risks/' target='_blank'>[14]</a>, US crude stocks jump 4.96M barrels in biggest weekly build since August <a href='https://crudequant.com/news/us-crude-stocks-jump-4-96m-barrels-in-biggest-weekly-build-since-august/' target='_blank'>[15]</a>, EIA Oil Inventory Recap: Crude +5.0 Million Barrels, Week Ending Dec 25 <a href='https://www.oilmarketbrief.com/oil-inventory-recap-2026-12-25/' target='_blank'>[16]</a>, Chicago Business Barometer Drops Much More Than Expected In December <a href='https://www.myfxbook.com/news/chicago-business-barometer-drops-much-more-than-expected-in-december/58199' target='_blank'>[17]</a>, Euro extends losses as markets expect more rate hikes from Fed than ECB <a href='https://www.fxstreet.com/news/euro-extends-losses-as-markets-expect-more-rate-hikes-from-fed-than-ecb-202612301410' target='_blank'>[18]</a>, Euro Loses 0.40% to $1.0628 — Data Talk <a href='https://www.morningstar.com/news/dow-jones/202612294729/euro-loses-040-to-10628-data-talk' target='_blank'>[19]</a>, Forex Market Update: New York Session Traders Await FOMC Minutes <a href='https://forexr.com/analysis/newyork-session-forex-brief-2026-12-30' target='_blank'>[20]</a>, EURUSD Slides Toward 1.0600 <a href='https://markets.capital/article/eurusd-slides-toward-1-0600' target='_blank'>[21]</a>, European Session Wrap Dec 30: EUR/USD at 1.0606, WTI Oil Down 2.4% <a href='https://bottradeforex.com/en/news/tong-ket-phien-au-30-12-2026' target='_blank'>[22]</a>, Indexes Edge Higher Ahead of Minutes <a href='https://www.admis.com/indexes-edge-higher-ahead-of-minutes/' target='_blank'>[23]</a>, Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices <a href='https://www.morningstar.com/news/dow-jones/20261230826/spanish-inflation-cools-to-nine-month-low-on-lower-fuel-prices' target='_blank'>[24]</a>, Houthis claim hits on Saudi energy sites, warn 7 ports; India watches oil <a href='https://amaravatipatrika.in/article/houthis-claim-saudi-energy-sites-7-ports-india-oil-2026/' target='_blank'>[25]</a>, Two oil tankers hit naval mines in Strait of Hormuz, IRGC says <a href='https://www.azernews.az/region/270142.html' target='_blank'>[26]</a>",
+        "24시간 윈도우 기사 확인(2): Iran claims more tankers hit mines or exploded in Hormuz <a href='https://geopolitiki.com/military/iran-claims-more-tankers-hit-mines-exploded-hormuz/' target='_blank'>[27]</a>, EURUSD Pressured Near 1.0600 After Fed Minutes <a href='https://markets.capital/article/eurusd-pressured-near-1-0600-after-fed-minutes' target='_blank'>[28]</a>, Oil Prices Slip to $88.62 Brent as US Stockpile Build Offsets Attacks <a href='https://crudequant.com/news/oil-prices-slip-to-88-62-brent-as-us-stockpile-build-offsets-attacks/' target='_blank'>[29]</a>, EIA Crude Oil Inventories Actual 4.96M <a href='https://stocknow.ai/en/breaking-news/k3qw5ir3hxzcijxh1h279eel/eia-crude-oil-inventories-actual-4-96m-forecast-0-5m-previous-0-828m' target='_blank'>[30]</a>, West Coast Accounts for 61% of U.S. Crude Oil Stock Increase <a href='https://24x7news.us/articles/west-coast-crude-oil-inventory-rebound-us-eia-december-25-2026' target='_blank'>[31]</a>, EUR/USD analysis today, 30 Dec: 1.0627 <a href='https://capital24.org/en/eurusd-analysis-2026-12-30/' target='_blank'>[32]</a>, International financial and currency market developments on the morning of December 30 <a href='https://stockbiz.vn/en/news/international-financial-and-currency-market-developments-on-the-morning-of-december-30/43364835' target='_blank'>[33]</a>, Dollar reaches 22-month peak against euro before Fed minutes <a href='https://globeandstreet.com/news/dollar-hits-22-month-high-against-euro-ahead-of-fed-minutes/n1703' target='_blank'>[34]</a>, Spain Flash Inflation Cools to 3.5% in December, Beating Forecasts <a href='https://www.europequant.com/news/spain-flash-inflation-cools-35-percent-december-2026-hicp-34-ine/' target='_blank'>[35]</a>, Flash estimate of the Consumer Price Index <a href='https://www.ine.es/dyngs/Prensa/en/adIPC1226.htm' target='_blank'>[36]</a>, Monetary developments in the euro area: November 2026 <a href='https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html' target='_blank'>[37]</a>, Why Are Oil Prices Down Today <a href='https://auditedtraders.com/news/oil-prices-down-today-december-30' target='_blank'>[38]</a>, Oil Prices Drop Over 2% After Surprise U.S. Stockpile Build Offsets Saudi and Cuba Risks <a href='https://www.tipranks.com/news/oil-prices-drop-over-2-after-surprise-u-s-stockpile-build-offsets-saudi-and-cuba-risks' target='_blank'>[39]</a>, FOMC Minutes Lead Wednesday’s U.S. Data Calendar as Traders Weigh 2027 Rate Hikes, Chicago PMI, and Oil Stocks <a href='https://www.tipranks.com/news/fomc-minutes-lead-wednesdays-u-s-data-calendar-as-traders-weigh-2027-rate-hikes-chicago-pmi-and-oil-stocks' target='_blank'>[40]</a>, Fed minutes to detail debate over inflation, longer-term economic changes <a href='https://wdsm710.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/' target='_blank'>[41]</a>, FOMC minutes to provide cues for monetary policy path in 2027 <a href='https://www.fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500' target='_blank'>[42]</a>, Fed Minutes In Focus As Dollar Holds Firm <a href='https://markets.capital/article/fed-minutes-in-focus-as-dollar-holds-firm' target='_blank'>[43]</a>, Fed Dec Minutes: 2027 Hike Path &amp; Consensus Clarity <a href='https://volflash.com/e/c73f7bcb77b3eeaa' target='_blank'>[44]</a>, Brent and WTI fall after large US crude stock build <a href='https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/' target='_blank'>[45]</a>, EUR/USD on Tuesday 29 December 2026: session ranges, pivots and what moved it <a href='https://forexelo.com/today/eur-usd/2026-12-29/' target='_blank'>[46]</a>, EUR/USD Firms After 21-Month Low <a href='https://markets.capital/article/eurusd-firms-after-21-month-low' target='_blank'>[47]</a>, Forex Market Update Asia Session: Majors Consolidate <a href='https://forexr.com/analysis/asia-session-forex-brief-2026-12-30' target='_blank'>[48]</a>, Dollar Nears 22-Month High Ahead of Fed Minutes <a href='https://volflash.com/e/dfe8db40f4c6cb64' target='_blank'>[49]</a>, Oil prices dip despite fresh Houthi strikes on Saudi energy facilities <a href='https://krro.com/2026/12/29/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/' target='_blank'>[50]</a>, Oil Price Today: Brent Drops 1.1% on 8.5M-Barrel API Build <a href='https://bottradeforex.com/en/news/gia-dau-hom-nay-30-12-2026' target='_blank'>[51]</a>, Brent crude below $90: US oil stock build outweighs Hormuz attacks <a href='https://freekonomist.com/en/news/brent-below-90-us-crude-stockpile-build-2026-12-30/' target='_blank'>[52]</a>",
+        "24시간 윈도우 기사 확인(3): Iran says four tankers hit mines in Strait of Hormuz as UKMTO reports projectile strikes near Khasab <a href='https://aysnews.com/article/iran-four-tankers-mines-strait-of-hormuz-khasab-ukmto-dec-30' target='_blank'>[53]</a>, Dollar Index Softens Before Fed Minutes <a href='https://markets.capital/article/dollar-index-softens-before-fed-minutes' target='_blank'>[54]</a>, EUR/USD Forecast Today <a href='https://bottradeforex.com/en/news/phan-tich-ky-thuat-eur-usd-30-12-2026' target='_blank'>[55]</a>, Intraday Strategies for Beginner Traders on the Euro for December 30 <a href='https://www.fx.co/en/analysis/468553' target='_blank'>[56]</a>, Fed December Minutes Preview: Clues on January Rate Hike Awaited <a href='https://www.nashnova.com/feed/special/fed-december-minutes-preview-clues-on-january-rate-hike-awaited-21180' target='_blank'>[57]</a>, November PCE: Fed most well-liked inflation gauge remained elevated <a href='https://newstech24.com/economy-business/november-pce-feds-most-well-liked-inflation-gauge-remained-elevated/' target='_blank'>[58]</a>, Fed Minutes Today: How Many More Hikes in 2027? <a href='https://financefeeds.com/fed-minutes-today-how-many-hikes-2027/' target='_blank'>[59]</a>, Iran: Revolutionary Guards report two tankers ablaze near Strait of Hormuz <a href='https://smartseithi.com/news/2026-12-30/irgc-says-two-more-tankers-explode-hormu/' target='_blank'>[60]</a>, Dollar hits 22-month high, 10Y yield near one-month peak <a href='https://volflash.com/e/9bbb2fefdf41f0cf' target='_blank'>[61]</a>, Trump again considering major combat operations against Iran within weeks, Axios reports <a href='https://heimdallsbrief.com/briefings/2026-12-30' target='_blank'>[62]</a>, Euro To Dollar conversion 1.0625 <a href='https://www.exchangerates247.com/currency-converter/EUR/USD/' target='_blank'>[63]</a>, International benchmark Brent settles under $90 a barrel despite Hormuz tanker attacks <a href='https://sundaycorrespondent.com/international-benchmark-brent-settles-under-90-a-barrel-despite-hormuz-tanker-attacks/' target='_blank'>[64]</a>, Daily Wrap, 29 Dec 2026: Dollar 21-month high drives EURUSD lower <a href='https://jafx.com/briefings/29-12-2026/daily-wrap/' target='_blank'>[65]</a>, Brent reverses early gains to settle at USD 89.37 <a href='https://www.marcoruizinvestment.com/en/mri-news/crudo-liquidacion-martes-2026-12-29' target='_blank'>[66]</a>, Wednesday&#x27;s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027 <a href='https://www.bx3961.com/insights/news/live-news/article-8-2339822-20261230' target='_blank'>[67]</a>, Brent Oil Slips Below $90 on December 30 as Thin Holiday Trading Collides With Gulf Risk <a href='https://vostranews.com/brent-oil-slips-below-90-on-december-30-as-thin-holiday-trading-collides-with-gulf-risk/' target='_blank'>[68]</a>, Three Oil Tankers Strike Naval Mines in Strait of Hormuz, Sparking Fires <a href='https://www.n24k.com/2026/12/three-oil-tankers-strike-naval-mines-in-strait-of-hormuz-sparking-fires.html' target='_blank'>[69]</a>, Dollar near 22-month high before Fed minutes, euro at 2026 low <a href='https://fxgram.org/news/forex/dollar-near-22-month-high-before-fed-minutes-30-dec-2026' target='_blank'>[70]</a>, Daily Analysis Dec 30, 2026 <a href='https://marketradarpk.com/news/daily-analysis-2026-12-30/' target='_blank'>[71]</a>, IRGC reports two tanker explosions near Hormuz <a href='https://yemen.binamer.org/en/e/20261230T0510Z/' target='_blank'>[72]</a>, Iranian Revolutionary Guard Says Two Oil Tankers Explode in Strait of Hormuz <a href='https://worldattention.com/wire/4503599627456470' target='_blank'>[73]</a>, Dollar Near 22-Month High Ahead of Fed Minutes <a href='https://volflash.com/e/7fa22ee304d99db5' target='_blank'>[74]</a>, Markets Daily Digest #040 2026.12.29 <a href='https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-29/' target='_blank'>[75]</a>, Spain Inflation Falls to 3.5% in December, Below Forecast <a href='https://bottradeforex.com/en/news/lam-phat-tay-ban-nha-thang-12-3-5-eurusd-30-12-2026' target='_blank'>[76]</a>"
       ],
       "reference_articles": [
         {
           "reference_id": 1,
+          "title": "Fed Signals More Rate Hikes as Euro Trades at a 22-Month Low (EuropeQuant, published 2026-12-30 21:17 UTC; EUR/USD intraday 1.0597 -0.25% Wednesday evening, Fed 4.00-4.25% vs ECB deposit 2.75%)",
+          "url": "https://europequant.com/news/fed-minutes-december-2026-more-rate-hikes-euro-22-month-low-dollar-europe/",
+          "published_at": "2026-12-30T21:17:00+00:00",
+          "score": 2
+        },
+        {
+          "reference_id": 2,
+          "title": "US Session Wrap Dec 30: Dollar Near 107, Silver Drops 1.7% (BotTradeForex, published 2026-12-30T21:05:15Z; EUR/USD intraday 1.05973 -0.28%, DXY intraday 106.978 +0.19%, Brent intraday $84.86 / WTI intraday $76.84 contract month not stated)",
+          "url": "https://bottradeforex.com/en/news/tong-ket-phien-my-dem-qua-31-12-2026",
+          "published_at": "2026-12-30T21:05:15+00:00",
+          "score": 2
+        },
+        {
+          "reference_id": 3,
           "title": "Dollar holds gains after Fed meeting minutes (Reuters via Global Banking & Finance Review, published 2026-12-30T20:01:07Z; EUR/USD intraday $1.0604 -0.19%, DXY intraday 106.92 +0.13%)",
           "url": "https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/",
           "published_at": "2026-12-30T20:01:07+00:00",
           "score": 2
         },
         {
-          "reference_id": 2,
+          "reference_id": 4,
           "title": "Fed Minutes: Almost All Officials See More Hikes, DXY Near 107 (BotTradeForex, published 2026-12-30T19:59:51Z; EUR/USD intraday 1.0598 -0.28% at 19:54 GMT, DXY intraday 106.98)",
           "url": "https://bottradeforex.com/en/news/bien-ban-fed-tang-lai-suat-usd-vang-31-12-2026",
           "published_at": "2026-12-30T19:59:51+00:00",
           "score": 2
         },
         {
-          "reference_id": 3,
+          "reference_id": 5,
           "title": "Dollar rises 0.15% after Fed minutes; euro and sterling slip (FirstSquawk via Aped, 2026-12-30 19:12 UTC; EUR/USD intraday $1.0602 -0.22%, DXY intraday 106.93)",
           "url": "https://aped.fi/app/news/dollar-rises-after-fed-minutes-as-euro-and-sterling-slip-evt_fd8535f968236a65d8944b24761b41b7",
           "published_at": "2026-12-30T19:12:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 4,
+          "reference_id": 6,
           "title": "EUR/USD (Finnhub/OANDA, intraday reverse print 1 USD = 0.943 EUR as of 2026-12-30 19:36:09 UTC, about 1.0604; snapshot low 1.05952)",
           "url": "https://finnhub.io/?q=%22EUR%2FUSD%22",
           "published_at": "2026-12-30T19:36:09+00:00",
           "score": 2
         },
         {
-          "reference_id": 5,
+          "reference_id": 7,
           "title": "Fed Minutes Show Almost All Officials Expect More Rate Hikes, and a Couple Weighed a Half-Point Increase in December (Cedar Global Markets, published 2026-12-30T13:06:09-06:00; minutes released 14:00 ET Dec 30)",
           "url": "https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/",
           "published_at": "2026-12-30T13:06:09-06:00",
           "score": 2
         },
         {
-          "reference_id": 6,
+          "reference_id": 8,
           "title": "Further Rate Hikes Likely, Fed Minutes Show (Cranes Financial News, published 2026-12-30T19:18:52Z; DXY intraday 106.871 +0.06% at 14:18 ET, 10Y 5.05%)",
           "url": "https://cranesfinancialnews.com/2026/12/fed-minutes-further-rate-hikes-likely-december-30-2026/",
           "published_at": "2026-12-30T19:18:52+00:00",
           "score": 2
         },
         {
-          "reference_id": 7,
+          "reference_id": 9,
           "title": "Oil Slides as US Crude Stockpiles Surge (Bloomberg via Rigzone, published 2026-12-30 15:41 EST; Brent February settlement $87.03 -2.6%, WTI February settlement $76.36 -3.3%)",
           "url": "https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/",
           "published_at": "2026-12-30T15:41:00-05:00",
           "score": 3
         },
         {
-          "reference_id": 8,
+          "reference_id": 10,
           "title": "Dollar gains before Fed meeting minutes (Reuters via MWCRadio, 2026-12-30 9:14 a.m. CST; euro intraday $1.0618 -0.06%, dollar index intraday 106.81 +0.03%, 22-month high vs euro)",
           "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/30/dollar-gains-before-fed-meeting-minutes/1564922/?refer-section=business",
           "published_at": "2026-12-30T09:14:00-06:00",
           "score": 2
         },
         {
-          "reference_id": 9,
+          "reference_id": 11,
           "title": "ECB reference rates 30 December 2026 (TickandBar, published 2026-12-30 15:05 GMT; EUR/USD ECB reference 1.0597, -0.61% from 1.0662 on 29 Dec)",
           "url": "https://tickandbar.com/en/news/ecb-fx-2026-12-30/",
           "published_at": "2026-12-30T15:05:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 10,
+          "reference_id": 12,
           "title": "Oil prices fall as stockpile helps counter Mideast tensions (TTNews/Bloomberg, 2026-12-30 8:26 AM EST; Brent February intraday $87.15 -2.5%, WTI February intraday $76.87 -2.6%, API crude +8.5M barrels, Hormuz/Jazan tanker reports, Houthi claims unconfirmed)",
           "url": "https://www.ttnews.com/articles/oil-prices-mideast-tensions",
           "published_at": "2026-12-30T08:26:00-05:00",
           "score": 3
         },
         {
-          "reference_id": 11,
+          "reference_id": 13,
           "title": "Oil falls more than 2% on rising US inventories (Reuters via LSE, published 2026-12-30T10:36:15Z; Brent intraday $87.36 -2.3% by 09:56 GMT, WTI intraday $77.13 -2.3%, contract month not stated in snippet; API crude stocks +8.5M bbl, Houthi claim unverified)",
           "url": "https://www.lse.co.uk/news/oil-falls-more-than-2-on-rising-us-inventories-7ua1z6l21eq0r2b.html",
           "published_at": "2026-12-30T10:36:15+00:00",
           "score": 3
         },
         {
-          "reference_id": 12,
+          "reference_id": 14,
           "title": "Oil Prices Fall More Than 2% as Surging U.S. Crude Inventories Outweigh Middle Eastern Supply Risks (EnergyNow, report 2026-12-30 05:27 MDT; Reuters quotations Brent February 2027 intraday $87.36 -2.25% vs Tuesday settlement $89.37, WTI February 2027 intraday $77.13 -2.28% vs $78.93, API crude +8.5M barrels)",
           "url": "https://energynow.ca/2026/12/oil-prices-fall-more-than-2-as-surging-u-s-crude-inventories-outweigh-middle-eastern-supply-risks/",
           "published_at": "2026-12-30T05:27:00-06:00",
           "score": 3
         },
         {
-          "reference_id": 13,
+          "reference_id": 15,
           "title": "US crude stocks jump 4.96M barrels in biggest weekly build since August (CrudeQuant, published 2026-12-30T15:43:52Z; EIA week ended Dec 25 commercial crude +4.96M bbl to about 428.3M vs forecast small draw, distillates +4.383M, gasoline -0.463M, WTI intraday $76.81 -2.69% via Trading Economics, contract month not stated)",
           "url": "https://crudequant.com/news/us-crude-stocks-jump-4-96m-barrels-in-biggest-weekly-build-since-august/",
           "published_at": "2026-12-30T15:43:52+00:00",
           "score": 3
         },
         {
-          "reference_id": 14,
+          "reference_id": 16,
           "title": "EIA Oil Inventory Recap: Crude +5.0 Million Barrels, Week Ending Dec 25 (OilMarketBrief, published 2026-12-30T15:37:51Z; EIA report out 10:30 a.m. ET, commercial crude +5.0M bbl to 428.3M, gasoline -0.5M, distillate +4.4M)",
           "url": "https://www.oilmarketbrief.com/oil-inventory-recap-2026-12-25/",
           "published_at": "2026-12-30T15:37:51+00:00",
           "score": 3
         },
         {
-          "reference_id": 15,
+          "reference_id": 17,
           "title": "Chicago Business Barometer Drops Much More Than Expected In December (Myfxbook/RTTNews, published 2026-12-30T14:00:44Z; Chicago PMI 53.9 in December from 57.4 in November vs 56.0 expected, production index -13.1, prices paid -11.0)",
           "url": "https://www.myfxbook.com/news/chicago-business-barometer-drops-much-more-than-expected-in-december/58199",
           "published_at": "2026-12-30T14:00:44+00:00",
           "score": 3
         },
         {
-          "reference_id": 16,
+          "reference_id": 18,
           "title": "Euro extends losses as markets expect more rate hikes from Fed than ECB (FXStreet, published 2026-12-30T14:10:02+00:00; EUR/USD intraday around 1.0613 -0.13%, lowest since March 2025, DXY around 106.90, January Fed hike pricing about 84%)",
           "url": "https://www.fxstreet.com/news/euro-extends-losses-as-markets-expect-more-rate-hikes-from-fed-than-ecb-202612301410",
           "published_at": "2026-12-30T14:10:02+00:00",
           "score": 2
         },
         {
-          "reference_id": 17,
+          "reference_id": 19,
           "title": "Euro Loses 0.40% to $1.0628 — Data Talk (Dow Jones/Morningstar, 2026-12-29 17:42 ET; euro/dollar 1.0628 based on 5 p.m. ET values, -0.40%)",
           "url": "https://www.morningstar.com/news/dow-jones/202612294729/euro-loses-040-to-10628-data-talk",
           "published_at": "2026-12-29T17:42:00-05:00",
           "score": 2
         },
         {
-          "reference_id": 18,
+          "reference_id": 20,
           "title": "Forex Market Update: New York Session Traders Await FOMC Minutes (ForexR, session brief 2026-12-30 12:49 UTC; EUR/USD intraday 1.06070, -0.16%, data as of 12:45 UTC; Chicago PMI due 14:45 UTC)",
           "url": "https://forexr.com/analysis/newyork-session-forex-brief-2026-12-30",
           "published_at": "2026-12-30T12:49:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 19,
+          "reference_id": 21,
           "title": "EURUSD Slides Toward 1.0600 (Markets Capital, published 2026-12-30T09:21:18Z; European-session intraday touch 1.0607, lowest in more than 21 months, DXY near 106.90)",
           "url": "https://markets.capital/article/eurusd-slides-toward-1-0600",
           "published_at": "2026-12-30T09:21:18.337+00:00",
           "score": 2
         },
         {
-          "reference_id": 20,
+          "reference_id": 22,
           "title": "European Session Wrap Dec 30: EUR/USD at 1.0606, WTI Oil Down 2.4% (BotTradeForex, published 2026-12-30T12:00:01Z; EUR/USD intraday 1.0606 -0.20% at ~12:00 GMT, day low 1.0605, DXY 106.92 +0.14%, WTI intraday $76.44 -2.38%, Brent intraday $84.70 -2.32%, contract month not stated)",
           "url": "https://bottradeforex.com/en/news/tong-ket-phien-au-30-12-2026",
           "published_at": "2026-12-30T12:00:01+00:00",
           "score": 2
         },
         {
-          "reference_id": 21,
+          "reference_id": 23,
           "title": "Indexes Edge Higher Ahead of Minutes (ADM Investor Services, published 2026-12-30T15:07:40+00:00; euro intraday $1.0608 -0.15%, USD index near 106.887 after briefly above 107, ECB policymaker Stournaras told Reuters Tuesday a February pause is very likely, March ECB hike pricing about 48%)",
           "url": "https://www.admis.com/indexes-edge-higher-ahead-of-minutes/",
           "published_at": "2026-12-30T15:07:40+00:00",
           "score": 2
         },
         {
-          "reference_id": 22,
+          "reference_id": 24,
           "title": "Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices (Dow Jones via Morningstar, 2026-12-30 03:30 ET / 08:30 GMT; HICP 3.4% vs 4.1% in November, WSJ consensus 3.6%)",
           "url": "https://www.morningstar.com/news/dow-jones/20261230826/spanish-inflation-cools-to-nine-month-low-on-lower-fuel-prices",
           "published_at": "2026-12-30T08:30:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 23,
+          "reference_id": 25,
           "title": "Houthis claim hits on Saudi energy sites, warn 7 ports; India watches oil (Amaravati Patrika, published 2026-12-30 08:02 IST; no Saudi confirmation, unverified claim)",
           "url": "https://amaravatipatrika.in/article/houthis-claim-saudi-energy-sites-7-ports-india-oil-2026/",
           "published_at": "2026-12-30T08:02:00+05:30",
           "score": 2
         },
         {
-          "reference_id": 24,
+          "reference_id": 26,
           "title": "Two oil tankers hit naval mines in Strait of Hormuz, IRGC says (AzerNews, 2026-12-30 10:14 UTC+04:00; IRGC claim unverified)",
           "url": "https://www.azernews.az/region/270142.html",
           "published_at": "2026-12-30T10:14:00+04:00",
           "score": 2
         },
         {
-          "reference_id": 25,
+          "reference_id": 27,
           "title": "Iran claims more tankers hit mines or exploded in Hormuz (Geopolitiki, December 30, 2026, 10:15 am EET, updated 11:27 am; IRGC says two tankers exploded, army says three more caught fire, neither independently confirmed, unverified claim)",
           "url": "https://geopolitiki.com/military/iran-claims-more-tankers-hit-mines-exploded-hormuz/",
           "published_at": "2026-12-30T10:15:00+02:00",
           "score": 2
         },
         {
-          "reference_id": 26,
+          "reference_id": 28,
           "title": "EURUSD Pressured Near 1.0600 After Fed Minutes (Markets Capital, published 2026-12-30T19:22:07Z; EUR/USD intraday about 1.0600, -0.21%~-0.24%, 19:00 UTC candle close 1.06008)",
           "url": "https://markets.capital/article/eurusd-pressured-near-1-0600-after-fed-minutes",
           "published_at": "2026-12-30T19:22:07+00:00",
           "score": 2
         },
         {
-          "reference_id": 27,
+          "reference_id": 29,
           "title": "Oil Prices Slip to $88.62 Brent as US Stockpile Build Offsets Attacks (CrudeQuant, published 2026-12-30 02:46 UTC)",
           "url": "https://crudequant.com/news/oil-prices-slip-to-88-62-brent-as-us-stockpile-build-offsets-attacks/",
           "published_at": "2026-12-30T02:46:00+00:00",
           "score": 3
         },
         {
-          "reference_id": 28,
+          "reference_id": 30,
           "title": "EIA Crude Oil Inventories Actual 4.96M (Forecast 0.5M, Previous 0.828M) (StockNow, published 2026-12-30T15:35:05Z; EIA crude +4.96M bbl after API 8.5M estimate)",
           "url": "https://stocknow.ai/en/breaking-news/k3qw5ir3hxzcijxh1h279eel/eia-crude-oil-inventories-actual-4-96m-forecast-0-5m-previous-0-828m",
           "published_at": "2026-12-30T15:35:05+00:00",
           "score": 3
         },
         {
-          "reference_id": 29,
+          "reference_id": 31,
           "title": "West Coast Accounts for 61% of U.S. Crude Oil Stock Increase (24X7 News, published Dec 30, 2026, 9:32:22 AM CST; EIA national commercial crude +4.96M bbl to 428.27M in week ended Dec 25, gasoline -0.5M, distillate +4.4M)",
           "url": "https://24x7news.us/articles/west-coast-crude-oil-inventory-rebound-us-eia-december-25-2026",
           "published_at": "2026-12-30T09:32:22-06:00",
           "score": 3
         },
         {
-          "reference_id": 30,
+          "reference_id": 32,
           "title": "EUR/USD analysis today, 30 Dec: 1.0627 (Capital 24, price at 2026-12-30 07:40 GMT; intraday range 1.0620-1.0632, below 1.0646 pivot, Fed minutes due 19:00 GMT)",
           "url": "https://capital24.org/en/eurusd-analysis-2026-12-30/",
           "published_at": "2026-12-30T07:40:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 31,
+          "reference_id": 33,
           "title": "International financial and currency market developments on the morning of December 30 (Stockbiz, published 2026-12-30 14:06 +07:00; EUR/USD intraday 1.0627, dollar index 106.78, January Fed hike pricing 83.8%)",
           "url": "https://stockbiz.vn/en/news/international-financial-and-currency-market-developments-on-the-morning-of-december-30/43364835",
           "published_at": "2026-12-30T14:06:00+07:00",
           "score": 2
         },
         {
-          "reference_id": 32,
+          "reference_id": 34,
           "title": "Dollar reaches 22-month peak against euro before Fed minutes (Globe and Street/Reuters, published 2026-12-30T16:17:58Z; euro intraday $1.0618, dollar index 106.81)",
           "url": "https://globeandstreet.com/news/dollar-hits-22-month-high-against-euro-ahead-of-fed-minutes/n1703",
           "published_at": "2026-12-30T16:17:58+00:00",
           "score": 2
         },
         {
-          "reference_id": 33,
+          "reference_id": 35,
           "title": "Spain Flash Inflation Cools to 3.5% in December, Beating Forecasts (EuropeQuant, 2026-12-30 08:36 UTC; CPI 3.5% vs 4.0%, HICP 3.4% vs 4.1%, core 2.6%, INE)",
           "url": "https://www.europequant.com/news/spain-flash-inflation-cools-35-percent-december-2026-hicp-34-ine/",
           "published_at": "2026-12-30T08:36:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 34,
+          "reference_id": 36,
           "title": "Flash estimate of the Consumer Price Index (CPI) and Harmonised Consumer Price Index (HCPI), December 2026 (INE press release, 30 December 2026, released 09:00 CET; CPI flash 3.5% y/y, core 2.6%, HICP flash 3.4%)",
           "url": "https://www.ine.es/dyngs/Prensa/en/adIPC1226.htm",
           "published_at": "2026-12-30T09:00:00+01:00",
           "score": 2
         },
         {
-          "reference_id": 35,
+          "reference_id": 37,
           "title": "Monetary developments in the euro area: November 2026 (ECB press release, 30 December 2026, scheduled 09:00 GMT release; M3 annual growth 2.9% in November from 3.6% in October)",
           "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html",
           "published_at": "2026-12-30T09:00:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 36,
+          "reference_id": 38,
           "title": "Why Are Oil Prices Down Today (Dec 30)? Brent at $85 (AuditedTraders, prices around 2026-12-30 10:39 ET; Brent Feb intraday $87.10 -2.5%, Brent Mar intraday $84.89 -2.6%, WTI Feb intraday $76.82 -2.7%, EIA crude +4.96M bbl week ended Dec 25)",
           "url": "https://auditedtraders.com/news/oil-prices-down-today-december-30",
           "published_at": "2026-12-30T10:39:00-05:00",
           "score": 3
         },
         {
-          "reference_id": 37,
+          "reference_id": 39,
           "title": "Oil Prices Drop Over 2% After Surprise U.S. Stockpile Build Offsets Saudi and Cuba Risks (TipRanks, published 2026-12-30T16:20:23Z; Brent intraday $86.81 -2.38%, WTI intraday $77.08 -2.45%, contract month not stated; EIA crude +4.96M bbl week ended Dec 25; Houthi Saudi claims unconfirmed by Saudi officials)",
           "url": "https://www.tipranks.com/news/oil-prices-drop-over-2-after-surprise-u-s-stockpile-build-offsets-saudi-and-cuba-risks",
           "published_at": "2026-12-30T16:20:23+00:00",
           "score": 3
         },
         {
-          "reference_id": 38,
+          "reference_id": 40,
           "title": "FOMC Minutes Lead Wednesday’s U.S. Data Calendar as Traders Weigh 2027 Rate Hikes, Chicago PMI, and Oil Stocks (TipRanks, published 2026-12-30 12:51:21 UTC; minutes due 14:00 ET, January hike pricing about 85%, November headline PCE 3.8%)",
           "url": "https://www.tipranks.com/news/fomc-minutes-lead-wednesdays-u-s-data-calendar-as-traders-weigh-2027-rate-hikes-chicago-pmi-and-oil-stocks",
           "published_at": "2026-12-30T12:51:21+00:00",
           "score": 2
         },
         {
-          "reference_id": 39,
+          "reference_id": 41,
           "title": "Fed minutes to detail debate over inflation, longer-term economic changes (Reuters via WDSM, published 2026-12-30T11:01:36Z; minutes due 14:00 ET Dec 30, core PCE 3.4% in November, near-even split on two vs three more 2027 hikes)",
           "url": "https://wdsm710.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/",
           "published_at": "2026-12-30T11:01:36+00:00",
           "score": 2
         },
         {
-          "reference_id": 40,
+          "reference_id": 42,
           "title": "FOMC minutes to provide cues for monetary policy path in 2027 (FXStreet, published 2026-12-30T15:00:00Z; minutes due 19:00 GMT, Fed raised 50bp in 2026 to 4.00%-4.25%)",
           "url": "https://www.fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500",
           "published_at": "2026-12-30T15:00:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 41,
+          "reference_id": 43,
           "title": "Fed Minutes In Focus As Dollar Holds Firm (Markets Capital, published 2026-12-30T15:21:57Z; CME FedWatch 84% January hike, 62% March)",
           "url": "https://markets.capital/article/fed-minutes-in-focus-as-dollar-holds-firm",
           "published_at": "2026-12-30T15:21:57.161+00:00",
           "score": 2
         },
         {
-          "reference_id": 42,
+          "reference_id": 44,
           "title": "Fed Dec Minutes: 2027 Hike Path & Consensus Clarity (VolFlash, published 2026-12-30 06:58 UTC; minutes due 14:00 ET Dec 30, core PCE 3.4%, headline 3.8%)",
           "url": "https://volflash.com/e/c73f7bcb77b3eeaa",
           "published_at": "2026-12-30T06:58:46+00:00",
           "score": 2
         },
         {
-          "reference_id": 43,
+          "reference_id": 45,
           "title": "Brent and WTI fall after large US crude stock build (Invezz, 2026-12-30; Brent February 2027 intraday $88.12 -1.40% at 09:25 UK time, WTI February 2027 $77.92 -1.28% at 09:24 UK time, Brent March $86.06 -1.28%; UKMTO tanker struck at Saudi Jazan refinery, Houthi claims unconfirmed)",
           "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/",
           "published_at": "2026-12-30T09:25:00+00:00",
           "score": 3
         },
         {
-          "reference_id": 44,
+          "reference_id": 46,
           "title": "EUR/USD on Tuesday 29 December 2026: session ranges, pivots and what moved it (Forexelo, updated 29 Dec 2026 22:37 UK; final range 1.06243-1.06787, 22:00 UK session close 1.06269, -40 pips vs previous close 1.06669) (updated 2026-12-30 02:33 UK)",
           "url": "https://forexelo.com/today/eur-usd/2026-12-29/",
           "published_at": "2026-12-30T02:33:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 45,
+          "reference_id": 47,
           "title": "EUR/USD Firms After 21-Month Low (Markets Capital, published 2026-12-30T02:00:38Z; Asian intraday near 1.0630 after 1.0621 low)",
           "url": "https://markets.capital/article/eurusd-firms-after-21-month-low",
           "published_at": "2026-12-30T02:00:38.970+00:00",
           "score": 3
         },
         {
-          "reference_id": 46,
+          "reference_id": 48,
           "title": "Forex Market Update Asia Session: Majors Consolidate (ForexR, Dec 30 2026 00:32 UTC; EUR/USD intraday 1.06256 as of 00:30 UTC)",
           "url": "https://forexr.com/analysis/asia-session-forex-brief-2026-12-30",
           "published_at": "2026-12-30T00:32:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 47,
+          "reference_id": 49,
           "title": "Dollar Nears 22-Month High Ahead of Fed Minutes (VolFlash, published 2026-12-30 05:52 UTC; DXY 106.77, EUR/USD intraday 1.062)",
           "url": "https://volflash.com/e/dfe8db40f4c6cb64",
           "published_at": "2026-12-30T05:52:46+00:00",
           "score": 2
         },
         {
-          "reference_id": 48,
+          "reference_id": 50,
           "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities (Reuters via KRRO, published 2026-12-30T02:00:34Z; Brent intraday $88.62 -0.84% and WTI $78.46 -0.60% by 01:27 GMT, API crude +8.5m bbl)",
           "url": "https://krro.com/2026/12/29/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/",
           "published_at": "2026-12-30T02:00:34+00:00",
           "score": 3
         },
         {
-          "reference_id": 49,
+          "reference_id": 51,
           "title": "Oil Price Today: Brent Drops 1.1% on 8.5M-Barrel API Build (BotTradeForex, published 2026-12-30 04:59 UTC; Brent intraday $85.76, WTI $77.66, contract month unspecified)",
           "url": "https://bottradeforex.com/en/news/gia-dau-hom-nay-30-12-2026",
           "published_at": "2026-12-30T04:59:19+00:00",
           "score": 3
         },
         {
-          "reference_id": 50,
+          "reference_id": 52,
           "title": "Brent crude below $90: US oil stock build outweighs Hormuz attacks (Freekonomist, published 2026-12-30 09:06 UTC; Brent intraday $88.15 -1.4% and WTI $78.01 -1.2% at 07:52 UTC, contract month unspecified)",
           "url": "https://freekonomist.com/en/news/brent-below-90-us-crude-stockpile-build-2026-12-30/",
           "published_at": "2026-12-30T09:06:00+00:00",
           "score": 3
         },
         {
-          "reference_id": 51,
+          "reference_id": 53,
           "title": "Iran says four tankers hit mines in Strait of Hormuz as UKMTO reports projectile strikes near Khasab (AYS, published 2026-12-30 06:16 UTC; Iranian claims unverified)",
           "url": "https://aysnews.com/article/iran-four-tankers-mines-strait-of-hormuz-khasab-ukmto-dec-30",
           "published_at": "2026-12-30T06:16:04+00:00",
           "score": 2
         },
         {
-          "reference_id": 52,
+          "reference_id": 54,
           "title": "Dollar Index Softens Before Fed Minutes (Markets Capital, published 2026-12-30T03:01:38Z; DXY intraday near 106.75 in early Asian trading, January Fed hike probability 83.8% via CME FedWatch)",
           "url": "https://markets.capital/article/dollar-index-softens-before-fed-minutes",
           "published_at": "2026-12-30T03:01:38.289+00:00",
           "score": 3
         },
         {
-          "reference_id": 53,
+          "reference_id": 55,
           "title": "EUR/USD Forecast Today (Dec 30): Below 1.066, Eyes 1.060 Support (BotTradeForex, 2026-12-30 09:54 GMT+7; EUR/USD intraday near 1.0628, Tuesday close 1.0627)",
           "url": "https://bottradeforex.com/en/news/phan-tich-ky-thuat-eur-usd-30-12-2026",
           "published_at": "2026-12-30T02:54:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 54,
+          "reference_id": 56,
           "title": "Intraday Strategies for Beginner Traders on the Euro for December 30 (FX.co, published 2026-12-30T06:30:07; EUR/USD intraday 1.0627, range 1.0607-1.0634, Fed 4.00-4.25% vs ECB deposit 2.75%, M3 preview)",
           "url": "https://www.fx.co/en/analysis/468553",
           "published_at": "2026-12-30T06:30:07+00:00",
           "score": 2
         },
         {
-          "reference_id": 55,
+          "reference_id": 57,
           "title": "Fed December Minutes Preview: Clues on January Rate Hike Awaited (Nashnova, published 2026-12-30 01:54 UTC)",
           "url": "https://www.nashnova.com/feed/special/fed-december-minutes-preview-clues-on-january-rate-hike-awaited-21180",
           "published_at": "2026-12-30T01:54:53+00:00",
           "score": 2
         },
         {
-          "reference_id": 56,
+          "reference_id": 58,
           "title": "November PCE: Fed most well-liked inflation gauge remained elevated (Newstech24, published 2026-12-30T00:00:58+00:00; headline PCE 3.8% y/y, core PCE 3.4% y/y in November)",
           "url": "https://newstech24.com/economy-business/november-pce-feds-most-well-liked-inflation-gauge-remained-elevated/",
           "published_at": "2026-12-30T00:00:58+00:00",
           "score": 2
         },
         {
-          "reference_id": 57,
+          "reference_id": 59,
           "title": "Fed Minutes Today: How Many More Hikes in 2027? (FinanceFeeds, published 2026-12-30T09:54:13+03:00; minutes due 14:00 ET Dec 30, January hike pricing 85% on Tuesday, core PCE 3.4%, headline 3.8%)",
           "url": "https://financefeeds.com/fed-minutes-today-how-many-hikes-2027/",
           "published_at": "2026-12-30T09:54:13+03:00",
           "score": 2
         },
         {
-          "reference_id": 58,
+          "reference_id": 60,
           "title": "Iran: Revolutionary Guards report two tankers ablaze near Strait of Hormuz (SmartSeithi/Mehr, published 2026-12-30T05:07:56Z; IRGC claim unverified)",
           "url": "https://smartseithi.com/news/2026-12-30/irgc-says-two-more-tankers-explode-hormu/",
           "published_at": "2026-12-30T05:07:56+00:00",
           "score": 2
         },
         {
-          "reference_id": 59,
-          "title": "Markets today, December 29, 2026: chip stocks drag Wall Street lower (Freekonomist, published 2026-12-29 21:23 UTC; EUR/USD intraday 1.0627 -0.45%, DXY 106.77)",
-          "url": "https://freekonomist.com/en/news/markets-today-2026-12-29/",
-          "published_at": "2026-12-29T21:23:00+00:00",
-          "score": 2
-        },
-        {
-          "reference_id": 60,
+          "reference_id": 61,
           "title": "Dollar hits 22-month high, 10Y yield near one-month peak (VolFlash, published 2026-12-30 00:55 UTC; DXY 106.83, EUR/USD intraday 1.0626)",
           "url": "https://volflash.com/e/9bbb2fefdf41f0cf",
           "published_at": "2026-12-30T00:55:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 61,
-          "title": "investingLive Americas FX news wrap 29 Dec (xshorts/investingLive, published 2026-12-29T21:11:06Z; EURUSD intraday/late-session 1.0623 -0.42%, US 10Y 5.068%; WTI settlement print $79.93 in that wrap differs from Rigzone/Bloomberg $78.93 and is not adopted)",
-          "url": "https://xshorts.news/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble",
-          "published_at": "2026-12-29T21:11:06+00:00",
-          "score": 2
-        },
-        {
           "reference_id": 62,
-          "title": "Dollar Hits 1-Year-10-Month High Against Euro as Year-End Buying Continues Ahead of Fed Minutes (BigGo Finance, published 2026-12-29T20:55:30Z; New York afternoon Dec 29 dollar index intraday 106.76 +0.36%, euro intraday $1.063 -0.36%)",
-          "url": "https://finance.biggo.com/news/baba78e2-366f-4f51-b3b7-066cd0dc7e3e",
-          "published_at": "2026-12-29T20:55:30+00:00",
-          "score": 2
-        },
-        {
-          "reference_id": 63,
-          "title": "Why Is the Euro Falling? EUR/USD at Its 2026 Low (KenMacro, published 2026-12-29 21:25 UK; ECB reference rate 1.0662 on 2026-12-29 distinguished, EUR/USD traded down to about 1.0622 in New York intraday, DXY near 106.77)",
-          "url": "https://kenmacro.com/why-is-the-euro-falling-december-2026-eur-usd/",
-          "published_at": "2026-12-29T21:25:00+00:00",
-          "score": 2
-        },
-        {
-          "reference_id": 64,
           "title": "Trump again considering major combat operations against Iran within weeks, Axios reports (Heimdalls Brief, Dec 30 2026 12:45 AM UTC; Houthi order to leave seven Saudi Red Sea ports reported, damage claims unconfirmed)",
           "url": "https://heimdallsbrief.com/briefings/2026-12-30",
           "published_at": "2026-12-30T00:45:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 65,
+          "reference_id": 63,
           "title": "Euro To Dollar conversion 1.0625 (ExchangeRates247, last updated Tuesday 29 December 2026 10:02 PM New York; bid 1.0625, ask 1.0626)",
           "url": "https://www.exchangerates247.com/currency-converter/EUR/USD/",
           "published_at": "2026-12-29T22:02:00-05:00",
           "score": 2
         },
         {
-          "reference_id": 66,
+          "reference_id": 64,
           "title": "International benchmark Brent settles under $90 a barrel despite Hormuz tanker attacks (Sunday Correspondent, published 2026-12-30T01:50:52Z; Brent Tuesday settlement $89.37 -0.87%, WTI $78.93 -1.2%)",
           "url": "https://sundaycorrespondent.com/international-benchmark-brent-settles-under-90-a-barrel-despite-hormuz-tanker-attacks/",
           "published_at": "2026-12-30T01:50:52+00:00",
           "score": 3
         },
         {
-          "reference_id": 67,
+          "reference_id": 65,
           "title": "Daily Wrap, 29 Dec 2026: Dollar 21-month high drives EURUSD lower (JAFX, published 2026-12-29 22:15 UTC; DXY 106.65, EURUSD 1.06258 intraday, through 1.0661 floor)",
           "url": "https://jafx.com/briefings/29-12-2026/daily-wrap/",
           "published_at": "2026-12-29T22:15:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 68,
+          "reference_id": 66,
           "title": "Brent reverses early gains to settle at USD 89.37 (Marco Ruiz Investment, published 2026-12-29T18:05:00-05:00; Brent futures -0.87% Tuesday, WTI -1.20% to $78.93)",
           "url": "https://www.marcoruizinvestment.com/en/mri-news/crudo-liquidacion-martes-2026-12-29",
           "published_at": "2026-12-29T18:05:00-05:00",
           "score": 3
         },
         {
-          "reference_id": 69,
+          "reference_id": 67,
           "title": "Wednesday's Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027 (Motley Fool via bx3961, published 2026-12-30T01:20:02Z; January hike pricing 85%, PCE 3.8%)",
           "url": "https://www.bx3961.com/insights/news/live-news/article-8-2339822-20261230",
           "published_at": "2026-12-30T01:20:02+00:00",
           "score": 2
         },
         {
-          "reference_id": 70,
+          "reference_id": 68,
           "title": "Brent Oil Slips Below $90 on December 30 as Thin Holiday Trading Collides With Gulf Risk (VostraNews, published 2026-12-30T02:21:11+00:00; Tuesday settlements Brent $89.37, WTI $78.93)",
           "url": "https://vostranews.com/brent-oil-slips-below-90-on-december-30-as-thin-holiday-trading-collides-with-gulf-risk/",
           "published_at": "2026-12-30T02:21:11+00:00",
           "score": 3
         },
         {
-          "reference_id": 71,
+          "reference_id": 69,
           "title": "Three Oil Tankers Strike Naval Mines in Strait of Hormuz, Sparking Fires (N24K/IRNA-Tasnim via IRGC, published 2026-12-30T05:18:43+00:00; claim unverified)",
           "url": "https://www.n24k.com/2026/12/three-oil-tankers-strike-naval-mines-in-strait-of-hormuz-sparking-fires.html",
           "published_at": "2026-12-30T05:18:43+00:00",
           "score": 2
         },
         {
-          "reference_id": 72,
+          "reference_id": 70,
           "title": "Dollar near 22-month high before Fed minutes, euro at 2026 low (FXGram/Reuters, published 2026-12-30 08:03 IST; DXY 106.78, EUR/USD intraday 1.0627 after 1.0621 low)",
           "url": "https://fxgram.org/news/forex/dollar-near-22-month-high-before-fed-minutes-30-dec-2026",
           "published_at": "2026-12-30T08:03:00+05:30",
           "score": 2
         },
         {
-          "reference_id": 73,
+          "reference_id": 71,
           "title": "Daily Analysis Dec 30, 2026 (MarketRadar, data as of 2026-12-30 03:06 UTC; EUR/USD intraday 1.06215, bearish)",
           "url": "https://marketradarpk.com/news/daily-analysis-2026-12-30/",
           "published_at": "2026-12-30T03:06:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 74,
+          "reference_id": 72,
           "title": "IRGC reports two tanker explosions near Hormuz (Yemen Monitor, updated 2026-12-30 06:10 Amsterdam; no independent confirmation, unverified claim)",
           "url": "https://yemen.binamer.org/en/e/20261230T0510Z/",
           "published_at": "2026-12-30T06:10:00+01:00",
           "score": 2
         },
         {
-          "reference_id": 75,
+          "reference_id": 73,
           "title": "Iranian Revolutionary Guard Says Two Oil Tankers Explode in Strait of Hormuz (WorldAttention/Xinhua, published Dec 30 07:19 AM UTC; IRGC claim, no independent confirmation, unverified claim)",
           "url": "https://worldattention.com/wire/4503599627456470",
           "published_at": "2026-12-30T07:19:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 76,
+          "reference_id": 74,
           "title": "Dollar Near 22-Month High Ahead of Fed Minutes (VolFlash, published 2026-12-30 06:28 UTC; DXY 106.77, EUR/USD intraday 1.062)",
           "url": "https://volflash.com/e/7fa22ee304d99db5",
           "published_at": "2026-12-30T06:28:39+00:00",
           "score": 2
         },
         {
-          "reference_id": 77,
+          "reference_id": 75,
           "title": "Markets Daily Digest #040 2026.12.29 (Quant Markets Research, snapshot 2026-12-30 08:00 CET; Tuesday close EUR/USD 1.0627 -0.46%, DXY 106.79)",
           "url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-29/",
           "published_at": "2026-12-30T08:00:00+01:00",
           "score": 2
         },
         {
-          "reference_id": 78,
+          "reference_id": 76,
           "title": "Spain Inflation Falls to 3.5% in December, Below Forecast (BotTradeForex, published 2026-12-30T08:07:12Z; INE flash CPI 3.5% y/y vs 4.0% in November, HICP 3.4% vs 4.1%, core CPI 2.6%)",
           "url": "https://bottradeforex.com/en/news/lam-phat-tay-ban-nha-thang-12-3-5-eurusd-30-12-2026",
           "published_at": "2026-12-30T08:07:12+00:00",
@@ -580,11 +565,11 @@
         }
       ],
       "changes_from_previous": [
-        "기사 대조(URL 기준): 새로 들어온 기사 4개, 만료돼 빠진 기사 1개, 유지된 기사 74개입니다. 실행 시각 2026-12-30 12:49 PST(2026-12-30 20:49 UTC) 기준 최근 24시간 윈도우입니다.",
-        "평균 점수 변화: 2.3 → 2.3 (정밀값 2.280 → 2.269). 만료 효과 -0.010, 신규 효과 -0.001입니다. 중앙값 2.0입니다.",
-        "가격 변화(직전 실행 대비): EUR/USD 장중 1.0598(19:54 GMT, BotTradeForex)–$1.0604(Reuters, 20:01 UTC 발행)로 직전 장중 약 1.0600–1.0604와 같은 구간입니다. 달러인덱스 장중 106.92–106.98, ECB 기준환율 1.0597·화요일 뉴욕 17:00 ET 1.0628과 구분합니다. 유가는 수요일 정산 Brent 2월물 $87.03(-2.6%)·WTI 2월물 $76.36(-3.3%)가 확인돼 직전 실행의 '수요일 정산 미확인'을 대체합니다. 화요일 정산 $89.37/$78.93 및 오늘 장중 가격과 구분합니다. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택).",
-        "요인·이벤트: 상승 요인의 유가 항목을 장중에서 수요일 정산 확정으로 갱신했습니다. 요인·이벤트의 추가/삭제는 없습니다.",
-        "트리거 여부: 신규 트리거 없음 — FOMC 의사록 공개와 유가 장중 -2% 이상 하락은 직전 실행들에서 이미 브리프했고, 이번 수요일 유가 정산은 그 하락의 정산 확인입니다. IRGC·후티 주장은 독립 확인이 없어 미확인 주장으로 유지합니다."
+        "기사 대조(URL 기준): 새로 들어온 기사 2개, 만료돼 빠진 기사 4개, 유지된 기사 74개입니다. 실행 시각 2026-12-30 13:49 PST(2026-12-30 21:49 UTC) 기준 최근 24시간 윈도우입니다.",
+        "평균 점수 변화: 2.3 → 2.3 (정밀값 2.269 → 2.276). 만료 효과 +0.015, 신규 효과 -0.007입니다. 중앙값 2.0입니다.",
+        "가격 변화(직전 실행 대비): EUR/USD 장중 1.0597(21:17 UTC, EuropeQuant)–1.05973(21:05 UTC, BotTradeForex)로 직전 장중 1.0598–1.0604에서 소폭 낮아졌습니다. 달러인덱스 장중 106.978, ECB 기준환율 1.0597·화요일 뉴욕 17:00 ET 1.0628과 구분합니다. 유가는 수요일 정산 Brent 2월물 $87.03(-2.6%)·WTI 2월물 $76.36(-3.3%) 유지, 정산 후 장중 Brent $84.86·WTI $76.84(계약월 미표기)는 정산가와 구분합니다. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택).",
+        "요인·이벤트: 추가/삭제 없음. 상승 요인의 유가 항목은 수요일 정산 확정 상태를 유지합니다.",
+        "트리거 여부: 신규 트리거 없음 — FOMC 의사록 공개와 유가 하락은 이미 브리프했고, 이번 틱은 그 연장입니다. IRGC·후티 주장은 독립 확인이 없어 미확인 주장으로 유지합니다."
       ]
     }
   }
