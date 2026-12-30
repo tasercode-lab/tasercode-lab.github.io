@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>Currency Updates Feed</title>
     <link>https://tasercode-lab.github.io/</link>
-    <description>09:49 PST 확인 — 신규 트리거 없음. EUR/USD 장중 약 1.0599(Finnhub/OANDA 역산 1 USD = 0.9435 EUR, 2026-12-30 17:36 UTC), Reuters 장중 $1.0618(-0.06%)·달러인덱스 장중 106.81(09:14 CST), ECB 기준환율 1.0597(-0.61%, 2026-12-30)과 구분합니다. 화요일 뉴욕 17:00 ET 기준값 1.0628(-0.40%)과도 구분합니다. 유가는 Brent 2월물 장중 $87.10–$87.15(-2.5%)·Brent 3월물 장중 $84.89(-2.6%)·WTI 2월물 장중 $76.82–$76.87(-2.6%~-2.7%, 8:26 AM–10:39 ET), 화요일 정산 Brent 2월물 $89.37·WTI 2월물 $78.93과 구분합니다. EIA 원유 재고 +496만 배럴(12월 25일 종료 주), Chicago PMI 53.9, FOMC 의사록 오늘 14:00 ET 예정입니다. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택). IRGC·후티 주장은 미확인 주장입니다. 24시간 심리 평균 2.3/10 (기사 73개, 중앙값 2.0; 신규 6·만료 1). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요. | 08:49 PST 확인 — 신규 트리거 없음. EUR/USD 수요일 장중 약 1.0618–1.0619, ECB 기준환율 1.0597과 구분. Brent 2월물 장중 $87.10(-2.5%)·WTI 2월물 장중 $76.82(-2.7%), 화요일 정산 $89.37/$78.93과 구분. OAT-Bund 약 144–145bp. IRGC·후티 미확인 주장. 24시간 심리 평균 2.3/10 (기사 68개, 중앙값 2.0; 신규 0·만료 0).</description>
+    <description>10:49 PST 확인 — 신규 트리거 없음. EUR/USD 장중 약 1.0604(Finnhub/OANDA 역산 1 USD = 0.943 EUR, 2026-12-30 18:36 UTC)로 직전 약 1.0599에서 소폭 반등했고, Reuters 장중 $1.0618(-0.06%)·달러인덱스 장중 106.81(09:14 CST), ECB 기준환율 1.0597(-0.61%, 2026-12-30)과 구분합니다. 화요일 뉴욕 17:00 ET 기준값 1.0628(-0.40%)과도 구분합니다. 유가는 Brent 2월물 장중 $87.10–$87.15(-2.5%)·Brent 3월물 장중 $84.89(-2.6%)·WTI 2월물 장중 $76.82–$76.87(-2.6%~-2.7%, 8:26 AM–10:39 ET), TipRanks Brent 장중 $86.81(-2.38%)·WTI 장중 $77.08(-2.45%, 계약월 미표기, 16:20 UTC 발행), 화요일 정산 Brent 2월물 $89.37·WTI 2월물 $78.93과 구분합니다. EIA 원유 재고 +496만 배럴(12월 25일 종료 주), Chicago PMI 53.9, FOMC 의사록 오늘 14:00 ET 예정입니다. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택). IRGC·후티 주장은 미확인 주장입니다. 24시간 심리 평균 2.3/10 (기사 72개, 중앙값 2.0; 신규 1·만료 2). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요. | 09:49 PST 확인 — 신규 트리거 없음. EUR/USD 장중 약 1.0599(Finnhub/OANDA 역산 1 USD = 0.9435 EUR, 2026-12-30 17:36 UTC), Reuters 장중 $1.0618(-0.06%)·달러인덱스 장중 106.81(09:14 CST), ECB 기준환율 1.0597(-0.61%, 2026-12-30)과 구분합니다. 화요일 뉴욕 17:00 ET 기준값 1.0628(-0.40%)과도 구분합니다. 유가는 Brent 2월물 장중 $87.10–$87.15(-2.5%)·Brent 3월물 장중 $84.89(-2.6%)·WTI 2월물 장중 $76.82–$76.87(-2.6%~-2.7%, 8:26 AM–10:39 ET), 화요일 정산 Brent 2월물 $89.37·WTI 2월물 $78.93과 구분합니다. EIA 원유 재고 +496만 배럴(12월 25일 종료 주), Chicago PMI 53.9, FOMC 의사록 오늘 14:00 ET 예정입니다. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택). IRGC·후티 주장은 미확인 주장입니다. 24시간 심리 평균 2.3/10 (기사 73개, 중앙값 2.0; 신규 6·만료 1). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요. | 08:49 PST 확인 — 신규 트리거 없음. EUR/USD 수요일 장중 약 1.0618–1.0619, ECB 기준환율 1.0597과 구분. Brent 2월물 장중 $87.10(-2.5%)·WTI 2월물 장중 $76.82(-2.7%), 화요일 정산 $89.37/$78.93과 구분. OAT-Bund 약 144–145bp. IRGC·후티 미확인 주장. 24시간 심리 평균 2.3/10 (기사 68개, 중앙값 2.0; 신규 0·만료 0).</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:49:00 GMT</lastBuildDate>
-    <ns0:link href="https://tasercode-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 18:49:00 GMT</lastBuildDate>
+    <atom:link href="https://tasercode-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>트리거: EUR/USD 장중 1.0600 하회 틱 확인 — 2026-12-30 05:49 PST</title>
       <link>https://forexr.com/analysis/newyork-session-forex-brief-2026-12-30</link>
@@ -32,8 +32,8 @@
       <title>기준 스냅샷 — 2026-11-27 종가</title>
       <link>https://cpanel.mwcradio.com/news/articles/2026/dec/30/dollar-gains-before-fed-meeting-minutes/1564922/?refer-section=business</link>
       <guid isPermaLink="false">currency-updates-2026-11-27-close</guid>
-      <pubDate>Wed, 30 Dec 2026 17:49:00 GMT</pubDate>
-      <description>09:49 PST 확인 — 신규 트리거 없음. EUR/USD 장중 약 1.0599(Finnhub/OANDA 역산 1 USD = 0.9435 EUR, 2026-12-30 17:36 UTC), Reuters 장중 $1.0618(-0.06%)·달러인덱스 장중 106.81(09:14 CST), ECB 기준환율 1.0597(-0.61%, 2026-12-30)과 구분합니다. 화요일 뉴욕 17:00 ET 기준값 1.0628(-0.40%)과도 구분합니다. 유가는 Brent 2월물 장중 $87.10–$87.15(-2.5%)·Brent 3월물 장중 $84.89(-2.6%)·WTI 2월물 장중 $76.82–$76.87(-2.6%~-2.7%, 8:26 AM–10:39 ET), 화요일 정산 Brent 2월물 $89.37·WTI 2월물 $78.93과 구분합니다. EIA 원유 재고 +496만 배럴(12월 25일 종료 주), Chicago PMI 53.9, FOMC 의사록 오늘 14:00 ET 예정입니다. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택). IRGC·후티 주장은 미확인 주장입니다. 24시간 심리 평균 2.3/10 (기사 73개, 중앙값 2.0; 신규 6·만료 1). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
+      <pubDate>Wed, 30 Dec 2026 18:49:00 GMT</pubDate>
+      <description>10:49 PST 확인 — 신규 트리거 없음. EUR/USD 장중 약 1.0604(Finnhub/OANDA 역산 1 USD = 0.943 EUR, 2026-12-30 18:36 UTC)로 직전 약 1.0599에서 소폭 반등했고, Reuters 장중 $1.0618(-0.06%)·달러인덱스 장중 106.81(09:14 CST), ECB 기준환율 1.0597(-0.61%, 2026-12-30)과 구분합니다. 화요일 뉴욕 17:00 ET 기준값 1.0628(-0.40%)과도 구분합니다. 유가는 Brent 2월물 장중 $87.10–$87.15(-2.5%)·Brent 3월물 장중 $84.89(-2.6%)·WTI 2월물 장중 $76.82–$76.87(-2.6%~-2.7%, 8:26 AM–10:39 ET), TipRanks Brent 장중 $86.81(-2.38%)·WTI 장중 $77.08(-2.45%, 계약월 미표기, 16:20 UTC 발행), 화요일 정산 Brent 2월물 $89.37·WTI 2월물 $78.93과 구분합니다. EIA 원유 재고 +496만 배럴(12월 25일 종료 주), Chicago PMI 53.9, FOMC 의사록 오늘 14:00 ET 예정입니다. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택). IRGC·후티 주장은 미확인 주장입니다. 24시간 심리 평균 2.3/10 (기사 72개, 중앙값 2.0; 신규 1·만료 2). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
     </item>
   </channel>
 </rss>
