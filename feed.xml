@@ -3,10 +3,17 @@
   <channel>
     <title>Currency Updates Feed</title>
     <link>https://tasercode-lab.github.io/</link>
-    <description>11:49 PST 확인 — 신규 트리거 없음(EUR/USD 저점 하회·유가 반등 연장). EUR/USD 장중 약 1.0545(Finnhub/OANDA 역산 1 USD = 0.9483 EUR, 2026-12-31 19:36 UTC; 18:45 UTC 장중 1.0546)으로 야간/당일 저점 출처별 1.0550–1.0555 하회가 유지됩니다. BotTradeForex(16:59 UTC 발행)는 16:55 UTC 장중 1.0554·당일 저점 1.0550·달러인덱스 장중 107.34를 전했습니다. 목요일 ECB 기준환율 1.0585(-0.11%)·수요일 뉴욕 17:00 ET 기준값 1.0598(-0.28%)과 장중을 구분합니다. 유가는 목요일 장중 Brent 3월물 $90.14(+6.90%)·WTI 2월물 $81.18(+6.31%, 18:26 GMT, The Edge; 정산가 아님)로, 같은 계약월 수요일 정산 Brent 3월물 $84.32·WTI 2월물 $76.36과 구분합니다. 수요일 정산 Brent 2월물 $87.03(만기)과도 구분하며 목요일 정산가는 아직 확인 못 했습니다. 미국 신규 실업수당 청구 18.8만 건(12월 26일 종료 주, 예상 19.0만 건). OAT-Bund 약 144–145bp(출처별, 새 틱 미채택; 2026-12-28 약 144bp). 이란군·IRGC·후티 주장은 독립 확인이 없는 미확인 주장입니다. 24시간 심리 평균 2.0/10 (기사 46개, 중앙값 2.0; 신규 3·만료 6). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
+    <description>12:49 PST 확인 — 신규 트리거 없음(EUR/USD 저점 하회·유가 반등 연장, 목요일 정산 확정). EUR/USD 장중 1.0541(currency-converter.live, 2026-12-31 20:48 UTC; Finnhub/OANDA 역산 장중 약 1.0545, 20:36 UTC; Forexelo 20:04 UK 시간 장중 1.05434)으로 야간/당일 저점 출처별 1.0550–1.0555 하회가 유지됩니다. BotTradeForex(16:59 UTC 발행)는 16:55 UTC 장중 1.0554·당일 저점 1.0550·달러인덱스 장중 107.34를 전했습니다. 목요일 ECB 기준환율 1.0585(-0.11%)·수요일 뉴욕 17:00 ET 기준값 1.0598(-0.28%)과 장중을 구분하며, 목요일 뉴욕 17:00 ET 기준값은 아직 확인 못 했습니다. 유가는 목요일 정산 Brent 3월물 $90.33(+$6.01, +7.13%, Dow Jones 15:18 ET)·WTI 2월물 $80.87(+$4.51, +5.91%, Reuters 19:30 UTC)로 확정됐고, 18:26 GMT 장중 $90.14/$81.18 및 같은 계약월 수요일 정산 $84.32/$76.36과 구분합니다. 미국 신규 실업수당 청구 18.8만 건(12월 26일 종료 주, 예상 19.0만 건). OAT-Bund 약 144–145bp(출처별, 새 틱 미채택; 2026-12-28 약 144bp). 이란군·IRGC·후티 주장은 독립 확인이 없는 미확인 주장입니다. 24시간 심리 평균 2.0/10 (기사 47개, 중앙값 2.0; 신규 4·만료 3). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:49:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:49:00 GMT</lastBuildDate>
     <ns0:link href="https://tasercode-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>기준 스냅샷 — 2026-11-27 종가</title>
+      <link>https://currency-converter.live/currency/eur?amount=50.0&amp;from=EUR&amp;quote=USD</link>
+      <guid isPermaLink="false">currency-updates-2026-11-27-close</guid>
+      <pubDate>Thu, 31 Dec 2026 20:49:00 GMT</pubDate>
+      <description>12:49 PST 확인 — 신규 트리거 없음(EUR/USD 저점 하회·유가 반등 연장, 목요일 정산 확정). EUR/USD 장중 1.0541(currency-converter.live, 2026-12-31 20:48 UTC; Finnhub/OANDA 역산 장중 약 1.0545, 20:36 UTC; Forexelo 20:04 UK 시간 장중 1.05434)으로 야간/당일 저점 출처별 1.0550–1.0555 하회가 유지됩니다. BotTradeForex(16:59 UTC 발행)는 16:55 UTC 장중 1.0554·당일 저점 1.0550·달러인덱스 장중 107.34를 전했습니다. 목요일 ECB 기준환율 1.0585(-0.11%)·수요일 뉴욕 17:00 ET 기준값 1.0598(-0.28%)과 장중을 구분하며, 목요일 뉴욕 17:00 ET 기준값은 아직 확인 못 했습니다. 유가는 목요일 정산 Brent 3월물 $90.33(+$6.01, +7.13%, Dow Jones 15:18 ET)·WTI 2월물 $80.87(+$4.51, +5.91%, Reuters 19:30 UTC)로 확정됐고, 18:26 GMT 장중 $90.14/$81.18 및 같은 계약월 수요일 정산 $84.32/$76.36과 구분합니다. 미국 신규 실업수당 청구 18.8만 건(12월 26일 종료 주, 예상 19.0만 건). OAT-Bund 약 144–145bp(출처별, 새 틱 미채택; 2026-12-28 약 144bp). 이란군·IRGC·후티 주장은 독립 확인이 없는 미확인 주장입니다. 24시간 심리 평균 2.0/10 (기사 47개, 중앙값 2.0; 신규 4·만료 3). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
+    </item>
     <item>
       <title>트리거: EUR/USD 장중 야간/당일 저점 하회 1.0546 — 2026-12-31 10:49 PST</title>
       <link>https://currency-converter.live/convert/eur-to-usd?amount=550.0</link>
@@ -20,13 +27,6 @@
       <guid isPermaLink="false">currency-updates-2026-12-30-2149-oil-rebound</guid>
       <pubDate>Thu, 31 Dec 2026 05:49:00 GMT</pubDate>
       <description>21:49 PST 확인 — 트리거: 유가 목요일 아시아 장중 약 +3.7~3.8% 반등(Brent 선물 장중 $87.43·WTI 선물 장중 $79.28, Reuters 2026-12-31 04:20 GMT; Brent는 새 근월물 3월물). EUR/USD 장중 약 1.0591(Finnhub/OANDA 역산 1 USD = 0.9442 EUR, 2026-12-31 05:36 UTC), 달러인덱스 장중 약 107.07, 수요일 뉴욕 17:00 ET 기준값 1.0598(-0.28%)·ECB 기준환율 1.0597(2026-12-30)과 장중을 구분합니다. 수요일 정산 Brent 2월물 $87.03(-2.62%)·WTI 2월물 $76.36(-3.26%)과 목요일 장중·계약월을 구분합니다. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택). IRGC·후티 주장은 독립 확인이 없는 미확인 주장입니다. 24시간 심리 평균 2.2/10 (기사 58개, 중앙값 2.0; 신규 4·만료 4). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
-    </item>
-    <item>
-      <title>기준 스냅샷 — 2026-11-27 종가</title>
-      <link>https://finnhub.io/?q=%22EUR%2FUSD%22</link>
-      <guid isPermaLink="false">currency-updates-2026-11-27-close</guid>
-      <pubDate>Thu, 31 Dec 2026 19:49:00 GMT</pubDate>
-      <description>11:49 PST 확인 — 신규 트리거 없음(EUR/USD 저점 하회·유가 반등 연장). EUR/USD 장중 약 1.0545(Finnhub/OANDA 역산 1 USD = 0.9483 EUR, 2026-12-31 19:36 UTC; 18:45 UTC 장중 1.0546)으로 야간/당일 저점 출처별 1.0550–1.0555 하회가 유지됩니다. BotTradeForex(16:59 UTC 발행)는 16:55 UTC 장중 1.0554·당일 저점 1.0550·달러인덱스 장중 107.34를 전했습니다. 목요일 ECB 기준환율 1.0585(-0.11%)·수요일 뉴욕 17:00 ET 기준값 1.0598(-0.28%)과 장중을 구분합니다. 유가는 목요일 장중 Brent 3월물 $90.14(+6.90%)·WTI 2월물 $81.18(+6.31%, 18:26 GMT, The Edge; 정산가 아님)로, 같은 계약월 수요일 정산 Brent 3월물 $84.32·WTI 2월물 $76.36과 구분합니다. 수요일 정산 Brent 2월물 $87.03(만기)과도 구분하며 목요일 정산가는 아직 확인 못 했습니다. 미국 신규 실업수당 청구 18.8만 건(12월 26일 종료 주, 예상 19.0만 건). OAT-Bund 약 144–145bp(출처별, 새 틱 미채택; 2026-12-28 약 144bp). 이란군·IRGC·후티 주장은 독립 확인이 없는 미확인 주장입니다. 24시간 심리 평균 2.0/10 (기사 46개, 중앙값 2.0; 신규 3·만료 6). 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</description>
     </item>
   </channel>
 </rss>
