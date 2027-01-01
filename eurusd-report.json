@@ -2,23 +2,23 @@
   {
     "report_content": {
       "market_sentiment_analysis": {
-        "summary": "<h4>📊 Executive Summary</h4><p><strong>22:49 PST — 신규 트리거 없음. EUR/USD 장중 약 1.0541(2027-01-01 06:36 UTC 역산)로 야간/당일 저점 1.0550–1.0555 하회가 이어지고 있어 10:49 트리거의 연장입니다. 목요일 유가 정산은 앞서 브리프한 장중 반등의 확인입니다.</strong> 최신 확인 틱은 Finnhub/OANDA 역산 1 USD = 0.9487 EUR(2027-01-01 06:36:09 UTC, 장중 약 1.0541) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>이고, Reuters(20:50 UTC 확인)는 달러인덱스 장중 107.46(+0.43%)·유로 장중 $1.0544(-0.51%), 유로 연간 -10.23%를 전했습니다 <a href='https://live.euronext.com/en/financial-news/dollar-posts-best-year-decade' target='_blank'>[2]</a>. currency-converter.live 장중 1.0541(20:48:55 UTC) <a href='https://currency-converter.live/currency/eur?amount=50.0&from=EUR&quote=USD' target='_blank'>[3]</a>, Forexelo 20:04 UK 시간 장중 1.05434·세션 범위 1.05416–1.06100 <a href='https://forexelo.com/today/eur-usd/2026-12-31/' target='_blank'>[4]</a>도 같은 방향입니다. BotTradeForex(16:59 UTC 발행)는 16:55 UTC 장중 1.0554·당일 저점 1.0550·달러인덱스 장중 107.34를 전했습니다 <a href='https://bottradeforex.com/en/news/ty-gia-eur-usd-hom-nay-31-12-2026' target='_blank'>[5]</a>. Markets Capital(14:21 UTC 발행)은 장중 약 1.0575·달러인덱스 장중 107.14 부근(장중 고점 107.32) <a href='https://markets.capital/article/euro-nears-worst-year-since-2015-202612311421' target='_blank'>[6]</a>, InvestingLive(13:11 UTC 발행)는 야간 저점 1.0555·달러인덱스 107.20 상회 <a href='https://investinglive.com/technical-analysis/morning-kickstart-stocks-under-pressure-as-2026-winds-down-copper-and-bitcoin-surge/' target='_blank'>[7]</a>, FXStreet는 아시아 저점 약 1.0550 <a href='https://www.fxstreet.com/news/forex-today-us-dollar-extends-rally-to-close-out-2026-on-a-high-note-202612310954' target='_blank'>[8]</a>을 전했습니다. Reuters 초기 보도(14:36 UTC 발행)는 달러인덱스 장중 107.10·유로 장중 $1.0582였습니다 <a href='https://cpanel.mwcradio.com/news/articles/2026/dec/31/dollar-heads-for-best-year-since-2015/1565061/?refer-section=business' target='_blank'>[9]</a>. 목요일 ECB 기준환율은 1.0585(-0.11%, TradersMarketGate 19:57 CET 갱신) <a href='https://tradersmarketgate.com/research/briefing/2026-12-31' target='_blank'>[10]</a>로 장중 틱과 구분합니다. 목요일 뉴욕 17:00 ET 기준값은 1.0542(-0.53%, Dow Jones Data Talk 17:39 ET, 5 p.m. ET values 기준) <a href='https://www.morningstar.com/news/dow-jones/202612314475/euro-loses-1028-to-10542-data-talk' target='_blank'>[11]</a>로 확인됐고, 장중 틱 약 1.0541(2027-01-01 06:36 UTC 역산)과 구분합니다.</p><p>유가는 목요일 정산 Brent 3월물 $90.33(+$6.01, +7.13%, Dow Jones 15:18 ET) <a href='https://www.morningstar.com/news/dow-jones/202612313590/front-month-ice-brent-crude-rose-4845-this-year-to-settle-at-9033-data-talk' target='_blank'>[12]</a>·WTI 2월물 $80.87(+$4.51, +5.91%, Reuters 19:30 UTC) <a href='https://squawknews.com/news/1174626-wti-crude-futures-rise-5-to-80-19-bbl' target='_blank'>[13]</a>로 확정됐고, Global Eye 24(20:04 UTC 발행) <a href='https://globaleye24.com/news/oil-jumps-more-than-5-pct-to-close-2026-near-annual-highs-7822' target='_blank'>[14]</a>·BORSA(19:49 UTC) <a href='https://app.borsa321.com/news/2026/12/31/brent-crude-settles-at-90-33-up-7-13-on-the-day' target='_blank'>[15]</a>도 같은 정산을 전했습니다. 이는 18:26 GMT 장중 $90.14/$81.18(정산가 아님) <a href='https://edgeconsultancykw.com/oil-update-31-december-2026/' target='_blank'>[16]</a>·15:04 UTC 지연 틱 $89.88/$81.27 <a href='https://invvex.com/en/oil' target='_blank'>[17]</a>·11:30 GMT Reuters 인용 $89.46/$81.12 <a href='https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/' target='_blank'>[18]</a>에서 이어진 반등의 정산 확인이며, 같은 계약월 수요일 정산 Brent 3월물 $84.32·WTI 2월물 $76.36 <a href='https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/' target='_blank'>[18]</a>과 구분합니다. 미국 신규 실업수당 청구는 12월 26일 종료 주 18.8만 건(예상 19.0만 건) <a href='https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/' target='_blank'>[19]</a> <a href='https://seekingalpha.com/news/4687825-initial-jobless-claims-creep-up-roughly-in-line-with-consensus' target='_blank'>[20]</a>, StoneX(13:56 UTC 발행)는 계속 청구 163.7만 건을 전했습니다 <a href='https://www.stonex.com/en/insights/perspective-morning-commentary-for-december-31-2026-12-31/' target='_blank'>[21]</a>. Continuum Economics(14:57 UTC 발행)는 유로존 12월 HICP 속보 3.6%(11월 3.7%)·근원 2.4% 부근을 예상했고 <a href='https://continuumeconomics.com/a/46869c8e/ez-cpi-preview-inflation-to-peak-in-q1-then-fall-faster-than-ecb-forecasts' target='_blank'>[22]</a>, TalkMarkets(11:40 UTC 발행)는 Fed-ECB 정책 경로 차이를 유로 약세 요인으로 꼽았습니다 <a href='https://talkmarkets.com/article/eurusd-forex-signal-euro-ends-2026-on-the-defensive-as-fed-and-ecb-paths-diverge' target='_blank'>[23]</a>. 이란군·IRGC·후티 주장은 독립 확인이 없는 미확인 주장입니다 <a href='https://ktwb.com/2026/12/31/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/' target='_blank'>[24]</a> <a href='https://www.briev.ai/story/oil-prices-swing-as-us-inventories-rise-and-houthi-856c1d88/' target='_blank'>[25]</a> <a href='https://petersworld.org/middle-east-war-update-dec-31/' target='_blank'>[26]</a>. XInvest(20:05 UTC 발행)는 1.0554 지지 유지·되돌림 가능성을 거론했으나 <a href='https://xinvestnews.com/news/eur-usd-rebounds-from-21-month-low-as-1-0554-support-holds/' target='_blank'>[27]</a> 최신 장중 틱 <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>은 그보다 아래입니다.</p>",
+        "summary": "<h4>📊 Executive Summary</h4><p><strong>23:49 PST — 신규 트리거 없음. EUR/USD 장중 약 1.0541(2027-01-01 07:36 UTC 역산)로 야간/당일 저점 1.0550–1.0555 하회가 이어지고 있어 10:49 트리거의 연장입니다. 목요일 유가 정산은 앞서 브리프한 장중 반등의 확인입니다.</strong> 최신 확인 틱은 Finnhub/OANDA 역산 1 USD = 0.9487 EUR(2027-01-01 07:36:09 UTC, 장중 약 1.0541) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>이고, Reuters(20:50 UTC 확인)는 달러인덱스 장중 107.46(+0.43%)·유로 장중 $1.0544(-0.51%), 유로 연간 -10.23%를 전했습니다 <a href='https://live.euronext.com/en/financial-news/dollar-posts-best-year-decade' target='_blank'>[2]</a>. currency-converter.live 장중 1.0541(20:48:55 UTC) <a href='https://currency-converter.live/currency/eur?amount=50.0&from=EUR&quote=USD' target='_blank'>[3]</a>, Forexelo 20:04 UK 시간 장중 1.05434·세션 범위 1.05416–1.06100 <a href='https://forexelo.com/today/eur-usd/2026-12-31/' target='_blank'>[4]</a>도 같은 방향입니다. BotTradeForex(16:59 UTC 발행)는 16:55 UTC 장중 1.0554·당일 저점 1.0550·달러인덱스 장중 107.34를 전했습니다 <a href='https://bottradeforex.com/en/news/ty-gia-eur-usd-hom-nay-31-12-2026' target='_blank'>[5]</a>. Markets Capital(14:21 UTC 발행)은 장중 약 1.0575·달러인덱스 장중 107.14 부근(장중 고점 107.32) <a href='https://markets.capital/article/euro-nears-worst-year-since-2015-202612311421' target='_blank'>[6]</a>, InvestingLive(13:11 UTC 발행)는 야간 저점 1.0555·달러인덱스 107.20 상회 <a href='https://investinglive.com/technical-analysis/morning-kickstart-stocks-under-pressure-as-2026-winds-down-copper-and-bitcoin-surge/' target='_blank'>[7]</a>, FXStreet는 아시아 저점 약 1.0550 <a href='https://www.fxstreet.com/news/forex-today-us-dollar-extends-rally-to-close-out-2026-on-a-high-note-202612310954' target='_blank'>[8]</a>을 전했습니다. Reuters 초기 보도(14:36 UTC 발행)는 달러인덱스 장중 107.10·유로 장중 $1.0582였습니다 <a href='https://cpanel.mwcradio.com/news/articles/2026/dec/31/dollar-heads-for-best-year-since-2015/1565061/?refer-section=business' target='_blank'>[9]</a>. 목요일 ECB 기준환율은 1.0585(-0.11%, TradersMarketGate 19:57 CET 갱신) <a href='https://tradersmarketgate.com/research/briefing/2026-12-31' target='_blank'>[10]</a>로 장중 틱과 구분합니다. 목요일 뉴욕 17:00 ET 기준값은 1.0542(-0.53%, Dow Jones Data Talk 17:39 ET, 5 p.m. ET values 기준) <a href='https://www.morningstar.com/news/dow-jones/202612314475/euro-loses-1028-to-10542-data-talk' target='_blank'>[11]</a>로 확인됐고, 장중 틱 약 1.0541(2027-01-01 07:36 UTC 역산)과 구분합니다.</p><p>유가는 목요일 정산 Brent 3월물 $90.33(+$6.01, +7.13%, Dow Jones 15:18 ET) <a href='https://www.morningstar.com/news/dow-jones/202612313590/front-month-ice-brent-crude-rose-4845-this-year-to-settle-at-9033-data-talk' target='_blank'>[12]</a>·WTI 2월물 $80.87(+$4.51, +5.91%, Reuters 19:30 UTC) <a href='https://squawknews.com/news/1174626-wti-crude-futures-rise-5-to-80-19-bbl' target='_blank'>[13]</a>로 확정됐고, Global Eye 24(20:04 UTC 발행) <a href='https://globaleye24.com/news/oil-jumps-more-than-5-pct-to-close-2026-near-annual-highs-7822' target='_blank'>[14]</a>·BORSA(19:49 UTC) <a href='https://app.borsa321.com/news/2026/12/31/brent-crude-settles-at-90-33-up-7-13-on-the-day' target='_blank'>[15]</a>도 같은 정산을 전했습니다. 이는 18:26 GMT 장중 $90.14/$81.18(정산가 아님) <a href='https://edgeconsultancykw.com/oil-update-31-december-2026/' target='_blank'>[16]</a>·15:04 UTC 지연 틱 $89.88/$81.27 <a href='https://invvex.com/en/oil' target='_blank'>[17]</a>·11:30 GMT Reuters 인용 $89.46/$81.12 <a href='https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/' target='_blank'>[18]</a>에서 이어진 반등의 정산 확인이며, 같은 계약월 수요일 정산 Brent 3월물 $84.32·WTI 2월물 $76.36 <a href='https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/' target='_blank'>[18]</a>과 구분합니다. 미국 신규 실업수당 청구는 12월 26일 종료 주 18.8만 건(예상 19.0만 건) <a href='https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/' target='_blank'>[19]</a> <a href='https://seekingalpha.com/news/4687825-initial-jobless-claims-creep-up-roughly-in-line-with-consensus' target='_blank'>[20]</a>, StoneX(13:56 UTC 발행)는 계속 청구 163.7만 건을 전했습니다 <a href='https://www.stonex.com/en/insights/perspective-morning-commentary-for-december-31-2026-12-31/' target='_blank'>[21]</a>. Continuum Economics(14:57 UTC 발행)는 유로존 12월 HICP 속보 3.6%(11월 3.7%)·근원 2.4% 부근을 예상했고 <a href='https://continuumeconomics.com/a/46869c8e/ez-cpi-preview-inflation-to-peak-in-q1-then-fall-faster-than-ecb-forecasts' target='_blank'>[22]</a>, TalkMarkets(11:40 UTC 발행)는 Fed-ECB 정책 경로 차이를 유로 약세 요인으로 꼽았습니다 <a href='https://talkmarkets.com/article/eurusd-forex-signal-euro-ends-2026-on-the-defensive-as-fed-and-ecb-paths-diverge' target='_blank'>[23]</a>. 이란군·IRGC·후티 주장은 독립 확인이 없는 미확인 주장입니다 <a href='https://www.briev.ai/story/oil-prices-swing-as-us-inventories-rise-and-houthi-856c1d88/' target='_blank'>[24]</a> <a href='https://petersworld.org/middle-east-war-update-dec-31/' target='_blank'>[25]</a>. XInvest(20:05 UTC 발행)는 1.0554 지지 유지·되돌림 가능성을 거론했으나 <a href='https://xinvestnews.com/news/eur-usd-rebounds-from-21-month-low-as-1-0554-support-holds/' target='_blank'>[26]</a> 최신 장중 틱 <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>은 그보다 아래입니다.</p>",
         "min_score": 2,
         "max_score": 3,
         "average_score": 2.0,
         "median_score": 2.0,
-        "score_distribution": "분석된 기사 수: 55개 (실행 시각 2026-12-31 22:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 0개 , 2점: 54개 , 3점: 1개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 55개 = 참조 기사 55개",
-        "recent_market_summary": "<h4>💡 Trading Implications</h4><p>22:49 PST 기준 24시간 기사 55개 평균 2.0/10·중앙값 2.0입니다. EUR/USD 장중 약 1.0541(2027-01-01 06:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>·Reuters 장중 $1.0544·달러인덱스 장중 107.46 <a href='https://live.euronext.com/en/financial-news/dollar-posts-best-year-decade' target='_blank'>[2]</a>로 야간/당일 저점 1.0550–1.0555를 하회한 상태가 유지됩니다. 유가는 목요일 정산 Brent 3월물 $90.33 <a href='https://www.morningstar.com/news/dow-jones/202612313590/front-month-ice-brent-crude-rose-4845-this-year-to-settle-at-9033-data-talk' target='_blank'>[12]</a>·WTI 2월물 $80.87 <a href='https://squawknews.com/news/1174626-wti-crude-futures-rise-5-to-80-19-bbl' target='_blank'>[13]</a>로 확정돼 장중 반등이 정산까지 유지됐습니다. 실업수당 청구 18.8만 건 <a href='https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/' target='_blank'>[19]</a>은 예상 부합이라 Fed 경로 기대를 크게 바꾸지 않습니다. OAT-Bund는 약 144–145bp(출처별, 새 틱 미채택)입니다. 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</p>"
+        "score_distribution": "분석된 기사 수: 56개 (실행 시각 2026-12-31 23:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 0개 , 2점: 55개 , 3점: 1개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 56개 = 참조 기사 56개",
+        "recent_market_summary": "<h4>💡 Trading Implications</h4><p>23:49 PST 기준 24시간 기사 56개 평균 2.0/10·중앙값 2.0입니다. EUR/USD 장중 약 1.0541(2027-01-01 07:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>·Reuters 장중 $1.0544·달러인덱스 장중 107.46 <a href='https://live.euronext.com/en/financial-news/dollar-posts-best-year-decade' target='_blank'>[2]</a>로 야간/당일 저점 1.0550–1.0555를 하회한 상태가 유지됩니다. 유가는 목요일 정산 Brent 3월물 $90.33 <a href='https://www.morningstar.com/news/dow-jones/202612313590/front-month-ice-brent-crude-rose-4845-this-year-to-settle-at-9033-data-talk' target='_blank'>[12]</a>·WTI 2월물 $80.87 <a href='https://squawknews.com/news/1174626-wti-crude-futures-rise-5-to-80-19-bbl' target='_blank'>[13]</a>로 확정돼 장중 반등이 정산까지 유지됐습니다. 실업수당 청구 18.8만 건 <a href='https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/' target='_blank'>[19]</a>은 예상 부합이라 Fed 경로 기대를 크게 바꾸지 않습니다. OAT-Bund는 약 144–145bp(출처별, 새 틱 미채택)입니다. 정보 제공용이며 매매 조언이 아닙니다. 실시간 시세는 직접 확인하세요.</p>"
       },
       "eur_usd_up_factors": [
         "<strong>미국 원유 재고 증가·수요일 정산 하락 (반등의 상쇄 요인):</strong> EIA 12월 25일 종료 주 원유 재고 증가와 수요일 정산 Brent 3월물 $84.32·WTI 2월물 $76.36(2026-12-30) <a href='https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/' target='_blank'>[18]</a>. 목요일 정산 $90.33/$80.87 <a href='https://www.morningstar.com/news/dow-jones/202612313590/front-month-ice-brent-crude-rose-4845-this-year-to-settle-at-9033-data-talk' target='_blank'>[12]</a> <a href='https://squawknews.com/news/1174626-wti-crude-futures-rise-5-to-80-19-bbl' target='_blank'>[13]</a>과 정산일·계약월을 구분합니다.",
-        "<strong>연말 얇은 유동성·달러 과매수 되돌림 가능성:</strong> StoneX(2026-12-31 13:56 UTC 발행)는 달러인덱스 장중 107.2 바로 아래를 전했고 <a href='https://www.stonex.com/en/insights/perspective-morning-commentary-for-december-31-2026-12-31/' target='_blank'>[21]</a>, 이후 Reuters 장중 107.46까지 올랐습니다 <a href='https://live.euronext.com/en/financial-news/dollar-posts-best-year-decade' target='_blank'>[2]</a>. XInvest(20:05 UTC 발행)는 1.0554 지지 유지 시 되돌림 가능성을 거론했습니다 <a href='https://xinvestnews.com/news/eur-usd-rebounds-from-21-month-low-as-1-0554-support-holds/' target='_blank'>[27]</a>. 다만 최신 장중 약 1.0541(2027-01-01 06:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>은 그 지지 아래입니다.",
-        "<strong>과매도 구간:</strong> EUR/USD 장중 약 1.0541(2027-01-01 06:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>·세션 저점 1.05416 <a href='https://forexelo.com/today/eur-usd/2026-12-31/' target='_blank'>[4]</a>에서 RSI 과매도가 거론돼 왔습니다 <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>. 목요일 ECB 기준환율 1.0585 <a href='https://tradersmarketgate.com/research/briefing/2026-12-31' target='_blank'>[10]</a>는 장중과 구분합니다."
+        "<strong>연말 얇은 유동성·달러 과매수 되돌림 가능성:</strong> StoneX(2026-12-31 13:56 UTC 발행)는 달러인덱스 장중 107.2 바로 아래를 전했고 <a href='https://www.stonex.com/en/insights/perspective-morning-commentary-for-december-31-2026-12-31/' target='_blank'>[21]</a>, 이후 Reuters 장중 107.46까지 올랐습니다 <a href='https://live.euronext.com/en/financial-news/dollar-posts-best-year-decade' target='_blank'>[2]</a>. XInvest(20:05 UTC 발행)는 1.0554 지지 유지 시 되돌림 가능성을 거론했습니다 <a href='https://xinvestnews.com/news/eur-usd-rebounds-from-21-month-low-as-1-0554-support-holds/' target='_blank'>[26]</a>. 다만 최신 장중 약 1.0541(2027-01-01 07:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>은 그 지지 아래입니다.",
+        "<strong>과매도 구간:</strong> EUR/USD 장중 약 1.0541(2027-01-01 07:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>·세션 저점 1.05416 <a href='https://forexelo.com/today/eur-usd/2026-12-31/' target='_blank'>[4]</a>에서 RSI 과매도가 거론돼 왔습니다 <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>. 목요일 ECB 기준환율 1.0585 <a href='https://tradersmarketgate.com/research/briefing/2026-12-31' target='_blank'>[10]</a>는 장중과 구분합니다."
       ],
       "eur_usd_down_factors": [
-        "<strong>유가 목요일 정산 확정·공급 리스크 (2026-12-31 정산):</strong> Brent 3월물 정산 $90.33(+7.13%) <a href='https://www.morningstar.com/news/dow-jones/202612313590/front-month-ice-brent-crude-rose-4845-this-year-to-settle-at-9033-data-talk' target='_blank'>[12]</a>·WTI 2월물 정산 $80.87(+5.91%) <a href='https://squawknews.com/news/1174626-wti-crude-futures-rise-5-to-80-19-bbl' target='_blank'>[13]</a>로, 18:26 GMT 장중 $90.14/$81.18 <a href='https://edgeconsultancykw.com/oil-update-31-december-2026/' target='_blank'>[16]</a>·11:30 GMT 장중 $89.46/$81.12 <a href='https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/' target='_blank'>[18]</a>의 반등이 정산까지 유지됐습니다. 같은 계약월 수요일 정산 $84.32/$76.36 <a href='https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/' target='_blank'>[18]</a>과 구분합니다. 후티·IRGC 주장은 미확인 주장입니다 <a href='https://www.briev.ai/story/oil-prices-swing-as-us-inventories-rise-and-houthi-856c1d88/' target='_blank'>[25]</a> <a href='https://petersworld.org/middle-east-war-update-dec-31/' target='_blank'>[26]</a>.",
-        "<strong>EUR/USD 야간 저점 하회 유지·달러인덱스 장중 107.46:</strong> 최신 틱 장중 약 1.0541(2027-01-01 06:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>·Reuters 장중 $1.0544(-0.51%)·달러인덱스 장중 107.46(+0.43%) <a href='https://live.euronext.com/en/financial-news/dollar-posts-best-year-decade' target='_blank'>[2]</a>·장중 1.0541(20:48 UTC) <a href='https://currency-converter.live/currency/eur?amount=50.0&from=EUR&quote=USD' target='_blank'>[3]</a>로 저점 1.0550–1.0555 하회가 유지됩니다. BotTradeForex 16:55 UTC 장중 1.0554·당일 저점 1.0550·달러인덱스 장중 107.34 <a href='https://bottradeforex.com/en/news/ty-gia-eur-usd-hom-nay-31-12-2026' target='_blank'>[5]</a>, 야간 저점 1.0555 <a href='https://investinglive.com/technical-analysis/morning-kickstart-stocks-under-pressure-as-2026-winds-down-copper-and-bitcoin-surge/' target='_blank'>[7]</a>·아시아 저점 약 1.0550 <a href='https://www.fxstreet.com/news/forex-today-us-dollar-extends-rally-to-close-out-2026-on-a-high-note-202612310954' target='_blank'>[8]</a>와 방향이 일치합니다. 목요일 ECB 기준환율 1.0585 <a href='https://tradersmarketgate.com/research/briefing/2026-12-31' target='_blank'>[10]</a>와 장중을 구분합니다.",
-        "<strong>Fed-ECB 정책 경로 차이·프랑스 재정:</strong> TalkMarkets(2026-12-31 11:40 UTC 발행)는 ECB 예금금리 2.75%에도 Fed 추가 인상 기대가 유로를 누른다고 전했고 <a href='https://talkmarkets.com/article/eurusd-forex-signal-euro-ends-2026-on-the-defensive-as-fed-and-ecb-paths-diverge' target='_blank'>[23]</a>, Reuters도 12월 FOMC 의사록의 추가 인상 기울기를 전했습니다 <a href='https://live.euronext.com/en/financial-news/dollar-posts-best-year-decade' target='_blank'>[2]</a>. 실업수당 청구 18.8만 건 <a href='https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/' target='_blank'>[19]</a>은 예상 부합입니다. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택). 이란군·IRGC·후티 주장은 미확인 주장입니다 <a href='https://ktwb.com/2026/12/31/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/' target='_blank'>[24]</a> <a href='https://petersworld.org/middle-east-war-update-dec-31/' target='_blank'>[26]</a>."
+        "<strong>유가 목요일 정산 확정·공급 리스크 (2026-12-31 정산):</strong> Brent 3월물 정산 $90.33(+7.13%) <a href='https://www.morningstar.com/news/dow-jones/202612313590/front-month-ice-brent-crude-rose-4845-this-year-to-settle-at-9033-data-talk' target='_blank'>[12]</a>·WTI 2월물 정산 $80.87(+5.91%) <a href='https://squawknews.com/news/1174626-wti-crude-futures-rise-5-to-80-19-bbl' target='_blank'>[13]</a>로, 18:26 GMT 장중 $90.14/$81.18 <a href='https://edgeconsultancykw.com/oil-update-31-december-2026/' target='_blank'>[16]</a>·11:30 GMT 장중 $89.46/$81.12 <a href='https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/' target='_blank'>[18]</a>의 반등이 정산까지 유지됐습니다. 같은 계약월 수요일 정산 $84.32/$76.36 <a href='https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/' target='_blank'>[18]</a>과 구분합니다. 후티·IRGC 주장은 미확인 주장입니다 <a href='https://www.briev.ai/story/oil-prices-swing-as-us-inventories-rise-and-houthi-856c1d88/' target='_blank'>[24]</a> <a href='https://petersworld.org/middle-east-war-update-dec-31/' target='_blank'>[25]</a>.",
+        "<strong>EUR/USD 야간 저점 하회 유지·달러인덱스 장중 107.46:</strong> 최신 틱 장중 약 1.0541(2027-01-01 07:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[1]</a>·Reuters 장중 $1.0544(-0.51%)·달러인덱스 장중 107.46(+0.43%) <a href='https://live.euronext.com/en/financial-news/dollar-posts-best-year-decade' target='_blank'>[2]</a>·장중 1.0541(20:48 UTC) <a href='https://currency-converter.live/currency/eur?amount=50.0&from=EUR&quote=USD' target='_blank'>[3]</a>로 저점 1.0550–1.0555 하회가 유지됩니다. BotTradeForex 16:55 UTC 장중 1.0554·당일 저점 1.0550·달러인덱스 장중 107.34 <a href='https://bottradeforex.com/en/news/ty-gia-eur-usd-hom-nay-31-12-2026' target='_blank'>[5]</a>, 야간 저점 1.0555 <a href='https://investinglive.com/technical-analysis/morning-kickstart-stocks-under-pressure-as-2026-winds-down-copper-and-bitcoin-surge/' target='_blank'>[7]</a>·아시아 저점 약 1.0550 <a href='https://www.fxstreet.com/news/forex-today-us-dollar-extends-rally-to-close-out-2026-on-a-high-note-202612310954' target='_blank'>[8]</a>와 방향이 일치합니다. 목요일 ECB 기준환율 1.0585 <a href='https://tradersmarketgate.com/research/briefing/2026-12-31' target='_blank'>[10]</a>와 장중을 구분합니다.",
+        "<strong>Fed-ECB 정책 경로 차이·프랑스 재정:</strong> TalkMarkets(2026-12-31 11:40 UTC 발행)는 ECB 예금금리 2.75%에도 Fed 추가 인상 기대가 유로를 누른다고 전했고 <a href='https://talkmarkets.com/article/eurusd-forex-signal-euro-ends-2026-on-the-defensive-as-fed-and-ecb-paths-diverge' target='_blank'>[23]</a>, Reuters도 12월 FOMC 의사록의 추가 인상 기울기를 전했습니다 <a href='https://live.euronext.com/en/financial-news/dollar-posts-best-year-decade' target='_blank'>[2]</a>. 실업수당 청구 18.8만 건 <a href='https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/' target='_blank'>[19]</a>은 예상 부합입니다. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택). 이란군·IRGC·후티 주장은 미확인 주장입니다 <a href='https://petersworld.org/middle-east-war-update-dec-31/' target='_blank'>[25]</a>."
       ],
       "major_economic_events": [
         "<strong>2027-01-01 신년 휴장:</strong> 주요 시장 휴장, 목요일 정산 확정 후 다음 거래일 확인",
@@ -26,16 +26,16 @@
         "<strong>FOMC 금리 결정 — 2027-01-26–27:</strong> 12월 의사록의 추가 인상 기울기가 실제 결정으로 이어지는지 확인 (ECB 다음 결정 2027-02-04)"
       ],
       "other_key_points": [
-        "24시간 윈도우 기사 확인(1): Iranian navy claims seven oil tankers caught fire after hitting mines in Strait of Hormuz <a href='https://www.beirutnews.net/news/279535228/iranian-navy-claims-seven-oil-tankers-caught-fire-after-hitting-mines-in-strait-of-hormuz' target='_blank'>[28]</a>, EUR/USD intraday 1.0546 <a href='https://currency-converter.live/convert/eur-to-usd?amount=550.0' target='_blank'>[29]</a>, Forex News Today <a href='https://bottradeforex.com/en/news/tong-ket-phien-au-31-12-2026' target='_blank'>[30]</a>, The oil market is in turmoil over Iran — what are the prices of Brent and WTI? <a href='https://komersant.ua/en/naftovij-rinok-lihomanit-cherez-iran-skilki-koshtuyut-brent-i-wti/' target='_blank'>[31]</a>, Asian Session Recap Dec 31: Silver Up 4.4%, Gold $3,570, Oil +3% <a href='https://bottradeforex.com/en/news/tong-ket-phien-a-31-12-2026' target='_blank'>[32]</a>, FX Start: Euro Slips Below 1.0600 in the Final FX Session of 2026 <a href='https://global-view.com/market-desk/fx-start-final-fx-session/' target='_blank'>[33]</a>, Iranian navy claims seven oil tankers caught fire after hitting mines in Strait of Hormuz <a href='https://news.webindia123.com/news/Articles/World/20261231/4538954.html' target='_blank'>[34]</a>, EURUSD Recovers As Dollar Eases <a href='https://markets.capital/article/eurusd-recovers-as-dollar-eases' target='_blank'>[35]</a>, Breaking: Oil Jumps 6% as Iran Says Tankers Hit Hormuz Mines <a href='https://1trader.com/en/breaking-oil-jumps-houthi-saudi-2026-12-31/' target='_blank'>[36]</a>.",
-        "24시간 윈도우 기사 확인(2): Fed minutes show officials weighing bigger rate rises <a href='https://breakline.news/story/fed-officials-see-more-rate-rises-as-inflation-progress-stalls' target='_blank'>[37]</a>, Crude oil surges over 6% as Trump weighs new strikes on Iran <a href='https://tradersview.deriv.ae/trending-news/trump-weighs-fresh-iran-strikes-as-strait-of-hormuz-tensions-threaten-oil-markets' target='_blank'>[38]</a>, EUR/USD intraday 1.0542 <a href='https://currency-converter.live/convert/eur-to-usd' target='_blank'>[39]</a>, EUR/USD intraday 1.0541 <a href='https://forexrateapi.com/currency-converter' target='_blank'>[40]</a>, Oil Prices Surge More Than 6% as Potential U.S. Strikes on Iran Fuel Supply Fears <a href='https://energynow.ca/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/' target='_blank'>[41]</a>, At least 22 ships attacked in Strait of Hormuz in December, JMIC says threat severe <a href='https://warhistory.org/maps/iran/2026-12-31/at-least-22-ships-were-attacked-in-the-strait-of-hormuz-in-december-the-joint-maritime-information-center-says-keeping-the-threat-there-at-severe' target='_blank'>[42]</a>, How Gulf crude reached buyers despite fewer ships passing through Hormuz <a href='https://mediapaedia.uk/?start=iran-explainer-gulf-freight' target='_blank'>[43]</a>, Federal Reserve Sees More Rate Hikes as AI Spending Grows <a href='https://investitin.com/fed-sees-more-rate-rises-ahead-as-ai-spending-boom-feeds-inflation/' target='_blank'>[44]</a>, Iran War: Strait of Hormuz Live Tracker <a href='https://political.org/strait-of-hormuz-tracker/' target='_blank'>[45]</a>.",
-        "24시간 윈도우 기사 확인(3): Brent settles 7.1% higher as Trump weighs further Iran strikes <a href='https://speedystories.com/stories/brent-wti-intraday-surge-2026-12-31/' target='_blank'>[46]</a>, Iran&#x27;s Revolutionary Guard Says Four Oil Tankers Exploded Near Strait of Hormuz <a href='https://xinyunshe.com/en/news/111203.html' target='_blank'>[47]</a>, Forex News 1 Jan 2027: Oil Jumps, Dollar Near 107.5 <a href='https://1trader.com/en/forex-news-2027-01-01/' target='_blank'>[48]</a>, US Dollar Index 2026: DXY Gains 9.3%, Best Year Since 2015 <a href='https://bottradeforex.com/en/news/chi-so-usd-dxy-nam-2026-tang-9-3-phan-tram-01-01-2027' target='_blank'>[49]</a>, Macro Briefing, December 31, 2026 <a href='https://noodlesresearch.com/research/briefings/macro/2026-12-31-pm' target='_blank'>[50]</a>, Euro/dollar is down 0.55% to 1.05401 <a href='https://allnewsfx.net/en/2027/01/euro-dollar-is-down-0-55-to-1-05401/' target='_blank'>[51]</a>, Fitch says France&#x27;s adopted budget cuts uncertainty but fiscal challenges have grown <a href='https://www.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/' target='_blank'>[52]</a>, Fed Hawks Dominate: 2027 Hikes Now Base Case <a href='https://volflash.com/e/c69543a542315bba' target='_blank'>[53]</a>, Oil Prices Surge 6% Amid Renewed Concerns Over US-Iran Conflict <a href='https://ceylonwirenews.lk/oil-prices-surge-6-amid-renewed-concerns-over-us-iran-conflict/' target='_blank'>[54]</a>, Fed Minutes Show Almost All Officials Expect More Rate Hikes, and a Couple Weighed a Half-Point Increase in December <a href='https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/' target='_blank'>[55]</a> 신규 확인(22:49): Cedar Global Markets(2026-12-31 14:08:50 -06:00 갱신)는 12월 FOMC 의사록의 추가 인상 기울기와 11월 근원 PCE 3.4%를 전했습니다 <a href='https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/' target='_blank'>[55]</a>."
+        "24시간 윈도우 기사 확인(1): Iranian navy claims seven oil tankers caught fire after hitting mines in Strait of Hormuz <a href='https://www.beirutnews.net/news/279535228/iranian-navy-claims-seven-oil-tankers-caught-fire-after-hitting-mines-in-strait-of-hormuz' target='_blank'>[27]</a>, EUR/USD intraday 1.0546 <a href='https://currency-converter.live/convert/eur-to-usd?amount=550.0' target='_blank'>[28]</a>, Forex News Today <a href='https://bottradeforex.com/en/news/tong-ket-phien-au-31-12-2026' target='_blank'>[29]</a>, The oil market is in turmoil over Iran — what are the prices of Brent and WTI? <a href='https://komersant.ua/en/naftovij-rinok-lihomanit-cherez-iran-skilki-koshtuyut-brent-i-wti/' target='_blank'>[30]</a>, Iranian navy claims seven oil tankers caught fire after hitting mines in Strait of Hormuz <a href='https://news.webindia123.com/news/Articles/World/20261231/4538954.html' target='_blank'>[31]</a>, EURUSD Recovers As Dollar Eases <a href='https://markets.capital/article/eurusd-recovers-as-dollar-eases' target='_blank'>[32]</a>, Breaking: Oil Jumps 6% as Iran Says Tankers Hit Hormuz Mines <a href='https://1trader.com/en/breaking-oil-jumps-houthi-saudi-2026-12-31/' target='_blank'>[33]</a>.",
+        "24시간 윈도우 기사 확인(2): Fed minutes show officials weighing bigger rate rises <a href='https://breakline.news/story/fed-officials-see-more-rate-rises-as-inflation-progress-stalls' target='_blank'>[34]</a>, Crude oil surges over 6% as Trump weighs new strikes on Iran <a href='https://tradersview.deriv.ae/trending-news/trump-weighs-fresh-iran-strikes-as-strait-of-hormuz-tensions-threaten-oil-markets' target='_blank'>[35]</a>, EUR/USD intraday 1.0542 <a href='https://currency-converter.live/convert/eur-to-usd' target='_blank'>[36]</a>, EUR/USD intraday 1.0541 <a href='https://forexrateapi.com/currency-converter' target='_blank'>[37]</a>, Oil Prices Surge More Than 6% as Potential U.S. Strikes on Iran Fuel Supply Fears <a href='https://energynow.ca/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/' target='_blank'>[38]</a>, At least 22 ships attacked in Strait of Hormuz in December, JMIC says threat severe <a href='https://warhistory.org/maps/iran/2026-12-31/at-least-22-ships-were-attacked-in-the-strait-of-hormuz-in-december-the-joint-maritime-information-center-says-keeping-the-threat-there-at-severe' target='_blank'>[39]</a>, How Gulf crude reached buyers despite fewer ships passing through Hormuz <a href='https://mediapaedia.uk/?start=iran-explainer-gulf-freight' target='_blank'>[40]</a>, Federal Reserve Sees More Rate Hikes as AI Spending Grows <a href='https://investitin.com/fed-sees-more-rate-rises-ahead-as-ai-spending-boom-feeds-inflation/' target='_blank'>[41]</a>, Iran War: Strait of Hormuz Live Tracker <a href='https://political.org/strait-of-hormuz-tracker/' target='_blank'>[42]</a>.",
+        "24시간 윈도우 기사 확인(3): Brent settles 7.1% higher as Trump weighs further Iran strikes <a href='https://speedystories.com/stories/brent-wti-intraday-surge-2026-12-31/' target='_blank'>[43]</a>, Iran&#x27;s Revolutionary Guard Says Four Oil Tankers Exploded Near Strait of Hormuz <a href='https://xinyunshe.com/en/news/111203.html' target='_blank'>[44]</a>, Forex News 1 Jan 2027: Oil Jumps, Dollar Near 107.5 <a href='https://1trader.com/en/forex-news-2027-01-01/' target='_blank'>[45]</a>, US Dollar Index 2026: DXY Gains 9.3%, Best Year Since 2015 <a href='https://bottradeforex.com/en/news/chi-so-usd-dxy-nam-2026-tang-9-3-phan-tram-01-01-2027' target='_blank'>[46]</a>, Macro Briefing, December 31, 2026 <a href='https://noodlesresearch.com/research/briefings/macro/2026-12-31-pm' target='_blank'>[47]</a>, Euro/dollar is down 0.55% to 1.05401 <a href='https://allnewsfx.net/en/2027/01/euro-dollar-is-down-0-55-to-1-05401/' target='_blank'>[48]</a>, Fitch says France&#x27;s adopted budget cuts uncertainty but fiscal challenges have grown <a href='https://www.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/' target='_blank'>[49]</a>, Fed Hawks Dominate: 2027 Hikes Now Base Case <a href='https://volflash.com/e/c69543a542315bba' target='_blank'>[50]</a>, Oil Prices Surge 6% Amid Renewed Concerns Over US-Iran Conflict <a href='https://ceylonwirenews.lk/oil-prices-surge-6-amid-renewed-concerns-over-us-iran-conflict/' target='_blank'>[51]</a>, Fed Minutes Show Almost All Officials Expect More Rate Hikes, and a Couple Weighed a Half-Point Increase in December <a href='https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/' target='_blank'>[52]</a>, Crude Sensitive Shares Fall as Oil Surges 7% <a href='https://www.btin.co.in/crude-sensitive-shares-fall-as-oil-surges-7-125414' target='_blank'>[53]</a>, US Airstrikes Reported in Southern Iran; Hormuz Tanker Fires Drive Oil Up 7% <a href='https://www.meclive.com/situation/2027-01-01' target='_blank'>[54]</a>, Naval mines cause tanker fires in the Strait of Hormuz <a href='https://news.shvarz.com/world/2027-01-01/naval-mines-cause-tanker-fires-strait-of-hormuz' target='_blank'>[55]</a>, US Dollar Outlook 2027: Strength Expected by Investors <a href='https://vartapost.com/news/articles/dollar-2027-outlook-investors-expect-strength' target='_blank'>[56]</a>. 신규 확인(23:49): BusinessTimes India(2027-01-01 12:31 IST 발행)는 목요일 정산 Brent $90.33·WTI $80.87 이후 인도 원유 민감주가 하락했다고 전했고 <a href='https://www.btin.co.in/crude-sensitive-shares-fall-as-oil-surges-7-125414' target='_blank'>[53]</a>, MEC Live·Shvarz의 이란군·IRGC·후티 관련 보도는 독립 확인이 없는 미확인 주장입니다 <a href='https://www.meclive.com/situation/2027-01-01' target='_blank'>[54]</a> <a href='https://news.shvarz.com/world/2027-01-01/naval-mines-cause-tanker-fires-strait-of-hormuz' target='_blank'>[55]</a>. VartaPost(2026-12-31 21:21 UTC 발행)는 매파적 Fed·안전자산 수요로 2027년 달러 강세를 예상했습니다 <a href='https://vartapost.com/news/articles/dollar-2027-outlook-investors-expect-strength' target='_blank'>[56]</a>."
       ],
       "reference_articles": [
         {
           "reference_id": 1,
-          "title": "EUR/USD intraday about 1.0541 (Finnhub/OANDA reverse 1 USD = 0.9487 EUR, 2027-01-01 06:36:09 UTC)",
+          "title": "EUR/USD intraday about 1.0541 (Finnhub/OANDA reverse 1 USD = 0.9487 EUR, 2027-01-01 07:36:09 UTC)",
           "url": "https://finnhub.io/?q=%22EUR%2FUSD%22",
-          "published_at": "2027-01-01T06:36:09+00:00",
+          "published_at": "2027-01-01T07:36:09+00:00",
           "score": 2
         },
         {
@@ -194,234 +194,241 @@
         },
         {
           "reference_id": 24,
-          "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz (Reuters via KTWB, published 2026-12-31T07:22:01+00:00; Reuters could not independently verify the Iranian army claim — unverified claim)",
-          "url": "https://ktwb.com/2026/12/31/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/",
-          "published_at": "2026-12-31T07:22:01+00:00",
-          "score": 2
-        },
-        {
-          "reference_id": 25,
           "title": "Oil prices swing as US inventories rise and Houthi attacks hit Saudi sites, Iran rebuffs US talks (Briev, updated 2026-12-31 13:23 UTC; Houthi/Iranian claims unverified)",
           "url": "https://www.briev.ai/story/oil-prices-swing-as-us-inventories-rise-and-houthi-856c1d88/",
           "published_at": "2026-12-31T13:23:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 26,
+          "reference_id": 25,
           "title": "Iran War Update Dec 31, 2026: 13 Ships Hit Mines Claim (PetersWorld, data cutoff 2026-12-31 about 10:30 ET; Iranian army claim of 13 ships hitting mines east of Hormuz is unverified, Houthi claims unverified)",
           "url": "https://petersworld.org/middle-east-war-update-dec-31/",
           "published_at": "2026-12-31T15:30:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 27,
+          "reference_id": 26,
           "title": "EUR/USD Rebounds From 21-Month Low as 1.0554 Support Holds (XInvest News, published 2026-12-31T20:05:37+00:00; EUR/USD intraday near 1.0590 after 1.0554 low in its account, euro down 9.9% in 2026)",
           "url": "https://xinvestnews.com/news/eur-usd-rebounds-from-21-month-low-as-1-0554-support-holds/",
           "published_at": "2026-12-31T20:05:37+00:00",
           "score": 3
         },
         {
-          "reference_id": 28,
+          "reference_id": 27,
           "title": "Iranian navy claims seven oil tankers caught fire after hitting mines in Strait of Hormuz (Beirut News/ANI, 2026-12-31 15:32 GMT; unverified claim)",
           "url": "https://www.beirutnews.net/news/279535228/iranian-navy-claims-seven-oil-tankers-caught-fire-after-hitting-mines-in-strait-of-hormuz",
           "published_at": "2026-12-31T15:32:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 29,
+          "reference_id": 28,
           "title": "EUR/USD intraday 1.0546 (currency-converter.live, observed 2026-12-31 18:45:51 UTC; below overnight low 1.0550-1.0555)",
           "url": "https://currency-converter.live/convert/eur-to-usd?amount=550.0",
           "published_at": "2026-12-31T18:45:51+00:00",
           "score": 2
         },
         {
-          "reference_id": 30,
+          "reference_id": 29,
           "title": "Forex News Today (Dec 31): WTI Tops $80 as Dollar Cools (BotTradeForex, published 2026-12-31T12:59:39Z; European session WTI intraday $80.4, DXY intraday eased to 107.06 after 107.32 high, EUR/USD intraday 1.0584 after 1.0554 low)",
           "url": "https://bottradeforex.com/en/news/tong-ket-phien-au-31-12-2026",
           "published_at": "2026-12-31T12:59:39+00:00",
           "score": 2
         },
         {
-          "reference_id": 31,
+          "reference_id": 30,
           "title": "The oil market is in turmoil over Iran — what are the prices of Brent and WTI? (Komersant, published 2026-12-31 11:41 Kyiv time; Brent intraday $87.96, WTI intraday $79.86 as of 09:33 Kyiv time, contract month unstated)",
           "url": "https://komersant.ua/en/naftovij-rinok-lihomanit-cherez-iran-skilki-koshtuyut-brent-i-wti/",
           "published_at": "2026-12-31T09:41:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 32,
-          "title": "Asian Session Recap Dec 31: Silver Up 4.4%, Gold $3,570, Oil +3% (BotTradeForex, prices at 13:51 GMT+7 = 06:51 UTC Dec 31; EUR/USD intraday 1.05885, DXY intraday 107.038, Brent intraday $87.48, WTI intraday $79.32, contract months unstated)",
-          "url": "https://bottradeforex.com/en/news/tong-ket-phien-a-31-12-2026",
-          "published_at": "2026-12-31T06:51:00+00:00",
-          "score": 2
-        },
-        {
-          "reference_id": 33,
-          "title": "FX Start: Euro Slips Below 1.0600 in the Final FX Session of 2026 (Global-View, published 2026-12-31T07:06:53Z; EURUSD intraday 1.0593, dollar index intraday 107.01 around midnight EST)",
-          "url": "https://global-view.com/market-desk/fx-start-final-fx-session/",
-          "published_at": "2026-12-31T07:06:53+00:00",
-          "score": 2
-        },
-        {
-          "reference_id": 34,
+          "reference_id": 31,
           "title": "Iranian navy claims seven oil tankers caught fire after hitting mines in Strait of Hormuz (Webindia123/ANI, published 2026-12-31 15:11:37 IST; Iranian navy/IRGC claims, unverified)",
           "url": "https://news.webindia123.com/news/Articles/World/20261231/4538954.html",
           "published_at": "2026-12-31T09:41:37+00:00",
           "score": 2
         },
         {
-          "reference_id": 35,
+          "reference_id": 32,
           "title": "EURUSD Recovers As Dollar Eases (Markets Capital, published 2026-12-31T12:21:40.286Z; EURUSD steadied near 1.0590 intraday, DXY around 107.00)",
           "url": "https://markets.capital/article/eurusd-recovers-as-dollar-eases",
           "published_at": "2026-12-31T12:21:40.286+00:00",
           "score": 2
         },
         {
-          "reference_id": 36,
+          "reference_id": 33,
           "title": "Breaking: Oil Jumps 6% as Iran Says Tankers Hit Hormuz Mines (1TRADER, updated 2026-12-31 14:20 GMT; Brent intraday $89.46 +6.10% and WTI intraday $81.12 +6.23% about 11:30 GMT, Iranian/Houthi claims unverified)",
           "url": "https://1trader.com/en/breaking-oil-jumps-houthi-saudi-2026-12-31/",
           "published_at": "2026-12-31T14:20:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 37,
+          "reference_id": 34,
           "title": "Fed minutes show officials weighing bigger rate rises (Breakline, checked 2026-12-31 09:50 UTC; almost all officials expect further hikes, core PCE 3.4% in November)",
           "url": "https://breakline.news/story/fed-officials-see-more-rate-rises-as-inflation-progress-stalls",
           "published_at": "2026-12-31T09:50:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 38,
+          "reference_id": 35,
           "title": "Crude oil surges over 6% as Trump weighs new strikes on Iran (TradersView/Deriv, published 2026-12-31 14:22 UTC)",
           "url": "https://tradersview.deriv.ae/trending-news/trump-weighs-fresh-iran-strikes-as-strait-of-hormuz-tensions-threaten-oil-markets",
           "published_at": "2026-12-31T14:22:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 39,
+          "reference_id": 36,
           "title": "EUR/USD intraday 1.0542 (currency-converter.live, observed 2026-12-31 22:00:01 UTC; delayed reference, not an official close)",
           "url": "https://currency-converter.live/convert/eur-to-usd",
           "published_at": "2026-12-31T22:00:01+00:00",
           "score": 2
         },
         {
-          "reference_id": 40,
+          "reference_id": 37,
           "title": "EUR/USD intraday 1.0541 (forexrateapi.com, refreshed 2026-12-31 22:37 UTC; 1 USD = 0.9486 EUR)",
           "url": "https://forexrateapi.com/currency-converter",
           "published_at": "2026-12-31T22:37:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 41,
+          "reference_id": 38,
           "title": "Oil Prices Surge More Than 6% as Potential U.S. Strikes on Iran Fuel Supply Fears (EnergyNow, report 2026-12-31 07:00 MDT; Brent Mar intraday $89.46 +6.10%, WTI Feb intraday $81.12 +6.23% about 11:30 GMT, Reuters quotations)",
           "url": "https://energynow.ca/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/",
           "published_at": "2026-12-31T14:00:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 42,
+          "reference_id": 39,
           "title": "At least 22 ships attacked in Strait of Hormuz in December, JMIC says threat severe (WarHistory, 2026-12-31 08:19 UTC; IRGC claims unverified)",
           "url": "https://warhistory.org/maps/iran/2026-12-31/at-least-22-ships-were-attacked-in-the-strait-of-hormuz-in-december-the-joint-maritime-information-center-says-keeping-the-threat-there-at-severe",
           "published_at": "2026-12-31T08:19:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 43,
+          "reference_id": 40,
           "title": "How Gulf crude reached buyers despite fewer ships passing through Hormuz (Mediapaedia, published 2026-12-31 21:30 GMT; Iranian tanker-fire and Houthi claims unverified)",
           "url": "https://mediapaedia.uk/?start=iran-explainer-gulf-freight",
           "published_at": "2026-12-31T21:30:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 44,
+          "reference_id": 41,
           "title": "Federal Reserve Sees More Rate Hikes as AI Spending Grows (InvestItIn, published 2026-12-31T09:07:11Z; December minutes, core PCE 3.4% in November)",
           "url": "https://investitin.com/fed-sees-more-rate-rises-ahead-as-ai-spending-boom-feeds-inflation/",
           "published_at": "2026-12-31T09:07:11+00:00",
           "score": 2
         },
         {
-          "reference_id": 45,
+          "reference_id": 42,
           "title": "Iran War: Strait of Hormuz Live Tracker (Political.org, updated 2026-12-31 07:10 PT; Iranian/IRGC tanker claims unverified)",
           "url": "https://political.org/strait-of-hormuz-tracker/",
           "published_at": "2026-12-31T15:10:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 46,
+          "reference_id": 43,
           "title": "Brent settles 7.1% higher as Trump weighs further Iran strikes (SpeedyStories, published 2026-12-31 18:37 UTC, updated 22:40 UTC; March Brent settlement $90.33 +$6.01, February WTI settlement $80.87 +$4.51)",
           "url": "https://speedystories.com/stories/brent-wti-intraday-surge-2026-12-31/",
           "published_at": "2026-12-31T22:40:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 47,
+          "reference_id": 44,
           "title": "Iran's Revolutionary Guard Says Four Oil Tankers Exploded Near Strait of Hormuz (Xinyunshe, 2026-12-31 14:19 ET; IRGC Navy evening claim, unverified claim)",
           "url": "https://xinyunshe.com/en/news/111203.html",
           "published_at": "2026-12-31T19:19:00+00:00",
           "score": 2
         },
         {
+          "reference_id": 45,
           "title": "Forex News 1 Jan 2027: Oil Jumps, Dollar Near 107.5 (1Trader, updated 2027-01-01 00:00 GMT; DXY about 107.47, EUR/USD about 1.0545, New York closing prices Thu 31 Dec 2026)",
           "url": "https://1trader.com/en/forex-news-2027-01-01/",
           "published_at": "2027-01-01T00:00:00+00:00",
-          "score": 2,
-          "reference_id": 48
+          "score": 2
         },
         {
+          "reference_id": 46,
           "title": "US Dollar Index 2026: DXY Gains 9.3%, Best Year Since 2015 (BotTradeForex, published 2027-01-01T01:03:17Z; DXY year-end 107.47, EUR/USD year-end 1.0541)",
           "url": "https://bottradeforex.com/en/news/chi-so-usd-dxy-nam-2026-tang-9-3-phan-tram-01-01-2027",
           "published_at": "2027-01-01T01:03:17+00:00",
-          "score": 2,
-          "reference_id": 49
+          "score": 2
         },
         {
+          "reference_id": 47,
           "title": "Macro Briefing, December 31, 2026 (PM) (Noodles Research, 2026-12-31 17:00 ET; initial jobless claims 188K, core PCE 3.4%, DXY 107.44)",
           "url": "https://noodlesresearch.com/research/briefings/macro/2026-12-31-pm",
           "published_at": "2026-12-31T22:00:00+00:00",
-          "score": 2,
-          "reference_id": 50
+          "score": 2
         },
         {
-          "reference_id": 51,
+          "reference_id": 48,
           "title": "Euro/dollar is down 0.55% to 1.05401 (AllNewsFX, prices as of 2027-01-01 01:09 GMT, intraday)",
           "url": "https://allnewsfx.net/en/2027/01/euro-dollar-is-down-0-55-to-1-05401/",
           "published_at": "2027-01-01T01:09:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 52,
+          "reference_id": 49,
           "title": "Fitch says France's adopted budget cuts uncertainty but fiscal challenges have grown (MonoScoops, updated 2026-12-31T23:33:59Z; France A+ negative outlook, 2027 deficit forecast 5.4% of GDP)",
           "url": "https://www.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/",
           "published_at": "2026-12-31T23:33:59+00:00",
           "score": 2
         },
         {
+          "reference_id": 50,
           "title": "Fed Hawks Dominate: 2027 Hikes Now Base Case (VolFlash, published 2026-12-31 23:22 UTC; December FOMC minutes, headline PCE 3.8%, January hike priced about 87%)",
           "url": "https://volflash.com/e/c69543a542315bba",
           "published_at": "2026-12-31T23:22:32+00:00",
-          "score": 2,
-          "reference_id": 53
+          "score": 2
         },
         {
+          "reference_id": 51,
           "title": "Oil Prices Surge 6% Amid Renewed Concerns Over US-Iran Conflict (Ceylon Wire, published 2027-01-01T08:03:50+05:30; Thursday intraday Brent $89.42/WTI $80.95 at 1015 GMT, Houthi claims unverified)",
           "url": "https://ceylonwirenews.lk/oil-prices-surge-6-amid-renewed-concerns-over-us-iran-conflict/",
           "published_at": "2027-01-01T08:03:50+05:30",
-          "score": 2,
-          "reference_id": 54
+          "score": 2
         },
         {
-          "reference_id": 55,
+          "reference_id": 52,
           "title": "Fed Minutes Show Almost All Officials Expect More Rate Hikes, and a Couple Weighed a Half-Point Increase in December (Cedar Global Markets, published 2026-12-30, updated 2026-12-31 14:08:50 -06:00; Fed target 4.00-4.25%, core PCE 3.4% in November)",
           "url": "https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/",
           "published_at": "2026-12-31T20:08:50+00:00",
           "score": 2
+        },
+        {
+          "reference_id": 53,
+          "title": "Crude Sensitive Shares Fall as Oil Surges 7% (BusinessTimes India, published 2027-01-01T12:31:52+05:30; Brent Thursday settlement $90.33 +7.1%, WTI $80.87 +5.9%, Houthi strikes on Saudi Arabia cited)",
+          "url": "https://www.btin.co.in/crude-sensitive-shares-fall-as-oil-surges-7-125414",
+          "published_at": "2027-01-01T12:31:52+05:30",
+          "score": 2
+        },
+        {
+          "reference_id": 54,
+          "title": "US Airstrikes Reported in Southern Iran; Hormuz Tanker Fires Drive Oil Up 7% (MEC Live, published 2027-01-01T00:01:55.784Z; IRGC/Houthi claims unverified, official confirmation pending)",
+          "url": "https://www.meclive.com/situation/2027-01-01",
+          "published_at": "2027-01-01T00:01:55.784+00:00",
+          "score": 2
+        },
+        {
+          "reference_id": 55,
+          "title": "Naval mines cause tanker fires in the Strait of Hormuz (Shvarz News, published 2027-01-01T01:29:21.233+01:00; Iranian/IRGC tanker claims unverified)",
+          "url": "https://news.shvarz.com/world/2027-01-01/naval-mines-cause-tanker-fires-strait-of-hormuz",
+          "published_at": "2027-01-01T01:29:21.233+01:00",
+          "score": 2
+        },
+        {
+          "reference_id": 56,
+          "title": "US Dollar Outlook 2027: Strength Expected by Investors (VartaPost, published 2026-12-31 21:21 UTC, updated 2027-01-01 00:13 UTC; hawkish Fed and safe-haven demand support dollar)",
+          "url": "https://vartapost.com/news/articles/dollar-2027-outlook-investors-expect-strength",
+          "published_at": "2026-12-31T21:21:00+00:00",
+          "score": 2
         }
       ],
       "changes_from_previous": [
-        "기사 대조(URL 기준): 새로 들어온 기사 1개, 만료돼 빠진 기사 5개, 유지된 기사 54개입니다. 실행 시각 2026-12-31 22:49 PST 기준입니다.",
-        "평균 점수 변화: 2.0 → 2.0 (정밀값 2.0169 → 2.0182). 만료 효과 +0.0016, 신규 효과 -0.0003입니다. 중앙값 2.0입니다.",
-        "가격 변화(직전 실행 대비): EUR/USD 장중 약 1.0541(2027-01-01 06:36 UTC 역산, 1 USD = 0.9487 EUR)로 직전 틱과 같은 수준이며 야간/당일 저점 1.0550–1.0555 하회가 유지됩니다. 목요일 뉴욕 17:00 ET 기준값 1.0542·ECB 기준환율 1.0585와 장중을 구분합니다. Brent 3월물 목요일 정산 $90.33(+7.13%)·WTI 2월물 목요일 정산 $80.87(+5.91%) 유지, 장중값·같은 계약월 수요일 정산 $84.32/$76.36과 구분합니다. OAT-Bund 약 144–145bp(새 틱 미채택; 2026-12-28 약 144bp).",
-        "요인·이벤트: 추가/삭제 없이 유지했습니다. Fed 의사록 보도(Cedar Global Markets 갱신본)를 참조 기사에 추가했습니다.",
+        "기사 대조(URL 기준): 새로 들어온 기사 4개, 만료돼 빠진 기사 3개, 유지된 기사 52개입니다. 실행 시각 2026-12-31 23:49 PST 기준입니다.",
+        "평균 점수 변화: 2.0 → 2.0 (정밀값 2.0182 → 2.0179). 만료 효과 +0.0010, 신규 효과 -0.0014입니다. 중앙값 2.0입니다.",
+        "가격 변화(직전 실행 대비): EUR/USD 장중 약 1.0541(2027-01-01 07:36 UTC 역산, 1 USD = 0.9487 EUR)로 직전 틱과 같은 수준이며 야간/당일 저점 1.0550–1.0555 하회가 유지됩니다. 목요일 뉴욕 17:00 ET 기준값 1.0542·ECB 기준환율 1.0585와 장중을 구분합니다. Brent 3월물 목요일 정산 $90.33(+7.13%)·WTI 2월물 목요일 정산 $80.87(+5.91%) 유지, 장중값·같은 계약월 수요일 정산 $84.32/$76.36과 구분합니다. OAT-Bund 약 144–145bp(새 틱 미채택; 2026-12-28 약 144bp).",
+        "요인·이벤트: 추가/삭제 없이 유지했습니다. 유가 정산 후속 보도(BusinessTimes India), 호르무즈 미확인 주장 보도(MEC Live·Shvarz), 2027년 달러 전망(VartaPost)을 참조 기사에 추가했습니다.",
         "트리거 여부: 신규 트리거 없음. 이란군·IRGC·후티 주장은 독립 확인이 없어 미확인 주장으로 유지합니다."
       ]
     }
