@@ -2,33 +2,33 @@
   {
     "report_content": {
       "market_sentiment_analysis": {
-        "summary": "<h4>📊 Executive Summary</h4><p><strong>04:49 PST — 신규 트리거 없음(2027-01-01 20:49 걸프 확산 트리거의 연장): 주말 24시간 거래 플랫폼 Hyperliquid 지표는 Brent 약 $97.05(+7.7%)·WTI $87.85(+8.9%, 2027-01-02 09:08 UK)</strong> <a href='https://kenmacro.com/us-iran-strikes-january-2027-oil-gold-reaction/' target='_blank'>[1]</a>로, 앞선 스냅샷 Brent 약 $96.92·WTI $88.03(02:00 ET) <a href='https://financeintime.com/news/2027/01/02/weekend-oil-contracts-jump-on-iran-strikes-but-in-february-they-missed-most-of' target='_blank'>[2]</a> 및 Reuters가 전한 IG 주말 WTI 약 +8% <a href='https://wtbx.com/2027/01/01/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/' target='_blank'>[3]</a>와 같은 방향입니다. 모두 플랫폼 지표로 거래소 정산이 아니며, 목요일 정산은 Brent 3월물 $90.33(+7.13%)·WTI 2월물 $80.87(+5.91%) <a href='https://findailys.com/en/news/brent-at-95-62-and-wti-at-87-30-in-off-exchange-quotes-after-us-israel-strikes-o-126702' target='_blank'>[4]</a>이고 새 정산은 없습니다. IRGC 유조선 접안 금지 예고(토요일 13:30 UTC부터)는 집행의 독립 확인이 없어 미확인 주장입니다 <a href='https://kenmacro.com/us-iran-strikes-january-2027-oil-gold-reaction/' target='_blank'>[1]</a>. Dubai Media Office의 방공 요격 파편 사망 1명·부상 2명 <a href='https://inshorts.com/en/news/indian-killed-in-dubai-as-us-iran-war-resumes-1798866711725' target='_blank'>[5]</a>과 CENTCOM GBU-43 투하·복수 걸프 국가 방공 대응 <a href='https://trackgulf.com/updates/2027-01-02-us-israel-iran-gulf-retaliation' target='_blank'>[6]</a>은 확인된 상태입니다.</p><p>가격은 휴장 구간입니다. EUR/USD 최신 확인 틱은 장중 약 1.0541(Finnhub/OANDA 역산 1 USD = 0.9487 EUR, 2027-01-02 12:36 UTC) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[7]</a>로 수준은 직전과 같고, 목요일 뉴욕 17:00 ET 기준값 1.0542·ECB 기준환율 1.0585와 구분합니다. 주말·장외 유가 지표는 출처·시각별로 Brent 약 $95.30–$97.05·WTI 약 $86.10–$88.03으로 갈려 단일 가격으로 단정하지 않습니다. 유로존 12월 물가 속보 3.6% 예상과 ECB 예금금리 2.75% <a href='https://terraworldnews.com/en/news/2027/01/02/wirtschaft-ezb-inflation-chefwechsel-bulgarien-2027-01-02' target='_blank'>[8]</a>는 2027-01-06 속보에서 확인됩니다. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택; 2026-12-30 약 145.1bp 보도)입니다. 이란군·IRGC·후티 주장은 미확인 주장입니다.</p><p>분석된 기사 수: 49개 (실행 시각 2027-01-02 04:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승). 평균 1.6/10(정밀 1.571), 중앙값 2.0입니다. 점수 분포는 0점 0개 1점 22개 2점 26개 3점 1개 4점 0개 5점 0개 6점 0개 7점 0개 8점 0개 9점 0개 10점 0개입니다.</p>",
+        "summary": "<h4>📊 Executive Summary</h4><p><strong>05:49 PST — 신규 트리거 없음(2027-01-01 20:49 걸프 확산 트리거의 연장): 주말 24시간 거래 플랫폼 Hyperliquid 지표는 Brent 약 $97.05(+7.7%)·WTI $87.85(+8.9%, 2027-01-02 09:08 UK)</strong> <a href='https://kenmacro.com/us-iran-strikes-january-2027-oil-gold-reaction/' target='_blank'>[1]</a>로, 앞선 스냅샷 Brent 약 $96.92·WTI $88.03(02:00 ET) <a href='https://financeintime.com/news/2027/01/02/weekend-oil-contracts-jump-on-iran-strikes-but-in-february-they-missed-most-of' target='_blank'>[2]</a> 및 Reuters가 전한 IG 주말 WTI 약 +8% <a href='https://wtbx.com/2027/01/01/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/' target='_blank'>[3]</a>와 같은 방향입니다. 모두 플랫폼 지표로 거래소 정산이 아니며, 목요일 정산은 Brent 3월물 $90.33(+7.13%)·WTI 2월물 $80.87(+5.91%) <a href='https://findailys.com/en/news/brent-at-95-62-and-wti-at-87-30-in-off-exchange-quotes-after-us-israel-strikes-o-126702' target='_blank'>[4]</a>이고 새 정산은 없습니다. IRGC 유조선 접안 금지 예고 시각(토요일 13:30 UTC)은 도래했으나, 이번 검색에서 실제 접안 중단의 독립 확인은 없어 집행은 미확인 주장입니다 <a href='https://kenmacro.com/us-iran-strikes-january-2027-oil-gold-reaction/' target='_blank'>[1]</a>. Dubai Media Office의 방공 요격 파편 사망 1명·부상 2명 <a href='https://inshorts.com/en/news/indian-killed-in-dubai-as-us-iran-war-resumes-1798866711725' target='_blank'>[5]</a>과 CENTCOM GBU-43 투하·복수 걸프 국가 방공 대응 <a href='https://trackgulf.com/updates/2027-01-02-us-israel-iran-gulf-retaliation' target='_blank'>[6]</a>은 확인된 상태입니다.</p><p>가격은 휴장 구간입니다. EUR/USD 최신 확인 틱은 장중 약 1.0541(Finnhub/OANDA 역산 1 USD = 0.9487 EUR, 2027-01-02 13:36 UTC) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[7]</a>로 수준은 직전과 같고, 목요일 뉴욕 17:00 ET 기준값 1.0542·ECB 기준환율 1.0585와 구분합니다. 주말·장외 유가 지표는 출처·시각별로 Brent 약 $95.30–$97.05·WTI 약 $86.10–$88.03으로 갈려 단일 가격으로 단정하지 않습니다. 유로존 12월 물가 속보 3.6% 예상과 ECB 예금금리 2.75% <a href='https://terraworldnews.com/en/news/2027/01/02/wirtschaft-ezb-inflation-chefwechsel-bulgarien-2027-01-02' target='_blank'>[8]</a>는 2027-01-06 속보에서 확인됩니다. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택; 2026-12-30 약 145.1bp 보도)입니다. 이란군·IRGC·후티 주장은 미확인 주장입니다.</p><p>분석된 기사 수: 50개 (실행 시각 2027-01-02 05:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승). 평균 1.6/10(정밀 1.580), 중앙값 2.0입니다. 점수 분포는 0점 0개 1점 22개 2점 27개 3점 1개 4점 0개 5점 0개 6점 0개 7점 0개 8점 0개 9점 0개 10점 0개입니다.</p>",
         "min_score": 1,
         "max_score": 3,
         "average_score": 1.6,
         "median_score": 2.0,
-        "score_distribution": "분석된 기사 수: 49개 (실행 시각 2027-01-02 04:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 22개 , 2점: 26개 , 3점: 1개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 49개 = 참조 기사 49개",
-        "recent_market_summary": "<p><strong>04:49 PST — 재개장 갭과 13:30 UTC 접안 금지 예고 시각 이후 실제 접안 중단 여부가 핵심입니다.</strong> 호르무즈 실시간 지도는 2027-01-02 10:36 UTC 갱신 기준 CENTCOM 토마호크 영상(09:07 UTC)과 미국의 호르무즈 선박 보안 지원 중단 보도(08:22 UTC)를 집계했습니다 <a href='https://intelmapper.com/strait-of-hormuz-ship-attacks-map/' target='_blank'>[9]</a>. 2027-01-02 02:41 UTC 기준 걸프 에너지 시설·유조선·항만 피해 보고는 없었고 <a href='https://xshorts.news/news/iran-fires-missiles-at-saudi-arabia-and-kuwait-widening-conflict-toward-gulf-oil-producers-before-markets-reopen' target='_blank'>[10]</a>, KenMacro도 09:08 UK까지 확인한 보도에서 유류 터미널·정유·파이프라인 피격 확인이 없다고 했습니다 <a href='https://kenmacro.com/us-iran-strikes-january-2027-oil-gold-reaction/' target='_blank'>[1]</a>. 일요일 23:00 UTC 유가 선물 재개장과 월요일 EUR/USD 시초가가 목요일 정산 Brent $90.33·WTI $80.87 및 EUR/USD 장중 약 1.0541(12:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[7]</a> 대비 어디서 열리는지가 확인 지점입니다. 외환 휴장 중 공습이라 주말 갭 리스크가 크다는 지적 <a href='https://online-forex.com/articles/iran-strikes-forex-closed-weekend-gap-risk-explained/' target='_blank'>[11]</a>을 감안해 실시간 시세는 직접 확인하세요. 정보 제공용이며 매매 조언이 아닙니다.</p>"
+        "score_distribution": "분석된 기사 수: 50개 (실행 시각 2027-01-02 05:49 PST 기준 최근 24시간 이내 발행, 발행 시각 확인 가능한 기사만; 점수 기준: 0=EUR/USD 강한 하락, 5=중립, 10=강한 상승) 0점: 0개 , 1점: 22개 , 2점: 27개 , 3점: 1개 , 4점: 0개 , 5점: 0개 , 6점: 0개 , 7점: 0개 , 8점: 0개 , 9점: 0개 , 10점: 0개 — 분포 합계 50개 = 참조 기사 50개",
+        "recent_market_summary": "<p><strong>05:49 PST — 재개장 갭과 13:30 UTC 접안 금지 예고 시각이 지난 뒤 실제 접안 중단 여부(이번 검색에서 독립 확인 없음)가 핵심입니다.</strong> 호르무즈 실시간 지도는 2027-01-02 10:36 UTC 갱신 기준 CENTCOM 토마호크 영상(09:07 UTC)과 미국의 호르무즈 선박 보안 지원 중단 보도(08:22 UTC)를 집계했습니다 <a href='https://intelmapper.com/strait-of-hormuz-ship-attacks-map/' target='_blank'>[9]</a>. 2027-01-02 02:41 UTC 기준 걸프 에너지 시설·유조선·항만 피해 보고는 없었고 <a href='https://xshorts.news/news/iran-fires-missiles-at-saudi-arabia-and-kuwait-widening-conflict-toward-gulf-oil-producers-before-markets-reopen' target='_blank'>[10]</a>, KenMacro도 09:08 UK까지 확인한 보도에서 유류 터미널·정유·파이프라인 피격 확인이 없다고 했습니다 <a href='https://kenmacro.com/us-iran-strikes-january-2027-oil-gold-reaction/' target='_blank'>[1]</a>. 일요일 23:00 UTC 유가 선물 재개장과 월요일 EUR/USD 시초가가 목요일 정산 Brent $90.33·WTI $80.87 및 EUR/USD 장중 약 1.0541(13:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[7]</a> 대비 어디서 열리는지가 확인 지점입니다. 외환 휴장 중 공습이라 주말 갭 리스크가 크다는 지적 <a href='https://online-forex.com/articles/iran-strikes-forex-closed-weekend-gap-risk-explained/' target='_blank'>[11]</a>을 감안해 실시간 시세는 직접 확인하세요. 정보 제공용이며 매매 조언이 아닙니다.</p>"
       },
       "eur_usd_up_factors": [
-        "<strong>공격 이전 유가 전망 하향·과매도:</strong> Reuters 설문은 2027년 Brent 평균 전망을 $82.33·WTI를 $76.90으로 낮췄습니다 <a href='https://www.globaleconomictimes.kr/amp/1065606949819263' target='_blank'>[12]</a>. 다만 이는 2027-01-01 저녁 공격 이전 전망이라, 주말 추가 피해가 없으면 재개장 되돌림 근거가 될 수 있습니다. 최신 EUR/USD 장중 약 1.0541(2027-01-02 12:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[7]</a>은 여전히 저점 아래입니다.",
+        "<strong>공격 이전 유가 전망 하향·과매도:</strong> Reuters 설문은 2027년 Brent 평균 전망을 $82.33·WTI를 $76.90으로 낮췄습니다 <a href='https://www.globaleconomictimes.kr/amp/1065606949819263' target='_blank'>[12]</a>. 다만 이는 2027-01-01 저녁 공격 이전 전망이라, 주말 추가 피해가 없으면 재개장 되돌림 근거가 될 수 있습니다. 최신 EUR/USD 장중 약 1.0541(2027-01-02 13:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[7]</a>은 여전히 저점 아래입니다.",
         "<strong>유로존 물가 상방·ECB 추가 인상 여지:</strong> 12월 HICP 속보 3.6% 예상 <a href='https://forexverify.com/home/news/eurozone-inflation-seen-at-36percent-a-month-before-lagarde-exits-26ae1cf43b9e' target='_blank'>[13]</a> <a href='https://terraworldnews.com/en/news/2027/01/02/wirtschaft-ezb-inflation-chefwechsel-bulgarien-2027-01-02' target='_blank'>[8]</a>으로 ECB 예금금리 2.75%에서 추가 인상 논의가 남아 있어 유로 하방을 일부 상쇄할 수 있습니다. 속보는 2027-01-06 예정입니다.",
         "<strong>주말 외교·피해 부재 시 프리미엄 축소 가능성:</strong> 2027-01-02 02:41 UTC 기준 걸프 에너지 시설·유조선·항만 피해는 보고되지 않았고 <a href='https://xshorts.news/news/iran-fires-missiles-at-saudi-arabia-and-kuwait-widening-conflict-toward-gulf-oil-producers-before-markets-reopen' target='_blank'>[10]</a>, 09:08 UK까지의 확인에서도 터미널 피격 확인이 없었습니다 <a href='https://kenmacro.com/us-iran-strikes-january-2027-oil-gold-reaction/' target='_blank'>[1]</a>. 공격 이후 새 유가 정산이 없어 목요일 정산 Brent 3월물 $90.33·WTI 2월물 $80.87 <a href='https://findailys.com/en/news/brent-at-95-62-and-wti-at-87-30-in-off-exchange-quotes-after-us-israel-strikes-o-126702' target='_blank'>[4]</a>이 마지막 확정 가격입니다."
       ],
       "eur_usd_down_factors": [
         "<strong>이란 보복 걸프 확산·두바이 파편 사망 (2027-01-02 새벽):</strong> Dubai Media Office는 방공 요격 파편으로 1명 사망·2명 부상을 확인했습니다 <a href='https://inshorts.com/en/news/indian-killed-in-dubai-as-us-iran-war-resumes-1798866711725' target='_blank'>[5]</a>. CENTCOM은 호르무즈에서 IRGC가 사용하는 이란 섬에 GBU-43를 투하했다고 밝혔고 <a href='https://xshorts.news/news/iran-fires-missiles-at-saudi-arabia-and-kuwait-widening-conflict-toward-gulf-oil-producers-before-markets-reopen' target='_blank'>[10]</a>, 쿠웨이트·UAE·카타르·요르단 방공 대응과 바레인 경보, UKMTO 호르무즈 경보가 이어졌습니다 <a href='https://trackgulf.com/updates/2027-01-02-us-israel-iran-gulf-retaliation' target='_blank'>[6]</a>. 사우디는 이란 탄도미사일 5발 요격을 확인하고 대응 권리를 유보했습니다 <a href='https://srnnews.com/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond/' target='_blank'>[14]</a>. IRGC 호르무즈 폐쇄 집행 주장과 AEOI Fordow 피격 보고는 독립 확인이 없어 미확인 주장입니다 <a href='https://crisisbrief.ai/analysis/us-iran-conflict-strikes-resume-and-hormuz-risks-rise-2-january-2027-e14d757c' target='_blank'>[15]</a>. 전날 미국·이스라엘 공습도 확인된 상태입니다 <a href='https://aviationweek.com/defense/us-israeli-strikes-reignite-air-missile-war-iran' target='_blank'>[16]</a> <a href='https://marketradarpk.com/news/oil-price-today-us-strikes-iran-brent-9033/' target='_blank'>[17]</a>. IRGC 유조선 접안 금지 예고(13:30 UTC부터)의 집행은 미확인 주장입니다 <a href='https://kenmacro.com/us-iran-strikes-january-2027-oil-gold-reaction/' target='_blank'>[1]</a>.",
-        "<strong>EUR/USD 야간 저점 하회 유지:</strong> 최신 틱 장중 약 1.0541(2027-01-02 12:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[7]</a>·Forexelo 세션 종가 표기 1.05423(22:00 UK) <a href='https://forexelo.com/today/eur-usd/2027-01-01/' target='_blank'>[18]</a>·Renzo 장중 1.0540(14:00 GMT) <a href='https://uat.renzo-digital.com/en/articles/eurusd-holds-at-10540-down-138-on-the-week-and-737-below-200-day-average-2' target='_blank'>[19]</a>로 저점 1.0550–1.0555 하회가 유지됩니다. 목요일 뉴욕 17:00 ET 기준값 1.0542·ECB 기준환율 1.0585와 장중을 구분합니다. 주간 전망 기사도 종가 1.0541·1.0620 아래에서는 완만한 약세로 봤습니다 <a href='https://www.gogojungle.co.jp/en/finance/navi/articles/137878?via=navi_latest' target='_blank'>[20]</a>.",
-        "<strong>Fed-ECB 정책 경로 차이·프랑스 재정:</strong> 11월 PCE 3.8%·근원 PCE 3.4%(전년 대비)와 1월 Fed 인상 확률 약 85% 보도가 유로를 누릅니다 <a href='https://angelinvestorsnetwork.com/market-analysis/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year' target='_blank'>[21]</a>. Citi·Goldman의 2027년 인하 전망과 FOMC 위원 17명의 인상 전망이 갈리는 점은 상방·하방이 함께 있는 상태입니다 <a href='https://volflash.com/e/133976a788e327c0' target='_blank'>[22]</a>. Morgan Stanley는 1·3·4월 인상을 전망했습니다 <a href='https://northmarker.com/morgan-stanley-sees-three-fed-rate-hikes-by-april-as-inflation-fears-grow/' target='_blank'>[23]</a>. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택; 2026-12-30 약 145.1bp 보도). 이란군·IRGC·후티 주장은 미확인 주장입니다 <a href='https://www.democrata.es/en/international/iran-reports-fires-on-two-supertankers-due-to-naval-mines-in-the-strait-of-hormuz/' target='_blank'>[24]</a>. Goldman Sachs 수석 이코노미스트는 1월 25bp 추가 인상 후 eventual 인하를 전망했습니다 <a href='https://finobird.com/news/article/447d9bcc-5b94-48ba-a0c9-3a9ec71764e0/' target='_blank'>[25]</a>."
+        "<strong>EUR/USD 야간 저점 하회 유지:</strong> 최신 틱 장중 약 1.0541(2027-01-02 13:36 UTC 역산) <a href='https://finnhub.io/?q=%22EUR%2FUSD%22' target='_blank'>[7]</a>·Forexelo 세션 종가 표기 1.05423(22:00 UK) <a href='https://forexelo.com/today/eur-usd/2027-01-01/' target='_blank'>[18]</a>·Renzo 장중 1.0540(14:00 GMT) <a href='https://uat.renzo-digital.com/en/articles/eurusd-holds-at-10540-down-138-on-the-week-and-737-below-200-day-average-2' target='_blank'>[19]</a>로 저점 1.0550–1.0555 하회가 유지됩니다. 목요일 뉴욕 17:00 ET 기준값 1.0542·ECB 기준환율 1.0585와 장중을 구분합니다. 주간 전망 기사도 종가 1.0541·1.0620 아래에서는 완만한 약세로 봤습니다 <a href='https://www.gogojungle.co.jp/en/finance/navi/articles/137878?via=navi_latest' target='_blank'>[20]</a>. TradingView 주간 전망도 주간 종가 1.0541·지지선 1.0537로 약세 구조를 확인했습니다 <a href='https://www.tradingview.com/chart/EURUSD/01EDUDDV-EURUSD-1H-Weekly-Outlook-The-Retest-That-Never-Came/' target='_blank'>[21]</a>.",
+        "<strong>Fed-ECB 정책 경로 차이·프랑스 재정:</strong> 11월 PCE 3.8%·근원 PCE 3.4%(전년 대비)와 1월 Fed 인상 확률 약 85% 보도가 유로를 누릅니다 <a href='https://angelinvestorsnetwork.com/market-analysis/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year' target='_blank'>[22]</a>. Citi·Goldman의 2027년 인하 전망과 FOMC 위원 17명의 인상 전망이 갈리는 점은 상방·하방이 함께 있는 상태입니다 <a href='https://volflash.com/e/133976a788e327c0' target='_blank'>[23]</a>. Morgan Stanley는 1·3·4월 인상을 전망했습니다 <a href='https://northmarker.com/morgan-stanley-sees-three-fed-rate-hikes-by-april-as-inflation-fears-grow/' target='_blank'>[24]</a>. OAT-Bund 약 144–145bp(출처별, 새 틱 미채택; 2026-12-30 약 145.1bp 보도). 이란군·IRGC·후티 주장은 미확인 주장입니다 <a href='https://www.democrata.es/en/international/iran-reports-fires-on-two-supertankers-due-to-naval-mines-in-the-strait-of-hormuz/' target='_blank'>[25]</a>. Goldman Sachs 수석 이코노미스트는 1월 25bp 추가 인상 후 eventual 인하를 전망했습니다 <a href='https://finobird.com/news/article/447d9bcc-5b94-48ba-a0c9-3a9ec71764e0/' target='_blank'>[26]</a>. Ed Yardeni는 인플레이션과 Fed 문제를 지적했고 1월 25bp 인상 확률은 89.6%로 보도됐습니다 <a href='https://www.tradingview.com/news/stocktwits:8e2fafd16094b:0-ed-yardeni-sees-too-many-red-flags-for-wall-street-in-2027-strategist-warns-inflation-is-still-an-issue-resulting-in-a-fed-problem/' target='_blank'>[27]</a>."
       ],
       "major_economic_events": [
-        "<strong>IRGC 유조선 접안 금지 예고 시각 이후 확인 — 2027-01-02 13:30 UTC 이후:</strong> 실제 접안 중단·호르무즈 해운 피해·지역 에너지 시설 피해의 독립 확인 여부가 재개장 프리미엄을 정합니다 <a href='https://kenmacro.com/us-iran-strikes-january-2027-oil-gold-reaction/' target='_blank'>[1]</a> <a href='https://intelmapper.com/strait-of-hormuz-ship-attacks-map/' target='_blank'>[9]</a>. 집행 주장은 확인 전까지 미확인 주장입니다.",
+        "<strong>IRGC 유조선 접안 금지 예고 시각 이후 확인 — 2027-01-02 13:30 UTC 이후:</strong> 예고 시각이 지난 뒤에도 이번 검색에서는 실제 접안 중단의 독립 확인이 없었고, 호르무즈 해운 피해·지역 에너지 시설 피해의 독립 확인 여부가 재개장 프리미엄을 정합니다 <a href='https://kenmacro.com/us-iran-strikes-january-2027-oil-gold-reaction/' target='_blank'>[1]</a> <a href='https://intelmapper.com/strait-of-hormuz-ship-attacks-map/' target='_blank'>[9]</a>. 집행 주장은 확인 전까지 미확인 주장입니다.",
         "<strong>시장 재개장 — 2027-01-03 23:00 UTC 유가 선물 / 2027-01-04 EUR/USD:</strong> Brent 목요일 정산 $90.33·WTI $80.87 대비 갭과 EUR/USD 1.0550–1.0555 회복 여부를 확인합니다 <a href='https://xshorts.news/news/iran-fires-missiles-at-saudi-arabia-and-kuwait-widening-conflict-toward-gulf-oil-producers-before-markets-reopen' target='_blank'>[10]</a>.",
-        "<strong>유로존 12월 HICP 속보 — 2027-01-06:</strong> 3.6% 예상 <a href='https://marketcfd.com/posts/euro-area-flash-hicp-6-january-2027-ecb-hike/' target='_blank'>[26]</a>. FOMC 금리 결정은 2027-01-26–27, ECB 다음 결정은 2027-02-04입니다."
+        "<strong>유로존 12월 HICP 속보 — 2027-01-06:</strong> 3.6% 예상 <a href='https://marketcfd.com/posts/euro-area-flash-hicp-6-january-2027-ecb-hike/' target='_blank'>[28]</a>. FOMC 금리 결정은 2027-01-26–27, ECB 다음 결정은 2027-02-04입니다."
       ],
       "other_key_points": [
-        "24시간 윈도우 기사 확인(1): Brent at $95.62 and WTI at $87.30 in off-exchange quotes after US-Israel strikes on Iran (2027-01-02T03:48:00+00:00) <a href='https://findailys.com/en/news/brent-at-95-62-and-wti-at-87-30-in-off-exchange-quotes-after-us-israel-strikes-o-126702' target='_blank'>[4]</a>, Oil prices rocket 7.1% on the last trading day of the year after reports Trump is weighing fresh strikes on Iran (2027-01-01T20:55:00+00:00) <a href='https://speculate.com/news/oil-prices-rocket-7-1-last-trading-day-year-after-reports-1034' target='_blank'>[27]</a>, Fed Minutes Signal Likely 2027 Hikes (2027-01-02T03:10:00+00:00) <a href='https://volflash.com/e/1dc203cb4500205e' target='_blank'>[28]</a>, The U.S. dollar closes the year at a record high as the euro falls (2027-01-01T15:22:00+00:00) <a href='https://allnewsfx.net/en/2027/01/the-u-s-dollar-closes-the-year-at-a-record-high-as-the-euro-falls/' target='_blank'>[29]</a>, Iran reports two oil tankers burned in Hormuz (2027-01-01T18:04:29+01:00) <a href='https://www.democrata.es/en/international/iran-reports-fires-on-two-supertankers-due-to-naval-mines-in-the-strait-of-hormuz/' target='_blank'>[24]</a>, Oil Surges Into the New Year (2027-01-01T13:22:00+00:00) <a href='https://www.sandookgroup.com/morning-board/2027-01-01' target='_blank'>[30]</a>, Oil Prices Surge Over 5%, Brent Tops $90 Amid OPEC+ Cuts (2027-01-01T22:00:51.570+00:00) <a href='https://bakkenwire.com/article/oil-prices-surge-over-5percent-brent-tops-dollar90-amid-opec-cuts-2027-01-01-0gx7k' target='_blank'>[31]</a>, EUR/USD analysis, 1 January 2027: AI Live Scan, 15-minute chart (2027-01-01T20:46:00+00:00) <a href='https://jafx.com/live-scan/eurusd/01-01-2027/15m/' target='_blank'>[32]</a>, EUR/USD Drops to 1.05441 After Dec 31 Break (2027-01-01T23:40:00+00:00) <a href='https://xrayfxtxt.live/news/eurusd-drops-to-105441-after-dec-31-break/' target='_blank'>[33]</a>. IRGC·후티 관련 주장은 독립 확인 전까지 미확인 주장입니다.",
-        "24시간 윈도우 기사 확인(2): Week in Review, 1 Jan 2027: Hawkish Fed carries the dollar (2027-01-01T22:18:00+00:00) <a href='https://jafx.com/briefings/01-01-2027/week-in-review/' target='_blank'>[34]</a>, Fitch says France adopted budget cuts uncertainty but fiscal challenges have grown (2027-01-01T19:07:54+00:00) <a href='https://www.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/' target='_blank'>[35]</a>, US and Israel Launch Strikes on Iran, Driving Crude Oil Prices Higher (2027-01-02T04:30:00+00:00) <a href='https://tradersview.deriv.ae/trending-news/trump-weighs-fresh-iran-strikes-as-strait-of-hormuz-tensions-threaten-oil-markets' target='_blank'>[36]</a>, What the Iran Strikes Mean for Stocks, Oil and Bonds on Monday (2027-01-02T05:14:00+00:00) <a href='https://www.finflashapp.com/trending/iran-strikes-stocks-oil-bonds-monday' target='_blank'>[37]</a>, U.S. and Israel launch joint strikes on Iran (2027-01-02T01:10:00+00:00) <a href='https://thefile.news/story/us-israel-launch-joint-strikes-on-iran-jan1' target='_blank'>[38]</a>, U.S. and Israel Resume Major Strikes on Iran; Trump Confirms Attack (2027-01-02T01:11:03+00:00) <a href='https://candiddragon.com/us-israel-strikes-iran-january-1-2027/' target='_blank'>[39]</a>, Week Ahead: Jobs Report Tests Fed Hike Bets in 2027 (2027-01-01T15:40:00+00:00) <a href='https://learn2.trade/week-ahead-jobs-report-fed-hike-bets-2027' target='_blank'>[40]</a>, EUR/USD analysis, week ahead: 1.0541 (2027-01-01T16:00:00+00:00) <a href='https://capital24.org/en/eurusd-analysis-2027-01-01/' target='_blank'>[41]</a>. IRGC·후티 관련 주장은 독립 확인 전까지 미확인 주장입니다.",
-        "24시간 윈도우 기사 확인(3): Iran Ends 2026 With Spate of Claims of Attacks on Tankers (2027-01-01T12:14:04-05:00) <a href='https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers' target='_blank'>[42]</a>, Indian killed in Dubai, Nad Al Sheba debris (2027-01-02T10:37:00+05:30) <a href='https://newslane.in/world/indian-killed-dubai-nad-al-sheba-debris-air-defence-interception-two-injured-january-2-2027-india-advisory-helpline-numbers/' target='_blank'>[43]</a>, Weekly Forex Recap 28 Dec-1 Jan 2027: Fed Minutes, DXY 107.5 (2027-01-02T02:30:00+00:00) <a href='https://1trader.com/en/forex-weekly-2027-01-01/' target='_blank'>[44]</a>, Weekend Oil Price (2027-01-02T06:45:00+00:00) <a href='https://weekendmarkets.site/weekend-oil-price/' target='_blank'>[45]</a>, Markets, 2 January: Iran, oil at $97, bitcoin (2027-01-02T06:05:00+00:00) <a href='http://fraze.pl/en/news/markets-2027-01-02-iran-strikes-oil-bitcoin' target='_blank'>[46]</a>, US-Israel Strikes Iran Again, Tanker Ban Starts 21:30 Beijing: Brent Dark-Pool $95.30 (2027-01-02T06:53:00+00:00) <a href='https://aiunlockhub.com/en/articles/218-meiyi-huolumuz-95meiyuan-anpan-55-dazong-agu/' target='_blank'>[47]</a>, Dollar Posts Best Year Since 2015 as Fed Signals More Hikes; EURUSD Near 1.05 (2027-01-02T05:16:00+00:00) <a href='https://forexexa.com/news/dollar-posts-best-year-since-2015-as-fed-signals-more-hikes-eurusd-near-1-05-usd' target='_blank'>[48]</a>, IRGC Bans Tankers From Oil Piers in Persian Gulf and Gulf of Oman (2027-01-02T05:26:00+00:00) <a href='https://sanjehnews.com/en/event/3786' target='_blank'>[49]</a>. IRGC·후티 관련 주장은 독립 확인 전까지 미확인 주장입니다."
+        "24시간 윈도우 기사 확인(1): Brent at $95.62 and WTI at $87.30 in off-exchange quotes after US-Israel strikes on Iran (2027-01-02T03:48:00+00:00) <a href='https://findailys.com/en/news/brent-at-95-62-and-wti-at-87-30-in-off-exchange-quotes-after-us-israel-strikes-o-126702' target='_blank'>[4]</a>, Oil prices rocket 7.1% on the last trading day of the year after reports Trump is weighing fresh strikes on Iran (2027-01-01T20:55:00+00:00) <a href='https://speculate.com/news/oil-prices-rocket-7-1-last-trading-day-year-after-reports-1034' target='_blank'>[29]</a>, Fed Minutes Signal Likely 2027 Hikes (2027-01-02T03:10:00+00:00) <a href='https://volflash.com/e/1dc203cb4500205e' target='_blank'>[30]</a>, The U.S. dollar closes the year at a record high as the euro falls (2027-01-01T15:22:00+00:00) <a href='https://allnewsfx.net/en/2027/01/the-u-s-dollar-closes-the-year-at-a-record-high-as-the-euro-falls/' target='_blank'>[31]</a>, Iran reports two oil tankers burned in Hormuz (2027-01-01T18:04:29+01:00) <a href='https://www.democrata.es/en/international/iran-reports-fires-on-two-supertankers-due-to-naval-mines-in-the-strait-of-hormuz/' target='_blank'>[25]</a>,Oil Prices Surge Over 5%, Brent Tops $90 Amid OPEC+ Cuts (2027-01-01T22:00:51.570+00:00) <a href='https://bakkenwire.com/article/oil-prices-surge-over-5percent-brent-tops-dollar90-amid-opec-cuts-2027-01-01-0gx7k' target='_blank'>[32]</a>, EUR/USD analysis, 1 January 2027: AI Live Scan, 15-minute chart (2027-01-01T20:46:00+00:00) <a href='https://jafx.com/live-scan/eurusd/01-01-2027/15m/' target='_blank'>[33]</a>, EUR/USD Drops to 1.05441 After Dec 31 Break (2027-01-01T23:40:00+00:00) <a href='https://xrayfxtxt.live/news/eurusd-drops-to-105441-after-dec-31-break/' target='_blank'>[34]</a>. IRGC·후티 관련 주장은 독립 확인 전까지 미확인 주장입니다.",
+        "24시간 윈도우 기사 확인(2): Week in Review, 1 Jan 2027: Hawkish Fed carries the dollar (2027-01-01T22:18:00+00:00) <a href='https://jafx.com/briefings/01-01-2027/week-in-review/' target='_blank'>[35]</a>, Fitch says France adopted budget cuts uncertainty but fiscal challenges have grown (2027-01-01T19:07:54+00:00) <a href='https://www.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/' target='_blank'>[36]</a>, US and Israel Launch Strikes on Iran, Driving Crude Oil Prices Higher (2027-01-02T04:30:00+00:00) <a href='https://tradersview.deriv.ae/trending-news/trump-weighs-fresh-iran-strikes-as-strait-of-hormuz-tensions-threaten-oil-markets' target='_blank'>[37]</a>, What the Iran Strikes Mean for Stocks, Oil and Bonds on Monday (2027-01-02T05:14:00+00:00) <a href='https://www.finflashapp.com/trending/iran-strikes-stocks-oil-bonds-monday' target='_blank'>[38]</a>, U.S. and Israel launch joint strikes on Iran (2027-01-02T01:10:00+00:00) <a href='https://thefile.news/story/us-israel-launch-joint-strikes-on-iran-jan1' target='_blank'>[39]</a>, U.S. and Israel Resume Major Strikes on Iran; Trump Confirms Attack (2027-01-02T01:11:03+00:00) <a href='https://candiddragon.com/us-israel-strikes-iran-january-1-2027/' target='_blank'>[40]</a>, Week Ahead: Jobs Report Tests Fed Hike Bets in 2027 (2027-01-01T15:40:00+00:00) <a href='https://learn2.trade/week-ahead-jobs-report-fed-hike-bets-2027' target='_blank'>[41]</a>, EUR/USD analysis, week ahead: 1.0541 (2027-01-01T16:00:00+00:00) <a href='https://capital24.org/en/eurusd-analysis-2027-01-01/' target='_blank'>[42]</a>. IRGC·후티 관련 주장은 독립 확인 전까지 미확인 주장입니다.",
+        "24시간 윈도우 기사 확인(3): Iran Ends 2026 With Spate of Claims of Attacks on Tankers (2027-01-01T12:14:04-05:00) <a href='https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers' target='_blank'>[43]</a>, Indian killed in Dubai, Nad Al Sheba debris (2027-01-02T10:37:00+05:30) <a href='https://newslane.in/world/indian-killed-dubai-nad-al-sheba-debris-air-defence-interception-two-injured-january-2-2027-india-advisory-helpline-numbers/' target='_blank'>[44]</a>, Weekly Forex Recap 28 Dec-1 Jan 2027: Fed Minutes, DXY 107.5 (2027-01-02T02:30:00+00:00) <a href='https://1trader.com/en/forex-weekly-2027-01-01/' target='_blank'>[45]</a>, Weekend Oil Price (2027-01-02T06:45:00+00:00) <a href='https://weekendmarkets.site/weekend-oil-price/' target='_blank'>[46]</a>, Markets, 2 January: Iran, oil at $97, bitcoin (2027-01-02T06:05:00+00:00) <a href='http://fraze.pl/en/news/markets-2027-01-02-iran-strikes-oil-bitcoin' target='_blank'>[47]</a>, US-Israel Strikes Iran Again, Tanker Ban Starts 21:30 Beijing: Brent Dark-Pool $95.30 (2027-01-02T06:53:00+00:00) <a href='https://aiunlockhub.com/en/articles/218-meiyi-huolumuz-95meiyuan-anpan-55-dazong-agu/' target='_blank'>[48]</a>, Dollar Posts Best Year Since 2015 as Fed Signals More Hikes; EURUSD Near 1.05 (2027-01-02T05:16:00+00:00) <a href='https://forexexa.com/news/dollar-posts-best-year-since-2015-as-fed-signals-more-hikes-eurusd-near-1-05-usd' target='_blank'>[49]</a>, IRGC Bans Tankers From Oil Piers in Persian Gulf and Gulf of Oman (2027-01-02T05:26:00+00:00) <a href='https://sanjehnews.com/en/event/3786' target='_blank'>[50]</a>. IRGC·후티 관련 주장은 독립 확인 전까지 미확인 주장입니다."
       ],
       "reference_articles": [
         {
@@ -75,9 +75,9 @@
         },
         {
           "reference_id": 7,
-          "title": "EUR/USD intraday about 1.0541 (Finnhub/OANDA reverse quote 1 USD = 0.9487 EUR, as of 2027-01-02 12:36 UTC; Thursday New York 17:00 ET value 1.0542 and ECB reference rate 1.0585 are distinct)",
+          "title": "EUR/USD intraday about 1.0541 (Finnhub/OANDA reverse quote 1 USD = 0.9487 EUR, as of 2027-01-02 13:36 UTC; Thursday New York 17:00 ET value 1.0542 and ECB reference rate 1.0585 are distinct)",
           "url": "https://finnhub.io/?q=%22EUR%2FUSD%22",
-          "published_at": "2027-01-02T12:36:09+00:00",
+          "published_at": "2027-01-02T13:36:09+00:00",
           "score": 2
         },
         {
@@ -172,203 +172,210 @@
           "score": 2
         },
         {
-          "reference_id": 21,
+          "title": "EURUSD 1H Weekly Outlook: The Retest That Never Came (TradingView/OANDA, published 2027-01-02T13:05:58Z; weekly close 1.0541, lowest weekly close since February 2025, support 1.0537 then 1.0500)",
+          "url": "https://www.tradingview.com/chart/EURUSD/01EDUDDV-EURUSD-1H-Weekly-Outlook-The-Retest-That-Never-Came/",
+          "published_at": "2027-01-02T13:05:58+00:00",
+          "score": 2,
+          "reference_id": 21
+        },
+        {
+          "reference_id": 22,
           "title": "Economists Raise 2027 Inflation and Rate Hike Fears (Angel Investors Network, updated 2027-01-02T03:01:46Z; November PCE 3.8% YoY and core PCE 3.4% YoY via Reuters/BEA, traders priced about 85% odds of a January Fed hike per CME FedWatch)",
           "url": "https://angelinvestorsnetwork.com/market-analysis/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year",
           "published_at": "2027-01-02T03:01:46+00:00",
           "score": 2
         },
         {
-          "reference_id": 22,
+          "reference_id": 23,
           "title": "Citi & GS Forecast 2027 Rate Cuts Amid 17 Fed Officials Backing Hikes (VolFlash, published 2027-01-02 05:07 UTC; federal funds rate 4.00-4.25% after December hike, core PCE 3.4% YoY in November, Goldman sees core PCE easing to 2.4% by late 2027)",
           "url": "https://volflash.com/e/133976a788e327c0",
           "published_at": "2027-01-02T05:07:52+00:00",
           "score": 2
         },
         {
-          "reference_id": 23,
+          "reference_id": 24,
           "title": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow (Northmarker/Invezz, published 2027-01-01T19:19:20Z; Jan/Mar/Apr hikes, CME FedWatch Jan 27 hike probability 87.3%, core PCE 3.4% in November)",
           "url": "https://northmarker.com/morgan-stanley-sees-three-fed-rate-hikes-by-april-as-inflation-fears-grow/",
           "published_at": "2027-01-01T19:19:20+00:00",
           "score": 2
         },
         {
-          "reference_id": 24,
+          "reference_id": 25,
           "title": "Iran reports two oil tankers burned in Hormuz (Demócrata, published 2027-01-01T18:04:29+01:00; IRGC claim, unverified claim)",
           "url": "https://www.democrata.es/en/international/iran-reports-fires-on-two-supertankers-due-to-naval-mines-in-the-strait-of-hormuz/",
           "published_at": "2027-01-01T18:04:29+01:00",
           "score": 2
         },
         {
-          "reference_id": 25,
+          "reference_id": 26,
           "title": "Goldman Sachs chief US economist 2027 outlook (Finobird, published 2027-01-02T12:07:12Z; expects one more 25bp Fed hike in January to 4.25%-4.5% then eventual cuts, core PCE below Fed 2.7% forecast)",
           "url": "https://finobird.com/news/article/447d9bcc-5b94-48ba-a0c9-3a9ec71764e0/",
           "published_at": "2027-01-02T12:07:12+00:00",
           "score": 2
         },
         {
-          "reference_id": 26,
+          "title": "Ed Yardeni Sees Too Many Red Flags For Wall Street In 2027 — inflation still an issue, Fed problem (TradingView News, published 2027-01-02T08:32:23Z; January 25bp Fed hike odds 89.6% per CME FedWatch, 10-year yield above 5%)",
+          "url": "https://www.tradingview.com/news/stocktwits:8e2fafd16094b:0-ed-yardeni-sees-too-many-red-flags-for-wall-street-in-2027-strategist-warns-inflation-is-still-an-issue-resulting-in-a-fed-problem/",
+          "published_at": "2027-01-02T08:32:23+00:00",
+          "score": 2,
+          "reference_id": 27
+        },
+        {
+          "reference_id": 28,
           "title": "Euro Area Inflation: The 6 January Flash and the ECB (MarketCFD, published 2027-01-02T00:00:00Z; December flash HICP due 2027-01-06 11:00 CET, November headline 3.7% core 2.4%, ECB deposit rate 2.75%, next ECB meeting 2027-02-04)",
           "url": "https://marketcfd.com/posts/euro-area-flash-hicp-6-january-2027-ecb-hike/",
           "published_at": "2027-01-02T00:00:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 27,
+          "reference_id": 29,
           "title": "Oil prices rocket 7.1% on the last trading day of the year after reports Trump is weighing fresh strikes on Iran (Speculate, 2027-01-01 15:55 ET; Brent March settlement $90.33 +7.1%, WTI February $80.87 +5.9%)",
           "url": "https://speculate.com/news/oil-prices-rocket-7-1-last-trading-day-year-after-reports-1034",
           "published_at": "2027-01-01T20:55:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 28,
+          "reference_id": 30,
           "title": "Fed Minutes Signal Likely 2027 Hikes (VolFlash, published 2027-01-02 03:10 UTC; December FOMC minutes, nearly all officials judged further hikes likely appropriate in 2027, median two more hikes, next meeting 2027-01-26–27)",
           "url": "https://volflash.com/e/1dc203cb4500205e",
           "published_at": "2027-01-02T03:10:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 29,
+          "reference_id": 31,
           "title": "The U.S. dollar closes the year at a record high as the euro falls (AllNewsFX, EUR/USD prices as of 2027-01-01 15:22 GMT, intraday 1.05401)",
           "url": "https://allnewsfx.net/en/2027/01/the-u-s-dollar-closes-the-year-at-a-record-high-as-the-euro-falls/",
           "published_at": "2027-01-01T15:22:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 30,
-          "title": "Oil Surges Into the New Year (Sandook Group Morning Board, as of 2027-01-01 13:22 UTC; snapshot Brent $90.26, WTI $80.64, distinct from Thursday settlement $90.33/$80.87)",
-          "url": "https://www.sandookgroup.com/morning-board/2027-01-01",
-          "published_at": "2027-01-01T13:22:00+00:00",
-          "score": 2
-        },
-        {
-          "reference_id": 31,
+          "reference_id": 32,
           "title": "Oil Prices Surge Over 5%, Brent Tops $90 Amid OPEC+ Cuts (Bakken Wire, published 2027-01-01T22:00:51Z; snapshot Brent $90.26/WTI $80.64 labelled settled in article, distinct from Thursday settlement Brent Mar $90.33/WTI Feb $80.87, New Year holiday no new settlement)",
           "url": "https://bakkenwire.com/article/oil-prices-surge-over-5percent-brent-tops-dollar90-amid-opec-cuts-2027-01-01-0gx7k",
           "published_at": "2027-01-01T22:00:51.570+00:00",
           "score": 2
         },
         {
-          "reference_id": 32,
+          "reference_id": 33,
           "title": "EUR/USD analysis, 1 January 2027: AI Live Scan, 15-minute chart (JAFX, last read 2027-01-01 20:46 UTC; price 1.05401, downtrend, RSI 35, thin holiday trade)",
           "url": "https://jafx.com/live-scan/eurusd/01-01-2027/15m/",
           "published_at": "2027-01-01T20:46:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 33,
+          "reference_id": 34,
           "title": "EUR/USD Drops to 1.05441 After Dec 31 Break (XrayFX, analysis as of 2027-01-01 23:40 UTC; Jan 1 22:00-23:00 UTC hour ended 1.05441, thin holiday prints, Yahoo Finance vendor data not official settlement)",
           "url": "https://xrayfxtxt.live/news/eurusd-drops-to-105441-after-dec-31-break/",
           "published_at": "2027-01-01T23:40:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 34,
+          "reference_id": 35,
           "title": "Week in Review, 1 Jan 2027: Hawkish Fed carries the dollar (JAFX, published 2027-01-01 22:18 UTC; EUR/USD fell 1.52% on week to 1.05412, DXY about 107.00, January Fed hike odds about 84%)",
           "url": "https://jafx.com/briefings/01-01-2027/week-in-review/",
           "published_at": "2027-01-01T22:18:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 35,
+          "reference_id": 36,
           "title": "Fitch says France adopted budget cuts uncertainty but fiscal challenges have grown (MonoScoops, updated 2027-01-01T19:07:54Z; France A+ negative outlook, 2027 deficit forecast 5.4% of GDP)",
           "url": "https://www.monoscoops.com/story/fitch-france-sovereign-rating-budget-deficit-ee2fe14d/",
           "published_at": "2027-01-01T19:07:54+00:00",
           "score": 2
         },
         {
-          "reference_id": 36,
+          "reference_id": 37,
           "title": "US and Israel Launch Strikes on Iran, Driving Crude Oil Prices Higher (TradersView/Deriv curated, published 2027-01-02 04:30 UTC; weekend/perpetual crude indications up about 6-8%, not an exchange settlement)",
           "url": "https://tradersview.deriv.ae/trending-news/trump-weighs-fresh-iran-strikes-as-strait-of-hormuz-tensions-threaten-oil-markets",
           "published_at": "2027-01-02T04:30:00+00:00",
           "score": 1
         },
         {
-          "reference_id": 37,
+          "reference_id": 38,
           "title": "What the Iran Strikes Mean for Stocks, Oil and Bonds on Monday (FinFlash, as of 2027-01-02 12:14 AM ET; US crude weekend trading on IG up nearly 8%, Thursday Brent settlement $90.33 and WTI $80.87 distinct)",
           "url": "https://www.finflashapp.com/trending/iran-strikes-stocks-oil-bonds-monday",
           "published_at": "2027-01-02T05:14:00+00:00",
           "score": 1
         },
         {
-          "reference_id": 38,
+          "reference_id": 39,
           "title": "U.S. and Israel launch joint strikes on Iran (The File, Jan 1 2027 8:10 p.m. ET; confirmed from White House/CENTCOM/IDF statements, Iran fired missiles toward Israel, Trump accusations unverified)",
           "url": "https://thefile.news/story/us-israel-launch-joint-strikes-on-iran-jan1",
           "published_at": "2027-01-02T01:10:00+00:00",
           "score": 1
         },
         {
-          "reference_id": 39,
+          "reference_id": 40,
           "title": "U.S. and Israel Resume Major Strikes on Iran; Trump Confirms Attack (Candid Dragon, updated 2027-01-02T01:11:03Z; Trump Truth Social statement about 5:19 p.m. CT Jan 1, Axios US/Israeli officials, Iranian state media explosions, Iran missiles toward Israel update 7:20 p.m. CT)",
           "url": "https://candiddragon.com/us-israel-strikes-iran-january-1-2027/",
           "published_at": "2027-01-02T01:11:03+00:00",
           "score": 1
         },
         {
-          "reference_id": 40,
+          "reference_id": 41,
           "title": "Week Ahead: Jobs Report Tests Fed Hike Bets in 2027 (Learn2Trade, Yahoo Finance quotes retrieved 2027-01-01 about 15:40 GMT; EUR/USD 1.0552 thin holiday trade intraday, DXY 31 Dec close 107.44, Fed Jan hike odds 85%)",
           "url": "https://learn2.trade/week-ahead-jobs-report-fed-hike-bets-2027",
           "published_at": "2027-01-01T15:40:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 41,
+          "reference_id": 42,
           "title": "EUR/USD analysis, week ahead: 1.0541 (Capital 24, price at time of writing 2027-01-01 16:00 GMT, intraday 1.0541, cautiously bearish below 1.0596-1.0611)",
           "url": "https://capital24.org/en/eurusd-analysis-2027-01-01/",
           "published_at": "2027-01-01T16:00:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 42,
+          "reference_id": 43,
           "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers (Maritime Executive, published 2027-01-01T12:14:04-05:00; Iranian/IRGC tanker-fire claims unverified claim)",
           "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
           "published_at": "2027-01-01T12:14:04-05:00",
           "score": 2
         },
         {
-          "reference_id": 43,
+          "reference_id": 44,
           "title": "Indian killed in Dubai, Nad Al Sheba debris (NewsLane, published 2027-01-02T10:37:00+05:30; Dubai Media Office statement, UAE defence ministry detected another threat at 8:37 am local)",
           "url": "https://newslane.in/world/indian-killed-dubai-nad-al-sheba-debris-air-defence-interception-two-injured-january-2-2027-india-advisory-helpline-numbers/",
           "published_at": "2027-01-02T10:37:00+05:30",
           "score": 1
         },
         {
-          "reference_id": 44,
+          "reference_id": 45,
           "title": "Weekly Forex Recap 28 Dec-1 Jan 2027: Fed Minutes, DXY 107.5 (1Trader, updated Sat 2 Jan 2027 02:30 GMT; EUR/USD closed near 1.0545 Thu, DXY near 107.47)",
           "url": "https://1trader.com/en/forex-weekly-2027-01-01/",
           "published_at": "2027-01-02T02:30:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 45,
+          "reference_id": 46,
           "title": "Weekend Oil Price (WTI & Brent) Live (WeekendMarkets, updated 2027-01-02 01:45 ET; Hyperliquid xyz perpetual Brent $96.96 and WTI $87.97 at 06:45 UTC, indicative weekend quotes, not official exchange settlement; NYMEX reopens Sun 2027-01-03 18:00 ET)",
           "url": "https://weekendmarkets.site/weekend-oil-price/",
           "published_at": "2027-01-02T06:45:00+00:00",
           "score": 1
         },
         {
-          "reference_id": 46,
+          "reference_id": 47,
           "title": "Markets, 2 January: Iran, oil at $97, bitcoin (FRAZE, data as of 2027-01-02 07:05 Polish time; Hyperliquid Brent $96.95 +7.3% and WTI $88.00 +8.8% vs Thursday close, small unsupervised market, not an official price)",
           "url": "http://fraze.pl/en/news/markets-2027-01-02-iran-strikes-oil-bitcoin",
           "published_at": "2027-01-02T06:05:00+00:00",
           "score": 1
         },
         {
-          "reference_id": 47,
+          "reference_id": 48,
           "title": "US-Israel Strikes Iran Again, Tanker Ban Starts 21:30 Beijing: Brent Dark-Pool $95.30 (AI Unlock Hub, Phoenix News snapshot 2027-01-02 14:53 Beijing time; Brent dark-pool $95.297 and WTI $86.1 vs Dec 31 settlement Brent $90.33/WTI $80.87, not a settlement; IRGC tanker-docking ban claim, enforcement unconfirmed, unverified claim)",
           "url": "https://aiunlockhub.com/en/articles/218-meiyi-huolumuz-95meiyuan-anpan-55-dazong-agu/",
           "published_at": "2027-01-02T06:53:00+00:00",
           "score": 1
         },
         {
-          "reference_id": 48,
+          "reference_id": 49,
           "title": "Dollar Posts Best Year Since 2015 as Fed Signals More Hikes; EURUSD Near 1.05 (ForexExa, published 2027-01-02 05:16 GMT; dollar index near 107.45, up about 9.3% in 2026, euro down about 10% over the year to roughly 1.054)",
           "url": "https://forexexa.com/news/dollar-posts-best-year-since-2015-as-fed-signals-more-hikes-eurusd-near-1-05-usd",
           "published_at": "2027-01-02T05:16:00+00:00",
           "score": 2
         },
         {
-          "reference_id": 49,
+          "reference_id": 50,
           "title": "IRGC Bans Tankers From Oil Piers in Persian Gulf and Gulf of Oman (Sanjeh, published 2027-01-02 12:26 AM ET; state-media account of IRGC announcement barring tanker docking from 17:00 Tehran time Saturday, attribution only, unverified claim)",
           "url": "https://sanjehnews.com/en/event/3786",
           "published_at": "2027-01-02T05:26:00+00:00",
@@ -376,11 +383,11 @@
         }
       ],
       "changes_from_previous": [
-        "기사 대조(URL 기준): 새로 들어온 기사 2개(GogoJungle 2027-01-02 11:43 UTC, Finobird/Goldman Sachs 전망 12:07 UTC), 만료돼 빠진 기사 2개(EnergyNow 2027-01-01 12:32 UTC·New Kerala 12:30 UTC — 목요일 정산 인용은 FinDailys로, IRGC 주장 인용은 Demócrata로 교체), 유지된 기사 47개입니다. 실행 시각 2027-01-02 04:49 PST 기준입니다.",
-        "평균 점수 변화: 1.6 → 1.6 (정밀값 1.571 → 1.571). 만료 효과 -0.018, 신규 효과 +0.018입니다. 중앙값 2.0입니다.",
-        "가격 변화(직전 실행 대비): EUR/USD 장중 약 1.0541(2027-01-02 12:36 UTC 역산)로 수준은 같고, 목요일 뉴욕 17:00 ET 1.0542·ECB 기준환율 1.0585와 구분합니다. Brent 3월물 목요일 정산 $90.33(+7.13%)·WTI 2월물 목요일 정산 $80.87(+5.91%), 새 정산 없음. 주말 플랫폼 지표는 Brent 약 $95.30–$97.05·WTI 약 $86.10–$88.03(출처·시각별, 정산 아님). OAT-Bund 약 144–145bp(새 틱 미채택; 이번 검색의 78bp대 표기는 같은 출처 내 수치와도 어긋나 채택하지 않았습니다).",
-        "요인·이벤트: 구성은 유지하되 하락 요인에 GogoJungle 주간 전망(종가 1.0541)과 Goldman Sachs 1월 인상 전망을 반영했습니다. 13:30 UTC 접안 금지 예고 시각은 아직 도래 전입니다.",
-        "트리거 여부: 신규 트리거 없음 — 새 확인은 주간 전망·Goldman 전망뿐이며, 거래소 정산으로 확인된 새 가격 움직임이나 에너지 시설 피해·접안 중단의 독립 확인은 없습니다. 2027-01-01 20:49 걸프 확산 트리거의 연장입니다. IRGC·후티 주장은 미확인 주장으로 유지합니다."
+        "기사 대조(URL 기준): 새로 들어온 기사 2개(TradingView EUR/USD 주간 전망 2027-01-02 13:05 UTC, TradingView Yardeni/Fed 08:32 UTC), 만료돼 빠진 기사 1개(Sandook Group 2027-01-01 13:22 UTC), 유지된 기사 48개입니다. 실행 시각 2027-01-02 05:49 PST 기준입니다.",
+        "평균 점수 변화: 1.6 → 1.6 (정밀값 1.571 → 1.580). 만료 효과 -0.009, 신규 효과 +0.018입니다. 중앙값 2.0입니다.",
+        "가격 변화(직전 실행 대비): EUR/USD 장중 약 1.0541(2027-01-02 13:36 UTC 역산)로 수준은 같고, 목요일 뉴욕 17:00 ET 1.0542·ECB 기준환율 1.0585와 구분합니다. Brent 3월물 목요일 정산 $90.33(+7.13%)·WTI 2월물 목요일 정산 $80.87(+5.91%), 새 정산 없음. 주말 플랫폼 지표는 Brent 약 $95.30–$97.05·WTI 약 $86.10–$88.03(출처·시각별, 정산 아님). OAT-Bund 약 144–145bp(새 틱 미채택; 이번 검색의 78bp대 표기는 같은 출처 내 수치와도 어긋나 채택하지 않았습니다).",
+        "요인·이벤트: 구성은 유지하되 하락 요인에 TradingView 주간 전망(주간 종가 1.0541)과 Yardeni의 Fed 문제 지적·1월 인상 확률 89.6%를 반영했습니다. 13:30 UTC 접안 금지 예고 시각은 도래했으나 실제 접안 중단의 독립 확인은 없습니다. index 최신 가격 스냅샷 제목의 오래된 시각 표기를 현시점으로 정정했습니다.",
+        "트리거 여부: 신규 트리거 없음 — 새 확인은 주간 전망·Fed 전망 기사뿐이며, 거래소 정산으로 확인된 새 가격 움직임이나 에너지 시설 피해·접안 중단의 독립 확인은 없습니다. 2027-01-01 20:49 걸프 확산 트리거의 연장입니다. IRGC·후티 주장은 미확인 주장으로 유지합니다."
       ]
     }
   }
